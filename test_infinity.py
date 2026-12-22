@@ -221,3 +221,56 @@ def test_v04_seeds_disjoint_and_protocol():
     assert C.V04_PROTOCOL["ellipse"] == "rotating"
     assert C.V04_PROTOCOL["recreate"] is False
     assert C.V04_PROTOCOL["portals"] == 0.30
+
+
+def test_v05_mechanisms_default_off_canonical_bit_identical():
+    # stored v0.2.0 primary seed, mechanisms default off
+    r = I.run(2410000, **I.V03_CANONICAL)
+    assert r["crystallized"] == 0.88623046875
+
+
+def test_v05_projection_exact_symmetry_and_locked_weights():
+    r = I.run(5410000, ellipse="locked", symmetry_project=True,
+              anneal_at=20, recreate=False, steps=80,
+              **{k: v for k, v in I.V03_CANONICAL.items()
+                 if k != "ellipse"})
+    assert r["symmetry_error"] == 0.0
+    assert 0.0 <= r["crystallized"] <= 1.0
+
+
+def test_v05_fullcycle_and_cmi_synthetic():
+    import checks_v050 as V
+    rng = np.random.default_rng(3)
+    base = rng.standard_normal((4, 2, 16, 16))
+    snaps = [base.copy() for _ in range(80)]
+    assert V.full_cycle_residual(snaps) < 1e-9
+    noisy = [base + 0.03 * rng.standard_normal(base.shape)
+             for _ in range(80)]
+    assert V.full_cycle_residual(noisy) > 0.01
+    h = np.tile(I.mirror_patterns(2, rng)[None], (4, 1, 1, 1))
+    te = V.transfer_entropy(snaps, h, np.random.default_rng(4))
+    assert abs(te) < 0.05
+
+
+def test_v05_seeds_disjoint():
+    import run_v010, run_v020, run_v030, run_v040, run_v050
+    v05 = set()
+    for d in (run_v050.SPLITS, run_v050.SCALE_SPLITS):
+        for v in d.values():
+            v05 |= set(v)
+    old = set(range(990000, 990032))
+    for m in (run_v010, run_v020, run_v030, run_v040):
+        for v in m.SPLITS.values():
+            old |= set(v)
+    assert not (v05 & old)
+
+
+def test_v05_scaling_one_bubble_grows():
+    kw = {k: v for k, v in I.V03_CANONICAL.items() if k != "bmax"}
+    r = I.run(5430000, bubbles=1, bmax=48, steps=200,
+              ellipse="locked", symmetry_project=True,
+              anneal_at=20, **{k: v for k, v in kw.items()
+                               if k != "ellipse"})
+    assert r["bubbles_final"] == 48
+    assert r["max_generation"] >= 4
+    assert r["crystallized"] >= 0.80

@@ -1,0 +1,191 @@
+<!-- SPDX-License-Identifier: AGPL-3.0-only -->
+<!-- Copyright (c) 2026 Jean-Francois Brisson (Spark AI NLP) -->
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Universal Avatar Frame — Infinity Membrane</title>
+<style>
+:root{--bg:#050914;--panel:#0b1530;--line:#1d3a6e;--txt:#eaf2ff;--mut:#9db8dd;--acc:#37c8ff;--gold:#ffd166;--ok:#3ddc97;--bad:#ff6b6b}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(1000px 600px at 70% -10%,#123a7a,var(--bg));color:var(--txt);font-family:system-ui,Segoe UI,Roboto,sans-serif}
+header{padding:22px 26px 6px}h1{margin:0;font-size:30px;letter-spacing:.5px}h1 span{color:var(--acc)}
+.sub{color:var(--mut);max-width:980px;line-height:1.45}
+main{display:grid;grid-template-columns:340px 1fr 340px;gap:16px;padding:16px 22px 26px}
+@media(max-width:1100px){main{grid-template-columns:1fr}}
+.card{background:linear-gradient(180deg,#0d1a3d,var(--panel));border:1px solid var(--line);border-radius:16px;padding:16px;box-shadow:0 10px 30px #0008}
+.card h2{margin:0 0 10px;font-size:16px;text-transform:uppercase;letter-spacing:1.5px;color:var(--gold)}
+label{display:block;font-size:12px;color:var(--mut);margin:10px 0 4px;text-transform:uppercase;letter-spacing:1px}
+input,select,textarea{width:100%;background:#071026;color:var(--txt);border:1px solid var(--line);border-radius:9px;padding:9px;font:inherit}
+button{background:linear-gradient(90deg,#0e7fc4,#37c8ff);border:0;color:#02101f;font-weight:700;padding:11px 14px;border-radius:10px;cursor:pointer;width:100%;margin-top:12px}
+button.ghost{background:#0a1c40;color:var(--txt);border:1px solid var(--line)}
+.arrow{text-align:center;font-size:26px;color:var(--acc);padding:2px}
+canvas{width:100%;height:340px;background:#030612;border:1px solid var(--line);border-radius:12px}
+.meter{height:12px;background:#071026;border:1px solid var(--line);border-radius:99px;overflow:hidden}
+.meter i{display:block;height:100%;background:linear-gradient(90deg,#0e7fc4,var(--ok));width:0%}
+.row{display:flex;justify-content:space-between;gap:10px;font-size:13px;color:var(--mut);margin:6px 0}
+.row b{color:var(--txt)}
+.gate{display:flex;gap:8px;align-items:flex-start;font-size:13px;margin:8px 0;color:var(--mut)}
+.gate b{color:var(--ok)}
+pre{background:#030612;border:1px solid var(--line);border-radius:10px;padding:10px;font-size:11px;overflow:auto;max-height:220px;color:#bfe3ff}
+#speech{font-size:19px;line-height:1.5;background:#071a38;border:1px solid var(--line);border-left:4px solid var(--acc);border-radius:12px;padding:14px;min-height:86px}
+.avatar{height:190px;display:grid;place-items:center}
+.ring{width:150px;height:150px;border-radius:50%;border:2px solid var(--acc);box-shadow:0 0 42px #37c8ff88,inset 0 0 42px #37c8ff44;display:grid;place-items:center;font-size:64px;animation:pulse 2.6s ease-in-out infinite;background:radial-gradient(circle at 50% 35%,#1c4d8f55,transparent 70%)}
+@keyframes pulse{50%{transform:scale(1.05);box-shadow:0 0 64px #37c8ffbb,inset 0 0 54px #37c8ff66}}
+.small{font-size:12px;color:var(--mut);line-height:1.5}
+.pill{display:inline-block;border:1px solid var(--line);border-radius:99px;padding:3px 9px;margin:2px;font-size:12px;color:var(--mut)}
+footer{padding:0 26px 26px;color:var(--mut);font-size:13px;line-height:1.55;max-width:1180px}
+a{color:var(--acc)}
+</style></head><body>
+<header>
+<h1>UNIVERSAL AVATAR FRAME <span>∞</span></h1>
+<p class="sub"><b>Input idea / context / culture / commerce → guided arrow → empathetic performing avatar.</b>
+Built on the Infinity Membrane core: bubble membranes hold persona &amp; memory states, crystallization is
+confidence, gated portals pass only aligned help, and the past–present–future ellipse weights memory,
+the live moment, and the goal. Governed, human-gated, honest about autonomy.</p>
+</header>
+<main>
+<section class="card"><h2>1 · Input</h2>
+<label>Idea</label><input id="idea" value="Welcome visitors to our community museum">
+<label>Context</label><textarea id="context" rows="2">Small town, bilingual visitors, local stories, accessibility first</textarea>
+<label>Culture / community</label><input id="culture" value="New Brunswick community (cultural authority approves stories)">
+<label>Commercial mode</label><select id="mode">
+<option>Community / AI Community Centre</option><option>Retail window — purchase incentive</option>
+<option>Museum / tourism guide</option><option>Gym / fitness coach</option>
+<option>Restaurant / café host</option><option>Education / literacy tutor</option>
+<option>Events / conference host</option><option>Accessibility companion</option></select>
+<label>Language</label><select id="lang">
+<option>English</option><option>Français</option><option>Español</option><option>Português</option>
+<option>Deutsch</option><option>Italiano</option><option>العربية</option><option>中文</option>
+<option>日本語</option><option>हिन्दी</option><option>Indigenous language — community-led pack</option></select>
+<label>Persona name</label><input id="persona" value="Sparky">
+<label>Portal mode</label><select id="portal"><option value="gated">Gated portals — aligned help only</option>
+<option value="open">Open portals — drag passes too (watch it fall)</option>
+<option value="none">No portals — bubbles alone</option></select>
+<button id="build">Build avatar config →</button>
+<button class="ghost" id="approve">Human approval: approve performance</button>
+<p class="small">Nothing performs publicly until a human approves the exact content.
+Cultural material needs cultural-authority approval. That is the design, not a limitation added later.</p>
+</section>
+
+<section class="card"><h2>2 · Infinity Membrane core — live</h2>
+<canvas id="cv" width="720" height="340"></canvas>
+<div class="row"><span>Crystallization = confidence</span><b id="cryst">—</b></div>
+<div class="meter"><i id="cbar"></i></div>
+<div class="row"><span>Bubble universes (persona/memory states)</span><b id="bubbles">—</b></div>
+<div class="row"><span>Generation depth (self-recreation)</span><b id="gen">—</b></div>
+<div class="row"><span>Ellipse past / present / future</span><b id="ellipse">—</b></div>
+<div class="row"><span>Symmetry / stationary return</span><b id="sym">projection + lock + cooling</b></div>
+<p class="small">Simplified browser model of the measured Python core
+(<a href="https://github.com/sparkainlp-x/infinity-membrane">infinity-membrane</a>):
+duplicate membranes → bubbles → gated wormhole portals → time ellipse →
+symmetry calibration → self-knowing factor → self-recreation.
+Try open portals: confidence collapses, exactly as measured.</p>
+<h2 style="margin-top:14px">Config (input → avatar)</h2><pre id="config">{}</pre>
+</section>
+
+<section class="card"><h2>3 · Performing avatar</h2>
+<div class="avatar"><div class="ring" id="face">🦫</div></div>
+<div id="speech">Build a config, then approve. I perform only what a human approved.</div>
+<h2 style="margin-top:16px">Empathy gates</h2>
+<div class="gate"><b>✓</b><span>Dignity first — never mock, rush, or pressure a person.</span></div>
+<div class="gate"><b>✓</b><span>Accessibility — captions, plain language, large text, audio option.</span></div>
+<div class="gate"><b>✓</b><span>Cultural authority approves stories, language packs, imagery.</span></div>
+<div class="gate"><b>✓</b><span>Refuse instead of guessing — low crystallization = ask a human.</span></div>
+<div class="gate"><b>✓</b><span>No medical, financial, or safety advice beyond approved scripts.</span></div>
+<div class="gate"><b>✓</b><span>Audit ledger — every performance logged, who approved, when.</span></div>
+<h2 style="margin-top:16px">Commercial paths</h2>
+<span class="pill">Avatar software licence</span><span class="pill">Holographic frame + content</span>
+<span class="pill">AI Community Centre</span><span class="pill">Audit / replication sprint</span>
+<span class="pill">Conference &amp; education</span>
+<p class="small">Concept prototype. No traction, funding, partnership, or endorsement is claimed.
+Terms in writing before any payment. No up-front fee to intermediaries.</p>
+</section>
+</main>
+<footer><b>Honest autonomy limits.</b> This avatar is a governed software character, not a conscious being.
+"Empathetic" means designed behaviour rules + approved scripts + confidence gating, not felt emotion.
+"Autonomous" means it can run an approved performance loop and spawn persona-state bubbles in calculation;
+a human owns content, culture, and the decision to perform. Scientific core: classical toy simulation,
+measured with frozen preregistrations and kept FAILs — see README/results in the repo.
+Matrix / AI Community Centre proposal: <a href="https://zenodo.org/records/23644437">zenodo.org/records/23644437</a>
+(proposal/design, not results). Spark AI NLP · sparkainlpx.xyz</footer>
+<script>
+// Simplified JS mirror of the Python core (demo only, not scored).
+const cv=document.getElementById('cv'),ctx=cv.getContext('2d');
+let bubbles=[],t=0,approved=false,config={};
+function seedBubbles(){bubbles=[];for(let i=0;i<4;i++)bubbles.push(mk(i,0));}
+function mk(i,g){return{x:120+i*160,y:170+((i%2)?-55:55),r:34,c:0.25+Math.random()*0.1,g:g,ph:Math.random()*6.28};}
+seedBubbles();
+function ellipseW(t){const ecc=.8,phi=2*Math.PI*t/20;let raw=[0,1,2].map(k=>1+ecc*Math.cos(phi-k*2*Math.PI/3));
+ if(t>=20)raw=[1,1,1];const s=raw.reduce((a,b)=>a+b,0);return raw.map(v=>0.9*v/s);}
+function step(){t++;const mode=document.getElementById('portal').value;
+ const mean=bubbles.reduce((a,b)=>a+b.c,0)/bubbles.length;
+ bubbles.forEach(b=>{let portal=0;
+  if(mode==='gated')portal=0.030*Math.max(mean-b.c,0)*4;
+  if(mode==='open')portal=-0.020*(0.4+Math.random()*0.6);
+  b.c+=(0.90-b.c)*0.018+portal+(Math.random()-0.5)*0.004;
+  b.c=Math.max(0.02,Math.min(0.97,b.c));b.ph+=0.02;});
+ if(t%28===0&&bubbles.length<24){const p=bubbles.reduce((a,b)=>b.c>a.c?b:a,bubbles[0]);
+  if(p.c>0.60){const c=mk(bubbles.length,p.g+1);c.x=60+Math.random()*600;c.y=50+Math.random()*240;c.c=p.c-0.16;bubbles.push(c);}}
+ draw();}
+function draw(){ctx.clearRect(0,0,720,340);
+ ctx.strokeStyle='#1d3a6e';ctx.beginPath();ctx.ellipse(360,170,300,120,0,0,6.29);ctx.stroke();
+ ctx.fillStyle='#9db8dd';ctx.font='12px system-ui';
+ ctx.fillText('PAST',70,170);ctx.fillText('PRESENT',330,40);ctx.fillText('FUTURE',600,170);
+ const mode=document.getElementById('portal').value;
+ if(mode!=='none'){ctx.strokeStyle=mode==='gated'?'#37c8ff88':'#ff6b6b88';
+  for(let i=0;i<bubbles.length;i++)for(let j=i+1;j<bubbles.length;j++){
+   ctx.beginPath();ctx.moveTo(bubbles[i].x,bubbles[i].y);ctx.lineTo(bubbles[j].x,bubbles[j].y);ctx.stroke();}}
+ bubbles.forEach(b=>{const x=b.x+Math.cos(b.ph)*8,y=b.y+Math.sin(b.ph)*8;
+  const g=ctx.createRadialGradient(x,y,2,x,y,b.r);
+  g.addColorStop(0,`rgba(55,200,255,${0.25+b.c*0.6})`);g.addColorStop(1,'rgba(55,200,255,0.02)');
+  ctx.fillStyle=g;ctx.beginPath();ctx.arc(x,y,b.r,0,6.29);ctx.fill();
+  ctx.strokeStyle='#37c8ff';ctx.stroke();
+  ctx.fillStyle='#eaf2ff';ctx.font='11px system-ui';ctx.fillText(b.c.toFixed(2),x-13,y+4);});
+ const mean=bubbles.reduce((a,b)=>a+b.c,0)/bubbles.length;
+ document.getElementById('cryst').textContent=mean.toFixed(3)+(mean>=0.85?' — confident':mean>=0.6?' — forming':' — ask a human');
+ document.getElementById('cbar').style.width=(mean*100)+'%';
+ document.getElementById('bubbles').textContent=bubbles.length+' / 24 cap';
+ document.getElementById('gen').textContent=Math.max(...bubbles.map(b=>b.g));
+ document.getElementById('ellipse').textContent=ellipseW(t).map(v=>v.toFixed(2)).join(' / ');}
+setInterval(step,90);
+const lines={
+ English:(p,i)=>`Hello, I am ${p}. ${i}. I speak your language, I carry our stories with permission, and a human approved every word I perform.`,
+ 'Français':(p,i)=>`Bonjour, je suis ${p}. ${i}. Je parle votre langue, je porte nos histoires avec permission, et un humain a approuvé chaque mot.`,
+ 'Español':(p,i)=>`Hola, soy ${p}. ${i}. Hablo tu idioma y una persona aprobó cada palabra.`};
+document.getElementById('build').onclick=()=>{approved=false;
+ const lc={'English':'en','Français':'fr','Español':'es'}[lang.value]||'en';
+ config={schema_version:'0.1-draft',idea:idea.value,
+ context:{setting:context.value,languages_supported:[lc,'fr'].filter((v,i,a)=>a.indexOf(v)===i),
+  default_language:lc,fallback_language:'fr',
+  accessibility:{captions:true,plain_language:true,large_text:true,audio_option:true}},
+ culture:{region:culture.value,authority_approval_required:true,
+  story_packs:Object.fromEntries([lc,'fr'].filter((v,i,a)=>a.indexOf(v)===i)
+   .map(l=>[l,{status:'pending_approval',version:null}]))},
+ mode:mode.value,
+ persona:{name:persona.value,autonomy_disclosure_required:true},
+ portal:{mode:portal.value,aligned_help_only:true,portal_fraction:0.30,
+  human_escalation:{enabled:true,metric:'crystallization',min_threshold:0.60,
+   on_below_threshold:'refuse_and_ask_human'}},
+ core:{membranes_per_bubble:2,bubble_cap:24,active_bubbles:4,recreate_enabled:true,
+  generation_depth_cap:3,spawn_theta:0.60,
+  ellipse:{ellipse_total:0.9,weights_past_present_future:[0.30,0.30,0.30],
+   lock_policy:'locked after 1 cycle',period_steps:20},
+  symmetry:'projection',inertia:'cooled after lock',confidence:'crystallization'},
+ governance:{public_performance_requires_human_approval:true,
+  prohibited_advice_outside_approved_scripts:['medical','financial','safety'],
+  audit_ledger:{enabled:true,required_fields:['performance_id','timestamp_utc','language',
+   'script_version','config_hash','cultural_authority_approver','human_operator_approver',
+   'approval_expires_at','crystallization_score','escalated_to_human','escalation_reason']}},
+ autonomy:'human-gated performance loop; human owns content and culture'};
+ document.getElementById('config').textContent=JSON.stringify(config,null,1);
+ document.getElementById('speech').textContent='Config built. A human must approve before I perform.';
+ seedBubbles();t=0;};
+document.getElementById('approve').onclick=()=>{if(!config.idea){document.getElementById('speech').textContent='Build a config first.';return;}
+ const mean=bubbles.reduce((a,b)=>a+b.c,0)/bubbles.length;
+ if(mean<config.portal.human_escalation.min_threshold){approved=false;
+  document.getElementById('speech').textContent='Crystallization '+mean.toFixed(3)+
+  ' is below the 0.60 human-escalation threshold — I refuse and ask a human.';
+  return;}
+ approved=true;const f=lines[lang.value]||lines.English;
+ document.getElementById('speech').textContent=f(config.persona.name,config.idea)+'  ['+config.mode+' · '+lang.value+' · approved ✓ · story packs pending cultural approval]';};
+document.getElementById('build').click();
+</script></body></html>

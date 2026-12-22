@@ -1,3 +1,6 @@
+<!-- SPDX-License-Identifier: AGPL-3.0-only -->
+<!-- Copyright (c) 2026 Jean-Francois Brisson (Spark AI NLP) -->
+
 # Infinity Membrane v0.1.0 — results
 
 Classical toy only. FAILs kept, bars frozen in `prereg_v0.1.0.md`.

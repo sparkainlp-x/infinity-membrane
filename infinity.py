@@ -93,18 +93,27 @@ def run(seed, bubbles=4, membranes=4, steps=STEPS, f=0.11, G=3.0,
         ellipse_period=20.0, calib=0.6, alpha=1.0,
         recreate=True, bmax=12, spawn_theta=0.60, spawn_cooldown=6,
         geometry="hex", observer=False, observer_hook=None,
-        return_state=False, cull_at=None, cull_frac=0.5):
+        return_state=False, cull_at=None, cull_frac=0.5,
+        symmetry_project=False, ellipse_lock_at=20,
+        inertia=2.0, relax=1.0, anneal_at=None):
     """One infinity-membrane run. Ablations:
     portal_mode none/gated/open; ellipse rotating/fixed/present/
     scrambled (matched null: rotating weights permuted among
-    past/present/future each step, same multiset/total/noise);
+    past/present/future each step, same multiset/total/noise)/
+    locked (v0.5.0: rotating for ellipse_lock_at steps, then
+    phase-locked stationary equal-thirds allocation);
+    symmetry_project (v0.5.0, default off): hard symmetry
+    calibration limit -- after each update x is projected onto
+    its mirror-symmetric component, so random pin/portal masks
+    cannot break mirror symmetry of the state;
     calib=0 off; alpha=0 self-knowing determinative factor off;
     recreate=False no self-recreation; cull_at=t deactivates the
     top cull_frac of active bubbles by crystallized at start of
     step t (audit G6 resilience control)."""
     if portal_mode not in ("none", "gated", "open"):
         raise ValueError(portal_mode)
-    if ellipse not in ("rotating", "fixed", "present", "scrambled"):
+    if ellipse not in ("rotating", "fixed", "present", "scrambled",
+                       "locked"):
         raise ValueError(ellipse)
     if not 0.0 <= rho <= 1.0:
         raise ValueError("rho must be in [0, 1]")
@@ -185,6 +194,10 @@ def run(seed, bubbles=4, membranes=4, steps=STEPS, f=0.11, G=3.0,
         elif ellipse == "scrambled":
             w = ellipse_weights(t, ellipse_period, ellipse_total,
                                 ellipse_ecc)[r_scramble.permutation(3)]
+        elif ellipse == "locked" and t >= ellipse_lock_at:
+            # phase-locked stationary ellipse: allocation locked
+            # to equal thirds after one rotating cycle
+            w = ellipse_weights(t, ellipse_period, ellipse_total, 0.0)
         else:
             w = ellipse_weights(t, ellipse_period, ellipse_total,
                                 ellipse_ecc)
@@ -199,8 +212,16 @@ def run(seed, bubbles=4, membranes=4, steps=STEPS, f=0.11, G=3.0,
                  + bcast + portal_field + 0.5 * portal_field
                  + ellipse_field + calib_field
                  - 4.0 * c_res * h
-                 + 2.0 * (x - x_prev))            # inertia 2 (SETIE)
-        x_new = np.tanh(field) + eta
+                 + (inertia * (0.85 ** max(t - anneal_at, 0))
+                    if anneal_at is not None and t >= anneal_at
+                    else inertia) * (x - x_prev))
+        # inertia 2 (SETIE); v0.5.0 anneal_at cools inertia
+        # exponentially after the ellipse locks (stationary
+        # regime), relax<1 is under-relaxation toward the
+        # fixed point. Both default off / canonical.
+        x_new = (1.0 - relax) * x + relax * (np.tanh(field) + eta)
+        if symmetry_project:
+            x_new = 0.5 * (x_new + np.flip(x_new, axis=-1))
         x_prev, x = x, x_new
         memory = 0.85 * memory + 0.15 * x         # past buffer
         if observer and observer_hook is not None:

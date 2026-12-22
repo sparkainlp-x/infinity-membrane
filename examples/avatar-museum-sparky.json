@@ -1,0 +1,95 @@
+{
+    "context": {
+        "accessibility": {
+            "audio_option": true,
+            "captions": true,
+            "large_text": true,
+            "plain_language": true
+        },
+        "default_language": "en",
+        "fallback_language": "fr",
+        "languages_supported": [
+            "en",
+            "fr"
+        ],
+        "setting": "Small town, bilingual visitors, local stories, accessibility first"
+    },
+    "core": {
+        "active_bubbles": 4,
+        "bubble_cap": 24,
+        "confidence": "crystallization",
+        "ellipse": {
+            "ellipse_total": 0.9,
+            "lock_policy": "locked after 1 cycle",
+            "period_steps": 20,
+            "weights_past_present_future": [
+                0.3,
+                0.3,
+                0.3
+            ]
+        },
+        "generation_depth_cap": 3,
+        "inertia": "cooled after lock",
+        "membranes_per_bubble": 2,
+        "recreate_enabled": true,
+        "spawn_theta": 0.6,
+        "symmetry": "projection"
+    },
+    "culture": {
+        "authority_approval_required": true,
+        "region": "New Brunswick",
+        "story_packs": {
+            "en": {
+                "status": "pending_approval",
+                "version": null
+            },
+            "fr": {
+                "status": "pending_approval",
+                "version": null
+            }
+        }
+    },
+    "governance": {
+        "audit_ledger": {
+            "enabled": true,
+            "required_fields": [
+                "performance_id",
+                "timestamp_utc",
+                "language",
+                "script_version",
+                "config_hash",
+                "cultural_authority_approver",
+                "human_operator_approver",
+                "approval_expires_at",
+                "crystallization_score",
+                "escalated_to_human",
+                "escalation_reason"
+            ]
+        },
+        "prohibited_advice_outside_approved_scripts": [
+            "medical",
+            "financial",
+            "safety"
+        ],
+        "public_performance_requires_human_approval": true
+    },
+    "idea": "Welcome visitors to our community museum",
+    "mode": "Community / AI Community Centre",
+    "persona": {
+        "autonomy_disclosure_required": true,
+        "name": "Sparky",
+        "visual_asset_ref": "page_3_beaver_ring"
+    },
+    "portal": {
+        "aligned_help_only": true,
+        "human_escalation": {
+            "enabled": true,
+            "metric": "crystallization",
+            "min_threshold": 0.6,
+            "on_below_threshold": "refuse_and_ask_human"
+        },
+        "mode": "gated",
+        "portal_fraction": 0.3
+    },
+    "schema_version": "0.1-draft"
+}

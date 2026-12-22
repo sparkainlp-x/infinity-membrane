@@ -1,3 +1,6 @@
+<!-- SPDX-License-Identifier: AGPL-3.0-only -->
+<!-- Copyright (c) 2026 Jean-Francois Brisson (Spark AI NLP) -->
+
 # Infinity Membrane v0.2.0 — results
 
 Classical toy only. FAILs kept, bars frozen in `prereg_v0.2.0.md` before any v0.2.0 arm ran. Fresh paired seeds primary 2410000–2410095, robustness 2420000–2420095 (n=96+96), disjoint from v0.1.0 and pilot seeds. v0.1.0 FAILs (H4 rotation, H8 duplication) remain in the record.

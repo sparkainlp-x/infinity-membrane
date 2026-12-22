@@ -1,3 +1,6 @@
+<!-- SPDX-License-Identifier: AGPL-3.0-only -->
+<!-- Copyright (c) 2026 Jean-Francois Brisson (Spark AI NLP) -->
+
 # Infinity Membrane v0.4.0 — results (Checks 8/9 adjudication)
 
 Classical toy only; no entanglement or nature claim. FAILs kept, bars frozen in `prereg_v0.4.0.md` before any v0.4.0 arm ran. Three arms (uncoupled/open/gated), same fresh paired seeds primary 4410000–4410095, robustness 4420000–4420095 (n=96+96). Protocol: canonical dynamics, rotating ellipse, recreate off (fixed 4 bubbles), portals 0.30. The paste's S > 2 pass criterion is backwards (cosine correlator, not CHSH; exceeds 2 for aligned classical phases) and its PT ≤ 1e-3 bar is below the σ=0.03 noise floor (≈0.042); both reported below, not scored. v0.3.0 FAILs (H3 inheritance, H8 scrambled null) remain in the record.

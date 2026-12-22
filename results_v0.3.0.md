@@ -1,3 +1,6 @@
+<!-- SPDX-License-Identifier: AGPL-3.0-only -->
+<!-- Copyright (c) 2026 Jean-Francois Brisson (Spark AI NLP) -->
+
 # Infinity Membrane v0.3.0 — results (audit adjudication)
 
 Classical toy only. FAILs kept, bars frozen in `prereg_v0.3.0.md` before any v0.3.0 arm ran. Fresh paired seeds primary 3410000–3410095, robustness 3420000–3420095 (n=96+96), disjoint from v0.1.0, v0.2.0 and pilot seeds. The uploaded audit HTML was a different binary model with confounded nulls (scrambled also raised noise and cut calibration; D had alpha baked in); its controls were ported matched into the Python model and its ungrounded thresholds (G4 0.25, G5 0.15, G8 0.20) are reported below, not scored. v0.1.0 FAILs (H4 rotation, H8 duplication) remain.

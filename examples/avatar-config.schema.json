@@ -1,0 +1,261 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "avatar-config.schema.json",
+    "title": "Universal Avatar Frame config (0.1-draft)",
+    "description": "Structural schema only. Semantic rules (ellipse weights sum to ellipse_total=0.9 not 1.0, locked weights are equal thirds, escalation threshold vs crystallization scale, generation cap 0 disables recreation, story-pack approval gates performance) are enforced by avatar_config.py.",
+    "type": "object",
+    "required": [
+        "schema_version",
+        "idea",
+        "context",
+        "culture",
+        "mode",
+        "persona",
+        "portal",
+        "core",
+        "governance"
+    ],
+    "properties": {
+        "schema_version": {
+            "const": "0.1-draft"
+        },
+        "idea": {
+            "type": "string",
+            "minLength": 1
+        },
+        "context": {
+            "type": "object",
+            "required": [
+                "languages_supported",
+                "accessibility"
+            ],
+            "properties": {
+                "languages_supported": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    },
+                    "minItems": 1
+                },
+                "default_language": {
+                    "type": "string"
+                },
+                "fallback_language": {
+                    "type": "string"
+                },
+                "accessibility": {
+                    "type": "object",
+                    "properties": {
+                        "captions": {
+                            "type": "boolean"
+                        },
+                        "plain_language": {
+                            "type": "boolean"
+                        },
+                        "large_text": {
+                            "type": "boolean"
+                        },
+                        "audio_option": {
+                            "type": "boolean"
+                        }
+                    }
+                }
+            }
+        },
+        "culture": {
+            "type": "object",
+            "required": [
+                "authority_approval_required",
+                "story_packs"
+            ],
+            "properties": {
+                "authority_approval_required": {
+                    "const": true
+                },
+                "story_packs": {
+                    "type": "object",
+                    "additionalProperties": {
+                        "type": "object",
+                        "required": [
+                            "status",
+                            "version"
+                        ],
+                        "properties": {
+                            "status": {
+                                "enum": [
+                                    "pending_approval",
+                                    "approved",
+                                    "rejected"
+                                ]
+                            },
+                            "version": {
+                                "type": [
+                                    "string",
+                                    "null"
+                                ]
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "mode": {
+        "type": "string"
+    },
+    "persona": {
+        "type": "object",
+        "required": [
+            "name",
+            "autonomy_disclosure_required"
+        ],
+        "properties": {
+            "name": {
+                "type": "string",
+                "minLength": 1
+            },
+            "autonomy_disclosure_required": {
+                "const": true
+            }
+        }
+    },
+    "portal": {
+        "type": "object",
+        "required": [
+            "mode",
+            "human_escalation"
+        ],
+        "properties": {
+            "mode": {
+                "enum": [
+                    "gated",
+                    "open",
+                    "none"
+                ]
+            },
+            "aligned_help_only": {
+                "type": "boolean"
+            },
+            "human_escalation": {
+                "type": "object",
+                "required": [
+                    "enabled",
+                    "metric",
+                    "min_threshold",
+                    "on_below_threshold"
+                ],
+                "properties": {
+                    "enabled": {
+                        "const": true
+                    },
+                    "metric": {
+                        "const": "crystallization"
+                    },
+                    "min_threshold": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 1
+                    },
+                    "on_below_threshold": {
+                        "const": "refuse_and_ask_human"
+                    }
+                }
+            }
+        }
+    },
+    "core": {
+        "type": "object",
+        "required": [
+            "membranes_per_bubble",
+            "bubble_cap",
+            "active_bubbles",
+            "ellipse",
+            "confidence"
+        ],
+        "properties": {
+            "membranes_per_bubble": {
+                "type": "integer",
+                "minimum": 1
+            },
+            "bubble_cap": {
+                "type": "integer",
+                "minimum": 1
+            },
+            "active_bubbles": {
+                "type": "integer",
+                "minimum": 1
+            },
+            "recreate_enabled": {
+                "type": "boolean"
+            },
+            "generation_depth_cap": {
+                "type": [
+                    "integer",
+                    "null"
+                ],
+                "minimum": 0
+            },
+            "ellipse": {
+                "type": "object",
+                "required": [
+                    "weights_past_present_future"
+                ],
+                "properties": {
+                    "ellipse_total": {
+                        "type": "number",
+                        "exclusiveMinimum": 0
+                    },
+                    "weights_past_present_future": {
+                        "type": "array",
+                        "items": {
+                            "type": "number",
+                            "minimum": 0
+                        },
+                        "minItems": 3,
+                        "maxItems": 3
+                    }
+                }
+            },
+            "confidence": {
+                "const": "crystallization"
+            }
+        }
+    },
+    "governance": {
+        "type": "object",
+        "required": [
+            "public_performance_requires_human_approval",
+            "prohibited_advice_outside_approved_scripts",
+            "audit_ledger"
+        ],
+        "properties": {
+            "public_performance_requires_human_approval": {
+                "const": true
+            },
+            "prohibited_advice_outside_approved_scripts": {
+                "type": "array",
+                "items": {
+                    "type": "string"
+                }
+            },
+            "audit_ledger": {
+                "type": "object",
+                "required": [
+                    "enabled",
+                    "required_fields"
+                ],
+                "properties": {
+                    "enabled": {
+                        "const": true
+                    },
+                    "required_fields": {
+                        "type": "array",
+                        "items": {
+                            "type": "string"
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

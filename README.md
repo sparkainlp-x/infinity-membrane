@@ -184,6 +184,65 @@ Paste-original values: S_wave gated 2.826, uncoupled 2.805 —
 above 2 with no entanglement anywhere; proper CHSH S = 2.000
 saturates the classical ceiling and never exceeds it.
 
+## Measured results — v0.5.0 legitimate repair + scaling, 9/10, FAIL kept
+
+Jean asked how the v0.4.0 PT/MI FAILs can legitimately succeed,
+then clarified the direction: maximize bubble universes creating
+bubbles, fluid indefinitely in calculation, two layers (pure
+scientific frame + avatar software on top), support quickly.
+Frozen in `prereg_v0.5.0.md` before any scored arm ran; pilot
+seeds 990000s disclosed and excluded; **bars unchanged from
+v0.4.0**. Diagnosis: half-period PT tests a symmetry the ellipse
+drive does not have (weights at t+T/2 are not a permutation of
+w(t)); final residual MI is common-cause dominated. Repairs:
+full-cycle stationary return + transient conditional MI, plus
+mechanisms — ellipse locked after one cycle, symmetry
+projection, inertia cooling after the lock. Fresh seeds
+5410000s/5420000s n=96+96, three arms + ablation; scaling
+5430000s/5440000s. Full table `results_v0.5.0.md`.
+
+| Hypothesis | Primary | Robustness | Verdict |
+|---|---|---|---|
+| H1 gated cryst >= 0.85 | 0.868 | 0.868 | PASS |
+| H2 full-cycle residual <= 0.10, < open | 0.062 | 0.060 | PASS |
+| H3 transient conditional MI >= +0.010 | +0.021 | +0.025 | PASS |
+| H4 visibility | 1.000 | 1.000 | PASS |
+| H5 CHSH ceiling S <= 2 | 2.000 | 2.000 | PASS |
+| H6 gated − uncoupled cryst >= +0.030 | +0.126 | +0.123 | PASS |
+| H7 mechanism gain vs ablation >= 0.05 | +0.104 | +0.105 | PASS |
+| H8 long horizon 400 steps | cryst 0.871, gen 2.69 | 0.868, 2.69 | **FAIL** |
+| H9 cap scaling 12→96 | cryst 0.869→0.871, gen 2.69→4.56, 0.88× time/bubble-step | — | PASS |
+| H10 one bubble → 48 | gen 5.0, cryst 0.870 | gen 5.0, 0.870 | PASS |
+
+H8 FAIL is precise: 400-step stability passes (cryst 0.871,
+last-50 0.871, cap reached) but mean generation at cap 24 is
+2.69, below the frozen bar 3 — generation depth is cap-limited,
+as H9/H10 show (cap 96 gen 4.56; one bubble to cap 48 gen 5.0).
+Compute is fluid and near-linear: 80µs/bubble-step at cap 12,
+70µs at cap 96, ~8.8ms/spawn at cap 96. Projection costs cryst
+(ablation 0.913 vs mechanism 0.868) and buys exact symmetry +
+stationary return (ablation residual 0.166 vs 0.062).
+Transfer entropy unscored +0.006/+0.006 nats. v0.4.0/v0.3.0
+FAILs remain in the record above.
+
+## Two layers — science frame + avatar software
+
+Layer 1 (this repo core): pure, extensible, ultra-performant
+holographic membrane frame; add any software idea as a
+preregistered plugin (`ARCHITECTURE.md`). Layer 2:
+`avatar-frame.html` Universal Avatar Frame prototype — input
+idea/context/culture/commerce/language → config → empathetic
+performing avatar, empathy gates, cultural authority,
+human-gated autonomy (`UNIVERSAL_AVATAR_FRAME.md`). Avatar
+config example + schema + validator: `examples/` +
+`avatar_config.py` (ellipse weights sum to canonical total
+0.9, not 1.0; escalation threshold 0.60; pending story packs
+= draft only, no public performance).
+Support/investor one-pager: `SUPPORT.md` (no invented traction/
+funding; terms in writing, no up-front fee). Matrix / AI
+Community Centre proposal: https://zenodo.org/records/23644437
+(proposal/design, not results).
+
 ## Play
 
 Open `infinity-game.html` — bubbles orbit on the time ellipse,
@@ -201,7 +260,10 @@ python run_v010.py        # v0.1.0 frozen prereg, writes results
 python run_v020.py        # v0.2.0 frozen prereg, writes results
 python run_v030.py        # v0.3.0 audit adjudication, writes results
 python run_v040.py        # v0.4.0 Checks 8/9 adjudication, writes results
-python -m pytest -q       # 23 tests
+python run_v050.py        # v0.5.0 repair + scaling, writes results
+python -m pytest -q       # 35 tests (28 core + 7 avatar config)
 ```
 
-AGPL-3.0-only. Jean-Francois Brisson (Spark AI NLP), 2026.
+## Licence
+
+AGPL-3.0-only. Copyright (c) 2026 Jean-Francois Brisson (Spark AI NLP). See LICENSE.

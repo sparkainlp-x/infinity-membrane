@@ -1,0 +1,5650 @@
+{
+ "prereg": "v0.5.0",
+ "protocol": {
+  "membranes": 2,
+  "ellipse": "locked",
+  "portals": 0.3,
+  "portal_mode": "gated",
+  "calib": 3.0,
+  "bmax": 24,
+  "recreate": false,
+  "steps": 80,
+  "symmetry_project": true,
+  "anneal_at": 20
+ },
+ "splits": {
+  "primary": {
+   "uncoupled": {
+    "crystallized": 0.7421875,
+    "symmetry_error": 0.0,
+    "full_cycle_residual": 0.13315666908212956,
+    "pt_half_residual": 0.0828850292531559,
+    "transfer_entropy": 0.022688904019233527,
+    "conditional_mi": 0.04441935816755508,
+    "final_residual_mi": 0.17567141495676983,
+    "visibility": 0.9931866880859554,
+    "bubbles_final": 4.0,
+    "chsh_proper_S": 2.0
+   },
+   "open": {
+    "crystallized": 0.5349019368489584,
+    "symmetry_error": 0.0,
+    "full_cycle_residual": 0.19404227491500312,
+    "pt_half_residual": 0.11921693951169933,
+    "transfer_entropy": 0.03029428640377065,
+    "conditional_mi": 0.10548698855921557,
+    "final_residual_mi": 0.35507707890022067,
+    "visibility": 0.8875487950799247,
+    "bubbles_final": 4.0,
+    "chsh_proper_S": 1.7013888888888888
+   },
+   "gated": {
+    "crystallized": 0.8681437174479166,
+    "symmetry_error": 0.0,
+    "full_cycle_residual": 0.062456476562758885,
+    "pt_half_residual": 0.048812209167427234,
+    "transfer_entropy": 0.02881373986074449,
+    "conditional_mi": 0.06537092366755091,
+    "final_residual_mi": 0.16453403777153808,
+    "visibility": 0.9995365759768268,
+    "bubbles_final": 4.0,
+    "chsh_proper_S": 2.0
+   },
+   "gated_ablation": {
+    "crystallized": 0.9130503336588541,
+    "symmetry_error": 0.13244843342653748,
+    "full_cycle_residual": 0.16609920063264308,
+    "pt_half_residual": 0.6229262179743998,
+    "transfer_entropy": 0.017641848835741724,
+    "conditional_mi": 0.06017355671351612,
+    "final_residual_mi": 0.06873775395880813,
+    "visibility": 0.9997310246988441,
+    "bubbles_final": 4.0,
+    "chsh_proper_S": 2.0
+   }
+  },
+  "robustness": {
+   "uncoupled": {
+    "crystallized": 0.7450154622395834,
+    "symmetry_error": 0.0,
+    "full_cycle_residual": 0.13861478426273535,
+    "pt_half_residual": 0.08533769591099312,
+    "transfer_entropy": 0.022358541816378835,
+    "conditional_mi": 0.04160522087794356,
+    "final_residual_mi": 0.17539903614811378,
+    "visibility": 0.9950877989078378,
+    "bubbles_final": 4.0,
+    "chsh_proper_S": 2.0
+   },
+   "open": {
+    "crystallized": 0.5371907552083334,
+    "symmetry_error": 0.0,
+    "full_cycle_residual": 0.19763279196898154,
+    "pt_half_residual": 0.12147994490980285,
+    "transfer_entropy": 0.030699684686073158,
+    "conditional_mi": 0.10804334218303839,
+    "final_residual_mi": 0.35752768314462696,
+    "visibility": 0.8808854219977142,
+    "bubbles_final": 4.0,
+    "chsh_proper_S": 1.5902777777777777
+   },
+   "gated": {
+    "crystallized": 0.867584228515625,
+    "symmetry_error": 0.0,
+    "full_cycle_residual": 0.060173184625799576,
+    "pt_half_residual": 0.0470935290010859,
+    "transfer_entropy": 0.028787160997533184,
+    "conditional_mi": 0.06622187364861927,
+    "final_residual_mi": 0.16638927991924132,
+    "visibility": 0.9995695375222375,
+    "bubbles_final": 4.0,
+    "chsh_proper_S": 2.0
+   },
+   "gated_ablation": {
+    "crystallized": 0.9131825764973959,
+    "symmetry_error": 0.13244853896156059,
+    "full_cycle_residual": 0.16563059669004584,
+    "pt_half_residual": 0.623886954522517,
+    "transfer_entropy": 0.017977848382876017,
+    "conditional_mi": 0.06208730590339606,
+    "final_residual_mi": 0.06994823251748698,
+    "visibility": 0.9997266144429494,
+    "bubbles_final": 4.0,
+    "chsh_proper_S": 2.0
+   }
+  }
+ },
+ "per_seed": {
+  "primary": {
+   "uncoupled": [
+    {
+     "crystallized": 0.6748046875,
+     "full_cycle_residual": 0.06344623061223675,
+     "conditional_mi": 0.056034663619788816,
+     "transfer_entropy": 0.029155492913302567,
+     "visibility": 0.9754652767173649
+    },
+    {
+     "crystallized": 0.7412109375,
+     "full_cycle_residual": 0.15298155569145522,
+     "conditional_mi": 0.029892366809677925,
+     "transfer_entropy": 0.02074947371487309,
+     "visibility": 0.9984089620850107
+    },
+    {
+     "crystallized": 0.7578125,
+     "full_cycle_residual": 0.08250022054402388,
+     "conditional_mi": 0.04351154521532462,
+     "transfer_entropy": 0.023971613729897978,
+     "visibility": 0.9918848316580284
+    },
+    {
+     "crystallized": 0.73828125,
+     "full_cycle_residual": 0.154032898661349,
+     "conditional_mi": 0.05721569023104202,
+     "transfer_entropy": 0.03019210703301499,
+     "visibility": 0.999277909377493
+    },
+    {
+     "crystallized": 0.783203125,
+     "full_cycle_residual": 0.0862906293566811,
+     "conditional_mi": 0.02886514270697893,
+     "transfer_entropy": 0.020483936630774673,
+     "visibility": 0.9993734770633295
+    },
+    {
+     "crystallized": 0.7451171875,
+     "full_cycle_residual": 0.2139574346791541,
+     "conditional_mi": 0.052233539903976375,
+     "transfer_entropy": 0.024698580495385054,
+     "visibility": 0.9973537311508319
+    },
+    {
+     "crystallized": 0.720703125,
+     "full_cycle_residual": 0.16688935742226538,
+     "conditional_mi": 0.038100109936252985,
+     "transfer_entropy": 0.02484393406902875,
+     "visibility": 0.9952522435786755
+    },
+    {
+     "crystallized": 0.734375,
+     "full_cycle_residual": 0.12241449224189563,
+     "conditional_mi": 0.03123610425336085,
+     "transfer_entropy": 0.023758012579986842,
+     "visibility": 0.9981710319708998
+    },
+    {
+     "crystallized": 0.6689453125,
+     "full_cycle_residual": 0.1328997265697715,
+     "conditional_mi": 0.04542044668701476,
+     "transfer_entropy": 0.024167170054960784,
+     "visibility": 0.9874533033765269
+    },
+    {
+     "crystallized": 0.7470703125,
+     "full_cycle_residual": 0.2182066079394695,
+     "conditional_mi": 0.06322470083937512,
+     "transfer_entropy": 0.02443537245751554,
+     "visibility": 0.9990686627692974
+    },
+    {
+     "crystallized": 0.7763671875,
+     "full_cycle_residual": 0.1276216841513375,
+     "conditional_mi": 0.03918720270804625,
+     "transfer_entropy": 0.02422091431366885,
+     "visibility": 0.9975349596840968
+    },
+    {
+     "crystallized": 0.728515625,
+     "full_cycle_residual": 0.1887117176922797,
+     "conditional_mi": 0.05304526189205185,
+     "transfer_entropy": 0.023388352606867016,
+     "visibility": 0.9990258427431176
+    },
+    {
+     "crystallized": 0.7568359375,
+     "full_cycle_residual": 0.08599958218784634,
+     "conditional_mi": 0.04166925235179169,
+     "transfer_entropy": 0.024993001928363085,
+     "visibility": 0.9995668503292413
+    },
+    {
+     "crystallized": 0.77734375,
+     "full_cycle_residual": 0.06422707837624439,
+     "conditional_mi": 0.033501434558044774,
+     "transfer_entropy": 0.01981525372886315,
+     "visibility": 0.9971280122209448
+    },
+    {
+     "crystallized": 0.759765625,
+     "full_cycle_residual": 0.07962562880466842,
+     "conditional_mi": 0.03047181186016588,
+     "transfer_entropy": 0.020793344578282143,
+     "visibility": 0.9886684019015543
+    },
+    {
+     "crystallized": 0.7490234375,
+     "full_cycle_residual": 0.10438355870896036,
+     "conditional_mi": 0.04233624886960181,
+     "transfer_entropy": 0.018477938961581324,
+     "visibility": 0.998861286785335
+    },
+    {
+     "crystallized": 0.7392578125,
+     "full_cycle_residual": 0.17236257743929137,
+     "conditional_mi": 0.04850525909823692,
+     "transfer_entropy": 0.02495509985743624,
+     "visibility": 0.9971207902378771
+    },
+    {
+     "crystallized": 0.765625,
+     "full_cycle_residual": 0.22055473028682138,
+     "conditional_mi": 0.0351690152184824,
+     "transfer_entropy": 0.01935106860626556,
+     "visibility": 0.9998456733657698
+    },
+    {
+     "crystallized": 0.78125,
+     "full_cycle_residual": 0.13435172247440885,
+     "conditional_mi": 0.05313413516614358,
+     "transfer_entropy": 0.02209066377907873,
+     "visibility": 0.9994614493946333
+    },
+    {
+     "crystallized": 0.7451171875,
+     "full_cycle_residual": 0.19099724744416438,
+     "conditional_mi": 0.0300217628317905,
+     "transfer_entropy": 0.021816445337876734,
+     "visibility": 0.9977272458640263
+    },
+    {
+     "crystallized": 0.728515625,
+     "full_cycle_residual": 0.08913524471694104,
+     "conditional_mi": 0.10685526905889564,
+     "transfer_entropy": 0.024889083350460865,
+     "visibility": 0.9738473280284585
+    },
+    {
+     "crystallized": 0.69921875,
+     "full_cycle_residual": 0.09426110278379854,
+     "conditional_mi": 0.0618912841028261,
+     "transfer_entropy": 0.02498883449302772,
+     "visibility": 0.9687396456530807
+    },
+    {
+     "crystallized": 0.7353515625,
+     "full_cycle_residual": 0.2293702944973131,
+     "conditional_mi": 0.04488013646644746,
+     "transfer_entropy": 0.025728919883243922,
+     "visibility": 0.9972274018893162
+    },
+    {
+     "crystallized": 0.7998046875,
+     "full_cycle_residual": 0.14219568358291584,
+     "conditional_mi": 0.03174274407892125,
+     "transfer_entropy": 0.018185595242179494,
+     "visibility": 0.9997614932200329
+    },
+    {
+     "crystallized": 0.7373046875,
+     "full_cycle_residual": 0.06962295935176886,
+     "conditional_mi": 0.041585798451686015,
+     "transfer_entropy": 0.019507582922965023,
+     "visibility": 0.953926473595613
+    },
+    {
+     "crystallized": 0.7529296875,
+     "full_cycle_residual": 0.0944026413995101,
+     "conditional_mi": 0.03628070619369351,
+     "transfer_entropy": 0.024701176254495926,
+     "visibility": 0.9887331225039436
+    },
+    {
+     "crystallized": 0.751953125,
+     "full_cycle_residual": 0.16224634667898902,
+     "conditional_mi": 0.0507107164817401,
+     "transfer_entropy": 0.022619101163504785,
+     "visibility": 0.9988885329461491
+    },
+    {
+     "crystallized": 0.7294921875,
+     "full_cycle_residual": 0.17086094483072017,
+     "conditional_mi": 0.036037149373303684,
+     "transfer_entropy": 0.02123388805248022,
+     "visibility": 0.9800138659364244
+    },
+    {
+     "crystallized": 0.7744140625,
+     "full_cycle_residual": 0.05760315755292598,
+     "conditional_mi": 0.056242602856037154,
+     "transfer_entropy": 0.02143593194040165,
+     "visibility": 0.9996491928635329
+    },
+    {
+     "crystallized": 0.7744140625,
+     "full_cycle_residual": 0.088789824526169,
+     "conditional_mi": 0.038570137562873474,
+     "transfer_entropy": 0.021947239566185692,
+     "visibility": 0.9996899922916109
+    },
+    {
+     "crystallized": 0.7548828125,
+     "full_cycle_residual": 0.11570167007900296,
+     "conditional_mi": 0.053400925518857556,
+     "transfer_entropy": 0.023562409595199105,
+     "visibility": 0.9971041894965886
+    },
+    {
+     "crystallized": 0.728515625,
+     "full_cycle_residual": 0.09073030234764959,
+     "conditional_mi": 0.047983298845530896,
+     "transfer_entropy": 0.023824112656866462,
+     "visibility": 0.9954944570877504
+    },
+    {
+     "crystallized": 0.7314453125,
+     "full_cycle_residual": 0.08891892637682156,
+     "conditional_mi": 0.046270867570565526,
+     "transfer_entropy": 0.02155447606562111,
+     "visibility": 0.9940314605909935
+    },
+    {
+     "crystallized": 0.70703125,
+     "full_cycle_residual": 0.221722138312973,
+     "conditional_mi": 0.04409008920391589,
+     "transfer_entropy": 0.019341111738332636,
+     "visibility": 0.9919745238434029
+    },
+    {
+     "crystallized": 0.697265625,
+     "full_cycle_residual": 0.1263282426847713,
+     "conditional_mi": 0.03191488325596518,
+     "transfer_entropy": 0.02286128358987692,
+     "visibility": 0.991311959636463
+    },
+    {
+     "crystallized": 0.70703125,
+     "full_cycle_residual": 0.16953558046530057,
+     "conditional_mi": 0.04407724577876474,
+     "transfer_entropy": 0.02456459594511733,
+     "visibility": 0.9859594475202896
+    },
+    {
+     "crystallized": 0.7763671875,
+     "full_cycle_residual": 0.13795591687146072,
+     "conditional_mi": 0.041535304523769793,
+     "transfer_entropy": 0.02337620790657373,
+     "visibility": 0.9983465712224029
+    },
+    {
+     "crystallized": 0.7880859375,
+     "full_cycle_residual": 0.050635750208791054,
+     "conditional_mi": 0.034938142712712554,
+     "transfer_entropy": 0.022561912836353528,
+     "visibility": 0.997770230289302
+    },
+    {
+     "crystallized": 0.74609375,
+     "full_cycle_residual": 0.15060770041213495,
+     "conditional_mi": 0.04291918429541314,
+     "transfer_entropy": 0.021787666761382152,
+     "visibility": 0.9983854143966471
+    },
+    {
+     "crystallized": 0.7666015625,
+     "full_cycle_residual": 0.06743639694447195,
+     "conditional_mi": 0.044706553935973364,
+     "transfer_entropy": 0.022970349878148836,
+     "visibility": 0.999865276633514
+    },
+    {
+     "crystallized": 0.736328125,
+     "full_cycle_residual": 0.07718789378943765,
+     "conditional_mi": 0.08723229499961643,
+     "transfer_entropy": 0.02106300774483265,
+     "visibility": 0.9871170581762643
+    },
+    {
+     "crystallized": 0.751953125,
+     "full_cycle_residual": 0.17413399744145885,
+     "conditional_mi": 0.030529035510100735,
+     "transfer_entropy": 0.02336883467463288,
+     "visibility": 0.9997365062464314
+    },
+    {
+     "crystallized": 0.748046875,
+     "full_cycle_residual": 0.10950447366256562,
+     "conditional_mi": 0.03562748843544897,
+     "transfer_entropy": 0.022146726773492945,
+     "visibility": 0.9976280398129196
+    },
+    {
+     "crystallized": 0.7197265625,
+     "full_cycle_residual": 0.11965917420724607,
+     "conditional_mi": 0.05559332595179738,
+     "transfer_entropy": 0.022317776182981853,
+     "visibility": 0.9795342184432714
+    },
+    {
+     "crystallized": 0.740234375,
+     "full_cycle_residual": 0.12982712193248677,
+     "conditional_mi": 0.03435439176234207,
+     "transfer_entropy": 0.017862700724723138,
+     "visibility": 0.9956246219414393
+    },
+    {
+     "crystallized": 0.728515625,
+     "full_cycle_residual": 0.20545255838296095,
+     "conditional_mi": 0.03456944855720688,
+     "transfer_entropy": 0.020280155733736656,
+     "visibility": 0.9922862786704958
+    },
+    {
+     "crystallized": 0.76171875,
+     "full_cycle_residual": 0.17284517318932113,
+     "conditional_mi": 0.048568064960858935,
+     "transfer_entropy": 0.022136333730897587,
+     "visibility": 0.9942882053320976
+    },
+    {
+     "crystallized": 0.7568359375,
+     "full_cycle_residual": 0.1209827707288769,
+     "conditional_mi": 0.032770454765117814,
+     "transfer_entropy": 0.021925013815057376,
+     "visibility": 0.9949173778064715
+    },
+    {
+     "crystallized": 0.7158203125,
+     "full_cycle_residual": 0.12219329365612416,
+     "conditional_mi": 0.03908897614049958,
+     "transfer_entropy": 0.023712163572826437,
+     "visibility": 0.9985453619148165
+    },
+    {
+     "crystallized": 0.734375,
+     "full_cycle_residual": 0.0775556795659835,
+     "conditional_mi": 0.03501408789847205,
+     "transfer_entropy": 0.02104585437555745,
+     "visibility": 0.9824490629795755
+    },
+    {
+     "crystallized": 0.744140625,
+     "full_cycle_residual": 0.1769320364595184,
+     "conditional_mi": 0.043375746226785715,
+     "transfer_entropy": 0.01970304753823361,
+     "visibility": 0.9992583977077588
+    },
+    {
+     "crystallized": 0.7841796875,
+     "full_cycle_residual": 0.10032547328358041,
+     "conditional_mi": 0.05461462726910274,
+     "transfer_entropy": 0.022271650694770162,
+     "visibility": 0.9951111248242547
+    },
+    {
+     "crystallized": 0.7177734375,
+     "full_cycle_residual": 0.10088703064179161,
+     "conditional_mi": 0.035146484013292324,
+     "transfer_entropy": 0.023021156890853017,
+     "visibility": 0.9885465308506783
+    },
+    {
+     "crystallized": 0.732421875,
+     "full_cycle_residual": 0.18981537281477248,
+     "conditional_mi": 0.047467055037981015,
+     "transfer_entropy": 0.021647567129138515,
+     "visibility": 0.9987837204238663
+    },
+    {
+     "crystallized": 0.7529296875,
+     "full_cycle_residual": 0.08398071859284971,
+     "conditional_mi": 0.06340122871105264,
+     "transfer_entropy": 0.024391133992358104,
+     "visibility": 0.9975409669990908
+    },
+    {
+     "crystallized": 0.7158203125,
+     "full_cycle_residual": 0.17403465860644715,
+     "conditional_mi": 0.05813277867122949,
+     "transfer_entropy": 0.021608194204731788,
+     "visibility": 0.9939900572052667
+    },
+    {
+     "crystallized": 0.75,
+     "full_cycle_residual": 0.11346679361859227,
+     "conditional_mi": 0.05052381896378942,
+     "transfer_entropy": 0.026157152258738273,
+     "visibility": 0.998322443011582
+    },
+    {
+     "crystallized": 0.7060546875,
+     "full_cycle_residual": 0.08694964838358835,
+     "conditional_mi": 0.047810079769097354,
+     "transfer_entropy": 0.021776208277217993,
+     "visibility": 0.9990155404085305
+    },
+    {
+     "crystallized": 0.7431640625,
+     "full_cycle_residual": 0.10181145609487026,
+     "conditional_mi": 0.053650354710118225,
+     "transfer_entropy": 0.02414366107839268,
+     "visibility": 0.9986156216020132
+    },
+    {
+     "crystallized": 0.6923828125,
+     "full_cycle_residual": 0.2109891125014925,
+     "conditional_mi": 0.04369832985517111,
+     "transfer_entropy": 0.023801379970619024,
+     "visibility": 0.9770819843264229
+    },
+    {
+     "crystallized": 0.7421875,
+     "full_cycle_residual": 0.06280831546140274,
+     "conditional_mi": 0.04453276162069289,
+     "transfer_entropy": 0.025114802642669822,
+     "visibility": 0.9981293161656923
+    },
+    {
+     "crystallized": 0.76953125,
+     "full_cycle_residual": 0.18053608149371386,
+     "conditional_mi": 0.0549271565433809,
+     "transfer_entropy": 0.02134230243984925,
+     "visibility": 0.9994039925015366
+    },
+    {
+     "crystallized": 0.7470703125,
+     "full_cycle_residual": 0.0872459084908316,
+     "conditional_mi": 0.03311655288143581,
+     "transfer_entropy": 0.018975279797937276,
+     "visibility": 0.9942695826826573
+    },
+    {
+     "crystallized": 0.7529296875,
+     "full_cycle_residual": 0.13882788980778152,
+     "conditional_mi": 0.04224346942127258,
+     "transfer_entropy": 0.02542143441366863,
+     "visibility": 0.9975692397076866
+    },
+    {
+     "crystallized": 0.7568359375,
+     "full_cycle_residual": 0.09731157034321104,
+     "conditional_mi": 0.050422136215918144,
+     "transfer_entropy": 0.021931346310374505,
+     "visibility": 0.99894251619836
+    },
+    {
+     "crystallized": 0.7119140625,
+     "full_cycle_residual": 0.1944417599201494,
+     "conditional_mi": 0.04458560378170516,
+     "transfer_entropy": 0.02202276901610381,
+     "visibility": 0.9975057146797899
+    },
+    {
+     "crystallized": 0.7470703125,
+     "full_cycle_residual": 0.10225777054011118,
+     "conditional_mi": 0.03362792384908872,
+     "transfer_entropy": 0.02131250725245197,
+     "visibility": 0.9990454316349558
+    },
+    {
+     "crystallized": 0.7783203125,
+     "full_cycle_residual": 0.14476194855072544,
+     "conditional_mi": 0.03665252026997583,
+     "transfer_entropy": 0.02323595263800335,
+     "visibility": 0.9991556264478649
+    },
+    {
+     "crystallized": 0.7607421875,
+     "full_cycle_residual": 0.07864968806367786,
+     "conditional_mi": 0.02989348623609151,
+     "transfer_entropy": 0.024107772444213287,
+     "visibility": 0.9970963524466262
+    },
+    {
+     "crystallized": 0.7431640625,
+     "full_cycle_residual": 0.15091153961298848,
+     "conditional_mi": 0.04879625938085289,
+     "transfer_entropy": 0.024889223920575954,
+     "visibility": 0.9933697981750573
+    },
+    {
+     "crystallized": 0.76953125,
+     "full_cycle_residual": 0.07283336328536996,
+     "conditional_mi": 0.04254476160786955,
+     "transfer_entropy": 0.0260360094770612,
+     "visibility": 0.9997609144561949
+    },
+    {
+     "crystallized": 0.76171875,
+     "full_cycle_residual": 0.1014061211895905,
+     "conditional_mi": 0.026234734454951978,
+     "transfer_entropy": 0.020276748016414374,
+     "visibility": 0.9978578882478103
+    },
+    {
+     "crystallized": 0.7373046875,
+     "full_cycle_residual": 0.23048642491274568,
+     "conditional_mi": 0.05443130242180595,
+     "transfer_entropy": 0.028229762868997043,
+     "visibility": 0.9980965311556788
+    },
+    {
+     "crystallized": 0.740234375,
+     "full_cycle_residual": 0.12797395162341937,
+     "conditional_mi": 0.03754284092010577,
+     "transfer_entropy": 0.024027784863322826,
+     "visibility": 0.9800342020192725
+    },
+    {
+     "crystallized": 0.7685546875,
+     "full_cycle_residual": 0.09334347006711144,
+     "conditional_mi": 0.038263678630609345,
+     "transfer_entropy": 0.02117482811458474,
+     "visibility": 0.9957230024083786
+    },
+    {
+     "crystallized": 0.748046875,
+     "full_cycle_residual": 0.16429232088437049,
+     "conditional_mi": 0.04515362031691587,
+     "transfer_entropy": 0.021339632673201842,
+     "visibility": 0.9979377146534372
+    },
+    {
+     "crystallized": 0.6943359375,
+     "full_cycle_residual": 0.11445860938948868,
+     "conditional_mi": 0.055954007475931745,
+     "transfer_entropy": 0.02362844405115058,
+     "visibility": 0.9637290218892016
+    },
+    {
+     "crystallized": 0.755859375,
+     "full_cycle_residual": 0.09716352193106645,
+     "conditional_mi": 0.02358999433600405,
+     "transfer_entropy": 0.018423424261234052,
+     "visibility": 0.9876860403602051
+    },
+    {
+     "crystallized": 0.73046875,
+     "full_cycle_residual": 0.14113061794004023,
+     "conditional_mi": 0.05632294796673884,
+     "transfer_entropy": 0.022111858252947248,
+     "visibility": 0.9950981994409929
+    },
+    {
+     "crystallized": 0.671875,
+     "full_cycle_residual": 0.18314293176296764,
+     "conditional_mi": 0.04411136867591644,
+     "transfer_entropy": 0.02411746776083371,
+     "visibility": 0.958050134869581
+    },
+    {
+     "crystallized": 0.69921875,
+     "full_cycle_residual": 0.21786779640225715,
+     "conditional_mi": 0.03590968902881641,
+     "transfer_entropy": 0.018545126975043857,
+     "visibility": 0.9979353065221549
+    },
+    {
+     "crystallized": 0.7138671875,
+     "full_cycle_residual": 0.16803845087532165,
+     "conditional_mi": 0.03323353448692656,
+     "transfer_entropy": 0.02302748627993564,
+     "visibility": 0.9858597779898663
+    },
+    {
+     "crystallized": 0.7294921875,
+     "full_cycle_residual": 0.11486861793651101,
+     "conditional_mi": 0.06692582147971704,
+     "transfer_entropy": 0.024686099883793885,
+     "visibility": 0.9988437165467555
+    },
+    {
+     "crystallized": 0.7705078125,
+     "full_cycle_residual": 0.08706861682829332,
+     "conditional_mi": 0.02850268296447948,
+     "transfer_entropy": 0.023645454489092724,
+     "visibility": 0.9992283173633617
+    },
+    {
+     "crystallized": 0.7470703125,
+     "full_cycle_residual": 0.08579979321154815,
+     "conditional_mi": 0.04873946825582827,
+     "transfer_entropy": 0.02484170811478786,
+     "visibility": 0.996227217809271
+    },
+    {
+     "crystallized": 0.7431640625,
+     "full_cycle_residual": 0.188973980419422,
+     "conditional_mi": 0.051895460550712154,
+     "transfer_entropy": 0.01988449735226874,
+     "visibility": 0.9944065022816239
+    },
+    {
+     "crystallized": 0.748046875,
+     "full_cycle_residual": 0.106516842881163,
+     "conditional_mi": 0.024454154071792425,
+     "transfer_entropy": 0.018665292018316595,
+     "visibility": 0.9999270423344548
+    },
+    {
+     "crystallized": 0.7626953125,
+     "full_cycle_residual": 0.17764081216523206,
+     "conditional_mi": 0.04213831390829162,
+     "transfer_entropy": 0.02105034690770817,
+     "visibility": 0.9972131860024945
+    },
+    {
+     "crystallized": 0.75,
+     "full_cycle_residual": 0.12014041916022236,
+     "conditional_mi": 0.05491657421436639,
+     "transfer_entropy": 0.020657548859890348,
+     "visibility": 0.9828186986181657
+    },
+    {
+     "crystallized": 0.779296875,
+     "full_cycle_residual": 0.16093518333662493,
+     "conditional_mi": 0.05096068997865735,
+     "transfer_entropy": 0.021783630678669046,
+     "visibility": 0.9987923175978304
+    },
+    {
+     "crystallized": 0.75,
+     "full_cycle_residual": 0.08117487229731586,
+     "conditional_mi": 0.037883441567692924,
+     "transfer_entropy": 0.023736514467395803,
+     "visibility": 0.9951884151751041
+    },
+    {
+     "crystallized": 0.7216796875,
+     "full_cycle_residual": 0.22172591801632816,
+     "conditional_mi": 0.031356495573128945,
+     "transfer_entropy": 0.0212242421967463,
+     "visibility": 0.9945060540835416
+    },
+    {
+     "crystallized": 0.69140625,
+     "full_cycle_residual": 0.1701319934910506,
+     "conditional_mi": 0.032100730333481056,
+     "transfer_entropy": 0.02243939156442146,
+     "visibility": 0.9641783317840392
+    },
+    {
+     "crystallized": 0.765625,
+     "full_cycle_residual": 0.13450200594671877,
+     "conditional_mi": 0.04130802324900604,
+     "transfer_entropy": 0.030344637777269114,
+     "visibility": 0.99875443299403
+    },
+    {
+     "crystallized": 0.7490234375,
+     "full_cycle_residual": 0.19466362695907286,
+     "conditional_mi": 0.03899791103149453,
+     "transfer_entropy": 0.022031804323444013,
+     "visibility": 0.9994353934837651
+    },
+    {
+     "crystallized": 0.7314453125,
+     "full_cycle_residual": 0.1599575532238753,
+     "conditional_mi": 0.08141145914951112,
+     "transfer_entropy": 0.021472676158807286,
+     "visibility": 0.9983824849214713
+    }
+   ],
+   "open": [
+    {
+     "crystallized": 0.53125,
+     "full_cycle_residual": 0.21924586115293807,
+     "conditional_mi": 0.07033172268528863,
+     "transfer_entropy": 0.028017999507434003,
+     "visibility": 0.9513141882147474
+    },
+    {
+     "crystallized": 0.5576171875,
+     "full_cycle_residual": 0.2049935496604748,
+     "conditional_mi": 0.14550072422713436,
+     "transfer_entropy": 0.03306143839855754,
+     "visibility": 0.993035802380026
+    },
+    {
+     "crystallized": 0.4013671875,
+     "full_cycle_residual": 0.13777954115042917,
+     "conditional_mi": 0.13282463566747918,
+     "transfer_entropy": 0.03422134596767502,
+     "visibility": 0.12929720539675696
+    },
+    {
+     "crystallized": 0.49609375,
+     "full_cycle_residual": 0.28234426710048205,
+     "conditional_mi": 0.08038484994081457,
+     "transfer_entropy": 0.037685677174276865,
+     "visibility": 0.7653343234124087
+    },
+    {
+     "crystallized": 0.609375,
+     "full_cycle_residual": 0.22066027621686088,
+     "conditional_mi": 0.1270154775953075,
+     "transfer_entropy": 0.028494921382838514,
+     "visibility": 0.9975733135554943
+    },
+    {
+     "crystallized": 0.5234375,
+     "full_cycle_residual": 0.15803972608877886,
+     "conditional_mi": 0.0936908095123173,
+     "transfer_entropy": 0.03432524763050489,
+     "visibility": 0.7634844916635014
+    },
+    {
+     "crystallized": 0.390625,
+     "full_cycle_residual": 0.19587111714683217,
+     "conditional_mi": 0.08346000148651261,
+     "transfer_entropy": 0.02906695780417654,
+     "visibility": 0.8032270836444853
+    },
+    {
+     "crystallized": 0.544921875,
+     "full_cycle_residual": 0.2751565485123376,
+     "conditional_mi": 0.13034151530525684,
+     "transfer_entropy": 0.027463054293896314,
+     "visibility": 0.6891413580295918
+    },
+    {
+     "crystallized": 0.5029296875,
+     "full_cycle_residual": 0.2712229841894084,
+     "conditional_mi": 0.11811194651398542,
+     "transfer_entropy": 0.029198443120647493,
+     "visibility": 0.7750427156056224
+    },
+    {
+     "crystallized": 0.5087890625,
+     "full_cycle_residual": 0.10305943601048746,
+     "conditional_mi": 0.12336806273242368,
+     "transfer_entropy": 0.028644992184085265,
+     "visibility": 0.9055544465344588
+    },
+    {
+     "crystallized": 0.4814453125,
+     "full_cycle_residual": 0.16348088201823302,
+     "conditional_mi": 0.10273353506577536,
+     "transfer_entropy": 0.03067391917783574,
+     "visibility": 0.9318221016611846
+    },
+    {
+     "crystallized": 0.49609375,
+     "full_cycle_residual": 0.27928907994210134,
+     "conditional_mi": 0.10896758264593742,
+     "transfer_entropy": 0.02966371461345133,
+     "visibility": 0.8773799756893949
+    },
+    {
+     "crystallized": 0.5595703125,
+     "full_cycle_residual": 0.3448477404957125,
+     "conditional_mi": 0.10240778032219838,
+     "transfer_entropy": 0.026927367668781153,
+     "visibility": 0.9657161518555977
+    },
+    {
+     "crystallized": 0.48046875,
+     "full_cycle_residual": 0.1423238729464214,
+     "conditional_mi": 0.10000291325570632,
+     "transfer_entropy": 0.028978966034990842,
+     "visibility": 0.9599659918903592
+    },
+    {
+     "crystallized": 0.65234375,
+     "full_cycle_residual": 0.2070560800884818,
+     "conditional_mi": 0.10712348211601788,
+     "transfer_entropy": 0.03473000034535597,
+     "visibility": 0.9896369783740671
+    },
+    {
+     "crystallized": 0.4453125,
+     "full_cycle_residual": 0.18942689325032164,
+     "conditional_mi": 0.06155370020239118,
+     "transfer_entropy": 0.03211197165966776,
+     "visibility": 0.4302934310899548
+    },
+    {
+     "crystallized": 0.533203125,
+     "full_cycle_residual": 0.22583384919012736,
+     "conditional_mi": 0.14150262495150673,
+     "transfer_entropy": 0.029458126501863646,
+     "visibility": 0.9414917716708012
+    },
+    {
+     "crystallized": 0.5830078125,
+     "full_cycle_residual": 0.1633885833236918,
+     "conditional_mi": 0.11835516285338558,
+     "transfer_entropy": 0.030099727522423316,
+     "visibility": 0.9811078362915577
+    },
+    {
+     "crystallized": 0.548828125,
+     "full_cycle_residual": 0.2512331754417378,
+     "conditional_mi": 0.12252574713145108,
+     "transfer_entropy": 0.028159714886366538,
+     "visibility": 0.9087645179664312
+    },
+    {
+     "crystallized": 0.5625,
+     "full_cycle_residual": 0.1830370897704262,
+     "conditional_mi": 0.10227981699462141,
+     "transfer_entropy": 0.03008379349595548,
+     "visibility": 0.9364331022695638
+    },
+    {
+     "crystallized": 0.607421875,
+     "full_cycle_residual": 0.16314546336260774,
+     "conditional_mi": 0.11118483265193843,
+     "transfer_entropy": 0.02825221655669194,
+     "visibility": 0.9457646514007984
+    },
+    {
+     "crystallized": 0.4443359375,
+     "full_cycle_residual": 0.15692751532522087,
+     "conditional_mi": 0.10316998180610963,
+     "transfer_entropy": 0.023142171594097122,
+     "visibility": 0.697812757405748
+    },
+    {
+     "crystallized": 0.52734375,
+     "full_cycle_residual": 0.2602154139243905,
+     "conditional_mi": 0.09366879728769223,
+     "transfer_entropy": 0.02865905773672681,
+     "visibility": 0.9741680769330092
+    },
+    {
+     "crystallized": 0.4892578125,
+     "full_cycle_residual": 0.1641177214150967,
+     "conditional_mi": 0.10367374579902688,
+     "transfer_entropy": 0.030003162058408927,
+     "visibility": 0.9282847556171016
+    },
+    {
+     "crystallized": 0.58203125,
+     "full_cycle_residual": 0.10323776486079916,
+     "conditional_mi": 0.09093430188808985,
+     "transfer_entropy": 0.030733908244708286,
+     "visibility": 0.9621977285816593
+    },
+    {
+     "crystallized": 0.509765625,
+     "full_cycle_residual": 0.24356714235986035,
+     "conditional_mi": 0.09723878056296029,
+     "transfer_entropy": 0.028529235949522284,
+     "visibility": 0.9971356781324024
+    },
+    {
+     "crystallized": 0.5244140625,
+     "full_cycle_residual": 0.19848328233034246,
+     "conditional_mi": 0.10729439189844335,
+     "transfer_entropy": 0.03082854703181014,
+     "visibility": 0.8323294780248861
+    },
+    {
+     "crystallized": 0.625,
+     "full_cycle_residual": 0.21134220413939503,
+     "conditional_mi": 0.09355017229251324,
+     "transfer_entropy": 0.03544781553703286,
+     "visibility": 0.9958980637567532
+    },
+    {
+     "crystallized": 0.6279296875,
+     "full_cycle_residual": 0.17089612885885003,
+     "conditional_mi": 0.08462035907770885,
+     "transfer_entropy": 0.029527559765350413,
+     "visibility": 0.9998505480758323
+    },
+    {
+     "crystallized": 0.669921875,
+     "full_cycle_residual": 0.25116892844168487,
+     "conditional_mi": 0.13150254548599447,
+     "transfer_entropy": 0.029687817142566603,
+     "visibility": 0.9761726326102779
+    },
+    {
+     "crystallized": 0.5947265625,
+     "full_cycle_residual": 0.11919634961339305,
+     "conditional_mi": 0.11980098264155975,
+     "transfer_entropy": 0.030100858194540874,
+     "visibility": 0.9878735352940843
+    },
+    {
+     "crystallized": 0.4150390625,
+     "full_cycle_residual": 0.1844499239047036,
+     "conditional_mi": 0.11660335581794665,
+     "transfer_entropy": 0.0332737900038983,
+     "visibility": 0.954447402221023
+    },
+    {
+     "crystallized": 0.5322265625,
+     "full_cycle_residual": 0.1010481461261797,
+     "conditional_mi": 0.09190243839536073,
+     "transfer_entropy": 0.025947550323107877,
+     "visibility": 0.9038103898135148
+    },
+    {
+     "crystallized": 0.4404296875,
+     "full_cycle_residual": 0.2607535682170495,
+     "conditional_mi": 0.06957599918810146,
+     "transfer_entropy": 0.0402445823610108,
+     "visibility": 0.6833589955363397
+    },
+    {
+     "crystallized": 0.5224609375,
+     "full_cycle_residual": 0.22855835168874922,
+     "conditional_mi": 0.08156084696864153,
+     "transfer_entropy": 0.03292729825941182,
+     "visibility": 0.9963182591248113
+    },
+    {
+     "crystallized": 0.53515625,
+     "full_cycle_residual": 0.2995318968655617,
+     "conditional_mi": 0.14193462687767255,
+     "transfer_entropy": 0.029282672609357675,
+     "visibility": 0.9884708538779264
+    },
+    {
+     "crystallized": 0.61328125,
+     "full_cycle_residual": 0.21129154622697044,
+     "conditional_mi": 0.12062000688241303,
+     "transfer_entropy": 0.029245374708424365,
+     "visibility": 0.9959091547398218
+    },
+    {
+     "crystallized": 0.59765625,
+     "full_cycle_residual": 0.2820716617013496,
+     "conditional_mi": 0.1092696515248133,
+     "transfer_entropy": 0.03455411418630418,
+     "visibility": 0.9670353055829957
+    },
+    {
+     "crystallized": 0.5087890625,
+     "full_cycle_residual": 0.11343389713142778,
+     "conditional_mi": 0.10016297498557024,
+     "transfer_entropy": 0.027402673132084453,
+     "visibility": 0.9126859405711578
+    },
+    {
+     "crystallized": 0.646484375,
+     "full_cycle_residual": 0.2305621911685003,
+     "conditional_mi": 0.11548345223408502,
+     "transfer_entropy": 0.023594139612827924,
+     "visibility": 0.9939657640439252
+    },
+    {
+     "crystallized": 0.57421875,
+     "full_cycle_residual": 0.08359394074545078,
+     "conditional_mi": 0.07336744357861319,
+     "transfer_entropy": 0.026579315065241887,
+     "visibility": 0.9539860697407787
+    },
+    {
+     "crystallized": 0.5947265625,
+     "full_cycle_residual": 0.26319521413957264,
+     "conditional_mi": 0.0639874243697432,
+     "transfer_entropy": 0.030941776495799583,
+     "visibility": 0.928500974920125
+    },
+    {
+     "crystallized": 0.5859375,
+     "full_cycle_residual": 0.10230341264702043,
+     "conditional_mi": 0.11135731463865217,
+     "transfer_entropy": 0.036884188018377465,
+     "visibility": 0.9491563814457559
+    },
+    {
+     "crystallized": 0.51171875,
+     "full_cycle_residual": 0.21244152775969566,
+     "conditional_mi": 0.13092208207516032,
+     "transfer_entropy": 0.0266718505372031,
+     "visibility": 0.9617246233699708
+    },
+    {
+     "crystallized": 0.623046875,
+     "full_cycle_residual": 0.30825297168343935,
+     "conditional_mi": 0.0999308812100313,
+     "transfer_entropy": 0.03408763483181469,
+     "visibility": 0.9998490446887471
+    },
+    {
+     "crystallized": 0.529296875,
+     "full_cycle_residual": 0.2730905557101562,
+     "conditional_mi": 0.10232825643693158,
+     "transfer_entropy": 0.02908387893745142,
+     "visibility": 0.9663200718436732
+    },
+    {
+     "crystallized": 0.5888671875,
+     "full_cycle_residual": 0.23865362977132154,
+     "conditional_mi": 0.13468510293699007,
+     "transfer_entropy": 0.03151680105874896,
+     "visibility": 0.9977359822012131
+    },
+    {
+     "crystallized": 0.4853515625,
+     "full_cycle_residual": 0.14702411770507165,
+     "conditional_mi": 0.09803793819180164,
+     "transfer_entropy": 0.025271882072509137,
+     "visibility": 0.9306067094257043
+    },
+    {
+     "crystallized": 0.55078125,
+     "full_cycle_residual": 0.17606442450359625,
+     "conditional_mi": 0.10555927615156183,
+     "transfer_entropy": 0.030096614679369985,
+     "visibility": 0.994387994248224
+    },
+    {
+     "crystallized": 0.568359375,
+     "full_cycle_residual": 0.1795729867534359,
+     "conditional_mi": 0.11148356869769858,
+     "transfer_entropy": 0.02654564749213151,
+     "visibility": 0.9148552360089641
+    },
+    {
+     "crystallized": 0.5517578125,
+     "full_cycle_residual": 0.22207023309542637,
+     "conditional_mi": 0.06898039883790136,
+     "transfer_entropy": 0.024946507512729022,
+     "visibility": 0.981623771330255
+    },
+    {
+     "crystallized": 0.51171875,
+     "full_cycle_residual": 0.09367088721651344,
+     "conditional_mi": 0.12087556485007592,
+     "transfer_entropy": 0.030245190609084153,
+     "visibility": 0.8060796753395917
+    },
+    {
+     "crystallized": 0.498046875,
+     "full_cycle_residual": 0.1962115759608576,
+     "conditional_mi": 0.08637157790598865,
+     "transfer_entropy": 0.03357313446244755,
+     "visibility": 0.9628068207204609
+    },
+    {
+     "crystallized": 0.453125,
+     "full_cycle_residual": 0.11009352785755736,
+     "conditional_mi": 0.10094070859016241,
+     "transfer_entropy": 0.033717266864188404,
+     "visibility": 0.9264922158783683
+    },
+    {
+     "crystallized": 0.62109375,
+     "full_cycle_residual": 0.3710662732533852,
+     "conditional_mi": 0.10290748410002598,
+     "transfer_entropy": 0.03154347773021801,
+     "visibility": 0.9634894699542905
+    },
+    {
+     "crystallized": 0.5908203125,
+     "full_cycle_residual": 0.2615921691092682,
+     "conditional_mi": 0.11041583984818977,
+     "transfer_entropy": 0.03136862042923585,
+     "visibility": 0.9955240700898799
+    },
+    {
+     "crystallized": 0.4599609375,
+     "full_cycle_residual": 0.18138065896474678,
+     "conditional_mi": 0.12251547021813908,
+     "transfer_entropy": 0.027012599385533447,
+     "visibility": 0.9685255585935248
+    },
+    {
+     "crystallized": 0.412109375,
+     "full_cycle_residual": 0.26319064806890097,
+     "conditional_mi": 0.13887401785382808,
+     "transfer_entropy": 0.03377227125359368,
+     "visibility": 0.5203377351068608
+    },
+    {
+     "crystallized": 0.5712890625,
+     "full_cycle_residual": 0.22258806801513442,
+     "conditional_mi": 0.09549182268305677,
+     "transfer_entropy": 0.028589094269777442,
+     "visibility": 0.952599013996994
+    },
+    {
+     "crystallized": 0.486328125,
+     "full_cycle_residual": 0.09758747098098025,
+     "conditional_mi": 0.10256383268711405,
+     "transfer_entropy": 0.030835453981693493,
+     "visibility": 0.6372737407940978
+    },
+    {
+     "crystallized": 0.4931640625,
+     "full_cycle_residual": 0.15038488307749348,
+     "conditional_mi": 0.0858131683935255,
+     "transfer_entropy": 0.03446937285285583,
+     "visibility": 0.9093457373702061
+    },
+    {
+     "crystallized": 0.55078125,
+     "full_cycle_residual": 0.1020864312949938,
+     "conditional_mi": 0.21616352879249162,
+     "transfer_entropy": 0.03041206515244804,
+     "visibility": 0.9624438870041274
+    },
+    {
+     "crystallized": 0.56640625,
+     "full_cycle_residual": 0.11006736638435932,
+     "conditional_mi": 0.12008448640775632,
+     "transfer_entropy": 0.02823963877908694,
+     "visibility": 0.9891931628448407
+    },
+    {
+     "crystallized": 0.498046875,
+     "full_cycle_residual": 0.09367377869863991,
+     "conditional_mi": 0.11688825984046808,
+     "transfer_entropy": 0.0337514517920656,
+     "visibility": 0.9932273070597569
+    },
+    {
+     "crystallized": 0.5517578125,
+     "full_cycle_residual": 0.12576268511410385,
+     "conditional_mi": 0.10959988226019551,
+     "transfer_entropy": 0.030365525940554135,
+     "visibility": 0.9915873340500395
+    },
+    {
+     "crystallized": 0.416015625,
+     "full_cycle_residual": 0.13082974783915324,
+     "conditional_mi": 0.09522051700013585,
+     "transfer_entropy": 0.03370680648874961,
+     "visibility": 0.18244996561621635
+    },
+    {
+     "crystallized": 0.5419921875,
+     "full_cycle_residual": 0.24241654778943747,
+     "conditional_mi": 0.07301587943756196,
+     "transfer_entropy": 0.027029717190912652,
+     "visibility": 0.9897837012162709
+    },
+    {
+     "crystallized": 0.580078125,
+     "full_cycle_residual": 0.2824166864856668,
+     "conditional_mi": 0.07561312990077695,
+     "transfer_entropy": 0.030446274958905232,
+     "visibility": 0.9318707422657323
+    },
+    {
+     "crystallized": 0.587890625,
+     "full_cycle_residual": 0.2330572384091119,
+     "conditional_mi": 0.13978906098707403,
+     "transfer_entropy": 0.024564319474983654,
+     "visibility": 0.9986969262686795
+    },
+    {
+     "crystallized": 0.564453125,
+     "full_cycle_residual": 0.24899171171143886,
+     "conditional_mi": 0.09143259887723633,
+     "transfer_entropy": 0.030349354127983244,
+     "visibility": 0.9596815490120777
+    },
+    {
+     "crystallized": 0.6171875,
+     "full_cycle_residual": 0.24384049140663006,
+     "conditional_mi": 0.12767228278027362,
+     "transfer_entropy": 0.029675990876161518,
+     "visibility": 0.9797423494061783
+    },
+    {
+     "crystallized": 0.427734375,
+     "full_cycle_residual": 0.12292933942683149,
+     "conditional_mi": 0.09239663302250214,
+     "transfer_entropy": 0.03255326375659863,
+     "visibility": 0.16224248647976722
+    },
+    {
+     "crystallized": 0.521484375,
+     "full_cycle_residual": 0.28610658156050073,
+     "conditional_mi": 0.10223356661361803,
+     "transfer_entropy": 0.039034312737756725,
+     "visibility": 0.9896259121115717
+    },
+    {
+     "crystallized": 0.6748046875,
+     "full_cycle_residual": 0.23018368611309753,
+     "conditional_mi": 0.08545300733067468,
+     "transfer_entropy": 0.030770673635372378,
+     "visibility": 0.9670310503766503
+    },
+    {
+     "crystallized": 0.560546875,
+     "full_cycle_residual": 0.1636991382795248,
+     "conditional_mi": 0.0986236875092808,
+     "transfer_entropy": 0.029267588211392196,
+     "visibility": 0.9283253577822133
+    },
+    {
+     "crystallized": 0.5517578125,
+     "full_cycle_residual": 0.2966670711632653,
+     "conditional_mi": 0.09831658610720195,
+     "transfer_entropy": 0.023873618991210696,
+     "visibility": 0.9836039662401748
+    },
+    {
+     "crystallized": 0.3974609375,
+     "full_cycle_residual": 0.10666017225099518,
+     "conditional_mi": 0.10169727345588292,
+     "transfer_entropy": 0.029552405061554776,
+     "visibility": 0.4862144631323902
+    },
+    {
+     "crystallized": 0.578125,
+     "full_cycle_residual": 0.15884257191626014,
+     "conditional_mi": 0.09504106179031467,
+     "transfer_entropy": 0.025680641247363068,
+     "visibility": 0.8562446932620794
+    },
+    {
+     "crystallized": 0.5830078125,
+     "full_cycle_residual": 0.0784701560255032,
+     "conditional_mi": 0.10007507201189397,
+     "transfer_entropy": 0.027897490723122875,
+     "visibility": 0.9340358261847423
+    },
+    {
+     "crystallized": 0.552734375,
+     "full_cycle_residual": 0.27257021214853816,
+     "conditional_mi": 0.07170883146091162,
+     "transfer_entropy": 0.036087251894048544,
+     "visibility": 0.9546762561835914
+    },
+    {
+     "crystallized": 0.546875,
+     "full_cycle_residual": 0.2384783800363567,
+     "conditional_mi": 0.13857327159602884,
+     "transfer_entropy": 0.028920850321584524,
+     "visibility": 0.9794266850948566
+    },
+    {
+     "crystallized": 0.513671875,
+     "full_cycle_residual": 0.14808221674798577,
+     "conditional_mi": 0.10790686186346532,
+     "transfer_entropy": 0.026064761779562146,
+     "visibility": 0.9834811524910607
+    },
+    {
+     "crystallized": 0.4931640625,
+     "full_cycle_residual": 0.1857253370265187,
+     "conditional_mi": 0.12174264461607291,
+     "transfer_entropy": 0.03501607383508996,
+     "visibility": 0.9399635073393124
+    },
+    {
+     "crystallized": 0.59375,
+     "full_cycle_residual": 0.10422344902942697,
+     "conditional_mi": 0.14436107623436892,
+     "transfer_entropy": 0.0377144312986125,
+     "visibility": 0.9795408207670346
+    },
+    {
+     "crystallized": 0.5546875,
+     "full_cycle_residual": 0.18363895562588203,
+     "conditional_mi": 0.07277912429545225,
+     "transfer_entropy": 0.024385144012231283,
+     "visibility": 0.8984169664590802
+    },
+    {
+     "crystallized": 0.625,
+     "full_cycle_residual": 0.2014222829258264,
+     "conditional_mi": 0.07993068628377828,
+     "transfer_entropy": 0.028411196877809367,
+     "visibility": 0.9771682890376582
+    },
+    {
+     "crystallized": 0.5869140625,
+     "full_cycle_residual": 0.3976525058978648,
+     "conditional_mi": 0.07949711053983471,
+     "transfer_entropy": 0.03094063178840271,
+     "visibility": 0.9383121734014498
+    },
+    {
+     "crystallized": 0.48046875,
+     "full_cycle_residual": 0.1169859064065116,
+     "conditional_mi": 0.12870248436518353,
+     "transfer_entropy": 0.03020823079513223,
+     "visibility": 0.6084781198107878
+    },
+    {
+     "crystallized": 0.6005859375,
+     "full_cycle_residual": 0.14021847150867292,
+     "conditional_mi": 0.1001987658746386,
+     "transfer_entropy": 0.029187023190186054,
+     "visibility": 0.9911608083907988
+    },
+    {
+     "crystallized": 0.51171875,
+     "full_cycle_residual": 0.16639711933901444,
+     "conditional_mi": 0.10239553002040586,
+     "transfer_entropy": 0.02708713046263408,
+     "visibility": 0.9750821308071391
+    },
+    {
+     "crystallized": 0.4921875,
+     "full_cycle_residual": 0.2226169091286438,
+     "conditional_mi": 0.08665661238717867,
+     "transfer_entropy": 0.027526979079290706,
+     "visibility": 0.9055585846176613
+    },
+    {
+     "crystallized": 0.40234375,
+     "full_cycle_residual": 0.07498253689310806,
+     "conditional_mi": 0.06984647149403721,
+     "transfer_entropy": 0.03355011716394973,
+     "visibility": 0.9386111477917662
+    },
+    {
+     "crystallized": 0.4794921875,
+     "full_cycle_residual": 0.1399073946755626,
+     "conditional_mi": 0.11940887746798606,
+     "transfer_entropy": 0.03299562844575236,
+     "visibility": 0.6852145239254139
+    },
+    {
+     "crystallized": 0.48046875,
+     "full_cycle_residual": 0.27827347326464974,
+     "conditional_mi": 0.07819347884318673,
+     "transfer_entropy": 0.03710843723451198,
+     "visibility": 0.7128535657055207
+    },
+    {
+     "crystallized": 0.4560546875,
+     "full_cycle_residual": 0.07421944167896355,
+     "conditional_mi": 0.13282122735275895,
+     "transfer_entropy": 0.0288022745187449,
+     "visibility": 0.8838082468783887
+    },
+    {
+     "crystallized": 0.5263671875,
+     "full_cycle_residual": 0.09964356925981674,
+     "conditional_mi": 0.1290678231367237,
+     "transfer_entropy": 0.026869689999544973,
+     "visibility": 0.9566030130499669
+    }
+   ],
+   "gated": [
+    {
+     "crystallized": 0.87109375,
+     "full_cycle_residual": 0.051151231011257195,
+     "conditional_mi": 0.055499066294302096,
+     "transfer_entropy": 0.027480467729637473,
+     "visibility": 0.9991497139365185
+    },
+    {
+     "crystallized": 0.8603515625,
+     "full_cycle_residual": 0.08712796357165235,
+     "conditional_mi": 0.07127030598020939,
+     "transfer_entropy": 0.026570301157823398,
+     "visibility": 0.9998786333921166
+    },
+    {
+     "crystallized": 0.8984375,
+     "full_cycle_residual": 0.03614135764491146,
+     "conditional_mi": 0.08420593791347177,
+     "transfer_entropy": 0.030118202272859423,
+     "visibility": 0.9997749100540907
+    },
+    {
+     "crystallized": 0.8720703125,
+     "full_cycle_residual": 0.05346837539190108,
+     "conditional_mi": 0.06695756392229363,
+     "transfer_entropy": 0.03294872115489803,
+     "visibility": 0.9998949351125761
+    },
+    {
+     "crystallized": 0.892578125,
+     "full_cycle_residual": 0.10624656437019522,
+     "conditional_mi": 0.07044074207031555,
+     "transfer_entropy": 0.02781016813656848,
+     "visibility": 0.9997460556719469
+    },
+    {
+     "crystallized": 0.865234375,
+     "full_cycle_residual": 0.06190978941333954,
+     "conditional_mi": 0.057768336745851925,
+     "transfer_entropy": 0.030962242978756768,
+     "visibility": 0.999218573177993
+    },
+    {
+     "crystallized": 0.87890625,
+     "full_cycle_residual": 0.039148050524528105,
+     "conditional_mi": 0.05670621705281596,
+     "transfer_entropy": 0.025509363271774558,
+     "visibility": 0.9997482416021051
+    },
+    {
+     "crystallized": 0.8818359375,
+     "full_cycle_residual": 0.04000584966667017,
+     "conditional_mi": 0.07465833704436714,
+     "transfer_entropy": 0.029315629075135703,
+     "visibility": 0.9999706897824864
+    },
+    {
+     "crystallized": 0.908203125,
+     "full_cycle_residual": 0.06326174506968797,
+     "conditional_mi": 0.06903747087696327,
+     "transfer_entropy": 0.030174172146274686,
+     "visibility": 0.9998482384226398
+    },
+    {
+     "crystallized": 0.8759765625,
+     "full_cycle_residual": 0.03986017608658465,
+     "conditional_mi": 0.08163709229457289,
+     "transfer_entropy": 0.0313925069395958,
+     "visibility": 0.9998673911196011
+    },
+    {
+     "crystallized": 0.8916015625,
+     "full_cycle_residual": 0.07669473834010423,
+     "conditional_mi": 0.07402102435724857,
+     "transfer_entropy": 0.03409701957100979,
+     "visibility": 0.9998790284353565
+    },
+    {
+     "crystallized": 0.884765625,
+     "full_cycle_residual": 0.03631088522501647,
+     "conditional_mi": 0.06221821810891331,
+     "transfer_entropy": 0.029976441265216477,
+     "visibility": 0.9997936801601702
+    },
+    {
+     "crystallized": 0.8740234375,
+     "full_cycle_residual": 0.08067214230941007,
+     "conditional_mi": 0.06452768155857759,
+     "transfer_entropy": 0.02974301235937628,
+     "visibility": 0.9997295392277837
+    },
+    {
+     "crystallized": 0.896484375,
+     "full_cycle_residual": 0.04317034032573612,
+     "conditional_mi": 0.07023769291553544,
+     "transfer_entropy": 0.027561242426517377,
+     "visibility": 0.9994817655243885
+    },
+    {
+     "crystallized": 0.8642578125,
+     "full_cycle_residual": 0.10799476178283278,
+     "conditional_mi": 0.053292086742804994,
+     "transfer_entropy": 0.027795553571978632,
+     "visibility": 0.9998305423750943
+    },
+    {
+     "crystallized": 0.84375,
+     "full_cycle_residual": 0.0778145925908233,
+     "conditional_mi": 0.05518661400170738,
+     "transfer_entropy": 0.027747381741157002,
+     "visibility": 0.9992341927542326
+    },
+    {
+     "crystallized": 0.87109375,
+     "full_cycle_residual": 0.0646538063966797,
+     "conditional_mi": 0.06452947520340468,
+     "transfer_entropy": 0.029845076656497074,
+     "visibility": 0.9993335514491124
+    },
+    {
+     "crystallized": 0.85546875,
+     "full_cycle_residual": 0.09215497270018876,
+     "conditional_mi": 0.06408506523382702,
+     "transfer_entropy": 0.029421991068425662,
+     "visibility": 0.9994736127226119
+    },
+    {
+     "crystallized": 0.859375,
+     "full_cycle_residual": 0.09894261068343366,
+     "conditional_mi": 0.08718265389041949,
+     "transfer_entropy": 0.03294436269232106,
+     "visibility": 0.9998787209134985
+    },
+    {
+     "crystallized": 0.859375,
+     "full_cycle_residual": 0.03446921324873597,
+     "conditional_mi": 0.06793489563749616,
+     "transfer_entropy": 0.027192963854447028,
+     "visibility": 0.9996493718652444
+    },
+    {
+     "crystallized": 0.833984375,
+     "full_cycle_residual": 0.06479329752478077,
+     "conditional_mi": 0.07038366103765628,
+     "transfer_entropy": 0.02748066343214543,
+     "visibility": 0.9975051737268146
+    },
+    {
+     "crystallized": 0.83203125,
+     "full_cycle_residual": 0.06995006844098074,
+     "conditional_mi": 0.10076972490045137,
+     "transfer_entropy": 0.0326570005354629,
+     "visibility": 0.9989291795632746
+    },
+    {
+     "crystallized": 0.88671875,
+     "full_cycle_residual": 0.0675187422843175,
+     "conditional_mi": 0.07087456351539845,
+     "transfer_entropy": 0.031485039207389216,
+     "visibility": 0.9999653159185724
+    },
+    {
+     "crystallized": 0.8837890625,
+     "full_cycle_residual": 0.043645595212555136,
+     "conditional_mi": 0.042878058029616556,
+     "transfer_entropy": 0.02289329337298653,
+     "visibility": 0.9989224249039741
+    },
+    {
+     "crystallized": 0.8564453125,
+     "full_cycle_residual": 0.0480923933053202,
+     "conditional_mi": 0.05223276248900896,
+     "transfer_entropy": 0.02584034535154185,
+     "visibility": 0.9993020891754545
+    },
+    {
+     "crystallized": 0.8828125,
+     "full_cycle_residual": 0.09380370847431502,
+     "conditional_mi": 0.05163843420410906,
+     "transfer_entropy": 0.025266777924559145,
+     "visibility": 0.999933064133999
+    },
+    {
+     "crystallized": 0.8916015625,
+     "full_cycle_residual": 0.03822118447570465,
+     "conditional_mi": 0.06894247691813547,
+     "transfer_entropy": 0.030669380073365796,
+     "visibility": 0.9997557973977436
+    },
+    {
+     "crystallized": 0.8681640625,
+     "full_cycle_residual": 0.04410776297414617,
+     "conditional_mi": 0.0735515706660474,
+     "transfer_entropy": 0.03268506089000187,
+     "visibility": 0.9993214157773875
+    },
+    {
+     "crystallized": 0.87890625,
+     "full_cycle_residual": 0.03736734217641129,
+     "conditional_mi": 0.06835518248550833,
+     "transfer_entropy": 0.02688236784456013,
+     "visibility": 0.9992003342114624
+    },
+    {
+     "crystallized": 0.884765625,
+     "full_cycle_residual": 0.056896745471567936,
+     "conditional_mi": 0.05070230226460176,
+     "transfer_entropy": 0.027760558816944475,
+     "visibility": 0.9997341458371106
+    },
+    {
+     "crystallized": 0.865234375,
+     "full_cycle_residual": 0.043001539402875565,
+     "conditional_mi": 0.06059251909642078,
+     "transfer_entropy": 0.03107540877080831,
+     "visibility": 0.9995515258013409
+    },
+    {
+     "crystallized": 0.8662109375,
+     "full_cycle_residual": 0.07221342603201757,
+     "conditional_mi": 0.0947742759743851,
+     "transfer_entropy": 0.03641534739643918,
+     "visibility": 0.9999706833910592
+    },
+    {
+     "crystallized": 0.83984375,
+     "full_cycle_residual": 0.03220797094472156,
+     "conditional_mi": 0.058471714737717805,
+     "transfer_entropy": 0.029245590293973178,
+     "visibility": 0.9994985769064668
+    },
+    {
+     "crystallized": 0.8544921875,
+     "full_cycle_residual": 0.11827012501413195,
+     "conditional_mi": 0.0564314988952617,
+     "transfer_entropy": 0.025689657310743585,
+     "visibility": 0.9998028441250485
+    },
+    {
+     "crystallized": 0.873046875,
+     "full_cycle_residual": 0.039998981224835105,
+     "conditional_mi": 0.06540962011578655,
+     "transfer_entropy": 0.03536258048743764,
+     "visibility": 0.9992148212457136
+    },
+    {
+     "crystallized": 0.853515625,
+     "full_cycle_residual": 0.10408074942394434,
+     "conditional_mi": 0.04695223369052451,
+     "transfer_entropy": 0.028510103472183555,
+     "visibility": 0.9995473391361867
+    },
+    {
+     "crystallized": 0.8583984375,
+     "full_cycle_residual": 0.04729434263087369,
+     "conditional_mi": 0.054011188508965406,
+     "transfer_entropy": 0.03005009211564763,
+     "visibility": 0.9987266262590787
+    },
+    {
+     "crystallized": 0.8603515625,
+     "full_cycle_residual": 0.048093208830275236,
+     "conditional_mi": 0.067982545964105,
+     "transfer_entropy": 0.023246589037658597,
+     "visibility": 0.999869784422335
+    },
+    {
+     "crystallized": 0.8525390625,
+     "full_cycle_residual": 0.05096040725859231,
+     "conditional_mi": 0.08041941662812702,
+     "transfer_entropy": 0.02566921723492639,
+     "visibility": 0.999940661913139
+    },
+    {
+     "crystallized": 0.8759765625,
+     "full_cycle_residual": 0.03982185163969631,
+     "conditional_mi": 0.06137564374760926,
+     "transfer_entropy": 0.026822546708774434,
+     "visibility": 0.99907132282669
+    },
+    {
+     "crystallized": 0.84375,
+     "full_cycle_residual": 0.14806156475899535,
+     "conditional_mi": 0.05598150583436907,
+     "transfer_entropy": 0.026145547487253312,
+     "visibility": 0.9998677593807896
+    },
+    {
+     "crystallized": 0.87109375,
+     "full_cycle_residual": 0.06407585977457418,
+     "conditional_mi": 0.048081993186501304,
+     "transfer_entropy": 0.028971651753488124,
+     "visibility": 0.9995898944355485
+    },
+    {
+     "crystallized": 0.853515625,
+     "full_cycle_residual": 0.04120110847344995,
+     "conditional_mi": 0.05017443770512655,
+     "transfer_entropy": 0.025617956715083157,
+     "visibility": 0.9988428744850218
+    },
+    {
+     "crystallized": 0.841796875,
+     "full_cycle_residual": 0.07973221119231655,
+     "conditional_mi": 0.099145239926464,
+     "transfer_entropy": 0.02877127052281649,
+     "visibility": 0.9998929504058565
+    },
+    {
+     "crystallized": 0.845703125,
+     "full_cycle_residual": 0.043953011306735595,
+     "conditional_mi": 0.038588304430467193,
+     "transfer_entropy": 0.022057765636401452,
+     "visibility": 0.9990731693328145
+    },
+    {
+     "crystallized": 0.8681640625,
+     "full_cycle_residual": 0.04665300746827131,
+     "conditional_mi": 0.06783907058269893,
+     "transfer_entropy": 0.02931615925705619,
+     "visibility": 0.9997735245462919
+    },
+    {
+     "crystallized": 0.8515625,
+     "full_cycle_residual": 0.07251971745616238,
+     "conditional_mi": 0.08702471407314634,
+     "transfer_entropy": 0.027663184947499617,
+     "visibility": 0.9989254809484063
+    },
+    {
+     "crystallized": 0.8681640625,
+     "full_cycle_residual": 0.06051007415156952,
+     "conditional_mi": 0.06641874730470315,
+     "transfer_entropy": 0.02918925982721853,
+     "visibility": 0.9987214370886395
+    },
+    {
+     "crystallized": 0.8671875,
+     "full_cycle_residual": 0.057947164161979016,
+     "conditional_mi": 0.07243998186620754,
+     "transfer_entropy": 0.03088535372113177,
+     "visibility": 0.9995580947725418
+    },
+    {
+     "crystallized": 0.8818359375,
+     "full_cycle_residual": 0.04250945626019732,
+     "conditional_mi": 0.060877954154214625,
+     "transfer_entropy": 0.02520466184030341,
+     "visibility": 0.9997417227267859
+    },
+    {
+     "crystallized": 0.8720703125,
+     "full_cycle_residual": 0.06507050868795985,
+     "conditional_mi": 0.06670022474210105,
+     "transfer_entropy": 0.028652264565485308,
+     "visibility": 0.9999686310493192
+    },
+    {
+     "crystallized": 0.8896484375,
+     "full_cycle_residual": 0.07497859542606558,
+     "conditional_mi": 0.08407950849744555,
+     "transfer_entropy": 0.027941419525256306,
+     "visibility": 0.9988978991002821
+    },
+    {
+     "crystallized": 0.822265625,
+     "full_cycle_residual": 0.0397191999807872,
+     "conditional_mi": 0.05649507847505528,
+     "transfer_entropy": 0.03048835639414489,
+     "visibility": 0.9990193150634628
+    },
+    {
+     "crystallized": 0.8876953125,
+     "full_cycle_residual": 0.08642135257922842,
+     "conditional_mi": 0.08032199841207589,
+     "transfer_entropy": 0.03360602693302169,
+     "visibility": 0.9998622651297517
+    },
+    {
+     "crystallized": 0.8701171875,
+     "full_cycle_residual": 0.06279707087414232,
+     "conditional_mi": 0.06859999983467302,
+     "transfer_entropy": 0.028455501916028622,
+     "visibility": 0.9993593504545873
+    },
+    {
+     "crystallized": 0.8583984375,
+     "full_cycle_residual": 0.041195104425226926,
+     "conditional_mi": 0.05589788844674427,
+     "transfer_entropy": 0.027276087526042384,
+     "visibility": 0.9990996417013982
+    },
+    {
+     "crystallized": 0.8642578125,
+     "full_cycle_residual": 0.05257087293538175,
+     "conditional_mi": 0.05812348795025457,
+     "transfer_entropy": 0.030444914766595096,
+     "visibility": 0.9994743792608654
+    },
+    {
+     "crystallized": 0.8818359375,
+     "full_cycle_residual": 0.045527231280718075,
+     "conditional_mi": 0.06872149463781643,
+     "transfer_entropy": 0.02835466803253674,
+     "visibility": 0.9999448131335955
+    },
+    {
+     "crystallized": 0.8447265625,
+     "full_cycle_residual": 0.05255371592383632,
+     "conditional_mi": 0.07253360309788098,
+     "transfer_entropy": 0.02474903721276789,
+     "visibility": 0.9993380631740227
+    },
+    {
+     "crystallized": 0.8623046875,
+     "full_cycle_residual": 0.059184414415584044,
+     "conditional_mi": 0.06831841533658314,
+     "transfer_entropy": 0.027857969949638472,
+     "visibility": 0.9998050995645347
+    },
+    {
+     "crystallized": 0.8603515625,
+     "full_cycle_residual": 0.051677383041270654,
+     "conditional_mi": 0.05457395149930897,
+     "transfer_entropy": 0.03488944541119407,
+     "visibility": 0.9999187841457252
+    },
+    {
+     "crystallized": 0.873046875,
+     "full_cycle_residual": 0.06492320496552483,
+     "conditional_mi": 0.09002348374646857,
+     "transfer_entropy": 0.029714229488026298,
+     "visibility": 0.9999040677059076
+    },
+    {
+     "crystallized": 0.8740234375,
+     "full_cycle_residual": 0.04945958619568008,
+     "conditional_mi": 0.04441308225157173,
+     "transfer_entropy": 0.024961095422623245,
+     "visibility": 0.9994232844278146
+    },
+    {
+     "crystallized": 0.8603515625,
+     "full_cycle_residual": 0.0533206069881226,
+     "conditional_mi": 0.07422283101921481,
+     "transfer_entropy": 0.03411942718705754,
+     "visibility": 0.9998532232803714
+    },
+    {
+     "crystallized": 0.8525390625,
+     "full_cycle_residual": 0.053504376370268295,
+     "conditional_mi": 0.09395633064838625,
+     "transfer_entropy": 0.027573893803322116,
+     "visibility": 0.9993123207532641
+    },
+    {
+     "crystallized": 0.85546875,
+     "full_cycle_residual": 0.10053072735463495,
+     "conditional_mi": 0.05308508607130713,
+     "transfer_entropy": 0.03045122882155016,
+     "visibility": 0.9989642824594378
+    },
+    {
+     "crystallized": 0.8623046875,
+     "full_cycle_residual": 0.041698253132671156,
+     "conditional_mi": 0.04417485194357323,
+     "transfer_entropy": 0.026877881488295882,
+     "visibility": 0.9993697954168494
+    },
+    {
+     "crystallized": 0.8720703125,
+     "full_cycle_residual": 0.08468394666876602,
+     "conditional_mi": 0.05686431029387266,
+     "transfer_entropy": 0.028780576051861868,
+     "visibility": 0.9999388630114157
+    },
+    {
+     "crystallized": 0.8603515625,
+     "full_cycle_residual": 0.04875487516060303,
+     "conditional_mi": 0.048666624641126977,
+     "transfer_entropy": 0.026780454154721054,
+     "visibility": 0.9999388063239462
+    },
+    {
+     "crystallized": 0.880859375,
+     "full_cycle_residual": 0.05909428771140688,
+     "conditional_mi": 0.04371808159617561,
+     "transfer_entropy": 0.02675979298400678,
+     "visibility": 0.9999358402840144
+    },
+    {
+     "crystallized": 0.888671875,
+     "full_cycle_residual": 0.03858606344792835,
+     "conditional_mi": 0.065659173497802,
+     "transfer_entropy": 0.028048672182566712,
+     "visibility": 0.9999678636772549
+    },
+    {
+     "crystallized": 0.8740234375,
+     "full_cycle_residual": 0.038645586241184984,
+     "conditional_mi": 0.05978903682093455,
+     "transfer_entropy": 0.028178927339349454,
+     "visibility": 0.9998557111161029
+    },
+    {
+     "crystallized": 0.85546875,
+     "full_cycle_residual": 0.08127249433035844,
+     "conditional_mi": 0.05891969514954168,
+     "transfer_entropy": 0.0346973797332084,
+     "visibility": 0.9990949631374444
+    },
+    {
+     "crystallized": 0.8505859375,
+     "full_cycle_residual": 0.043838195435602315,
+     "conditional_mi": 0.06466941546451832,
+     "transfer_entropy": 0.03084748763522425,
+     "visibility": 0.9989076889044717
+    },
+    {
+     "crystallized": 0.87109375,
+     "full_cycle_residual": 0.08581285701458755,
+     "conditional_mi": 0.05668425165074266,
+     "transfer_entropy": 0.02918590898419499,
+     "visibility": 0.9997919585139845
+    },
+    {
+     "crystallized": 0.869140625,
+     "full_cycle_residual": 0.04008133473541757,
+     "conditional_mi": 0.05757805269118272,
+     "transfer_entropy": 0.02595688592116902,
+     "visibility": 0.9985644163012589
+    },
+    {
+     "crystallized": 0.8720703125,
+     "full_cycle_residual": 0.11687731321488701,
+     "conditional_mi": 0.09187175097715543,
+     "transfer_entropy": 0.029428892647586094,
+     "visibility": 0.9999688686179093
+    },
+    {
+     "crystallized": 0.8681640625,
+     "full_cycle_residual": 0.1009861525323588,
+     "conditional_mi": 0.04096583432643686,
+     "transfer_entropy": 0.024982472264337124,
+     "visibility": 0.9997596973876817
+    },
+    {
+     "crystallized": 0.8818359375,
+     "full_cycle_residual": 0.061504644256106224,
+     "conditional_mi": 0.07348254297046265,
+     "transfer_entropy": 0.030062470547780995,
+     "visibility": 0.9993983698256311
+    },
+    {
+     "crystallized": 0.849609375,
+     "full_cycle_residual": 0.05391732584399757,
+     "conditional_mi": 0.06329500449208139,
+     "transfer_entropy": 0.035225765922012695,
+     "visibility": 0.9994421618888514
+    },
+    {
+     "crystallized": 0.8916015625,
+     "full_cycle_residual": 0.08130392892011304,
+     "conditional_mi": 0.0726639098830055,
+     "transfer_entropy": 0.0242257723817246,
+     "visibility": 0.9992688269747954
+    },
+    {
+     "crystallized": 0.884765625,
+     "full_cycle_residual": 0.05894826015836578,
+     "conditional_mi": 0.04533583014831694,
+     "transfer_entropy": 0.030089243669284848,
+     "visibility": 0.9999190122462028
+    },
+    {
+     "crystallized": 0.869140625,
+     "full_cycle_residual": 0.040558633111565864,
+     "conditional_mi": 0.06713871899979962,
+     "transfer_entropy": 0.03098817914350074,
+     "visibility": 0.9999614564766646
+    },
+    {
+     "crystallized": 0.880859375,
+     "full_cycle_residual": 0.0698316624000131,
+     "conditional_mi": 0.05546548571455189,
+     "transfer_entropy": 0.027306711107921478,
+     "visibility": 0.9998685486433985
+    },
+    {
+     "crystallized": 0.865234375,
+     "full_cycle_residual": 0.04469319819200847,
+     "conditional_mi": 0.07244279650009107,
+     "transfer_entropy": 0.029762917754813014,
+     "visibility": 0.9992677193873747
+    },
+    {
+     "crystallized": 0.8544921875,
+     "full_cycle_residual": 0.04228880049066676,
+     "conditional_mi": 0.05783428206574684,
+     "transfer_entropy": 0.02897352914217193,
+     "visibility": 0.9999413754289219
+    },
+    {
+     "crystallized": 0.865234375,
+     "full_cycle_residual": 0.05635615831392336,
+     "conditional_mi": 0.06117491816049189,
+     "transfer_entropy": 0.023598167460465867,
+     "visibility": 0.9994270063339191
+    },
+    {
+     "crystallized": 0.8994140625,
+     "full_cycle_residual": 0.05695832104116154,
+     "conditional_mi": 0.05483567902190277,
+     "transfer_entropy": 0.0271679078215826,
+     "visibility": 0.9994828558739712
+    },
+    {
+     "crystallized": 0.8427734375,
+     "full_cycle_residual": 0.09820586513120269,
+     "conditional_mi": 0.05766596843973883,
+     "transfer_entropy": 0.02769605072492228,
+     "visibility": 0.9998441407330586
+    },
+    {
+     "crystallized": 0.8857421875,
+     "full_cycle_residual": 0.06442167820011771,
+     "conditional_mi": 0.05967749157019188,
+     "transfer_entropy": 0.02599383718672341,
+     "visibility": 0.9998714552206805
+    },
+    {
+     "crystallized": 0.8896484375,
+     "full_cycle_residual": 0.03963726098414138,
+     "conditional_mi": 0.07155159066299539,
+     "transfer_entropy": 0.027386943725143397,
+     "visibility": 0.9999495705740423
+    },
+    {
+     "crystallized": 0.8671875,
+     "full_cycle_residual": 0.11563175043782344,
+     "conditional_mi": 0.06862720735884248,
+     "transfer_entropy": 0.029136340794746123,
+     "visibility": 0.9996529431057847
+    },
+    {
+     "crystallized": 0.8447265625,
+     "full_cycle_residual": 0.06502490867182281,
+     "conditional_mi": 0.06107628065288617,
+     "transfer_entropy": 0.028209468101483143,
+     "visibility": 0.9989258403010075
+    },
+    {
+     "crystallized": 0.8525390625,
+     "full_cycle_residual": 0.05068519952894004,
+     "conditional_mi": 0.06441115093113378,
+     "transfer_entropy": 0.03432820881661785,
+     "visibility": 0.9994754996715037
+    },
+    {
+     "crystallized": 0.890625,
+     "full_cycle_residual": 0.07471676241174816,
+     "conditional_mi": 0.07214650887517077,
+     "transfer_entropy": 0.02830855212463872,
+     "visibility": 0.9999084813610375
+    },
+    {
+     "crystallized": 0.8759765625,
+     "full_cycle_residual": 0.0786702967609283,
+     "conditional_mi": 0.12243794113909424,
+     "transfer_entropy": 0.029460809808052674,
+     "visibility": 0.9995347141367456
+    }
+   ],
+   "gated_ablation": [
+    {
+     "crystallized": 0.9189453125,
+     "full_cycle_residual": 0.19145922887697203,
+     "conditional_mi": 0.06066337844290316,
+     "transfer_entropy": 0.01525390271388552,
+     "visibility": 0.9995886949131031
+    },
+    {
+     "crystallized": 0.9072265625,
+     "full_cycle_residual": 0.17850809733498213,
+     "conditional_mi": 0.06217694844062389,
+     "transfer_entropy": 0.017615592927478066,
+     "visibility": 0.9997849821958518
+    },
+    {
+     "crystallized": 0.9248046875,
+     "full_cycle_residual": 0.18885294614143275,
+     "conditional_mi": 0.07515048996485123,
+     "transfer_entropy": 0.017890290172664698,
+     "visibility": 0.9999831545638954
+    },
+    {
+     "crystallized": 0.8994140625,
+     "full_cycle_residual": 0.1680011546556004,
+     "conditional_mi": 0.06693654787147214,
+     "transfer_entropy": 0.019728896030390825,
+     "visibility": 0.9999233154783159
+    },
+    {
+     "crystallized": 0.92529296875,
+     "full_cycle_residual": 0.14394675743146418,
+     "conditional_mi": 0.061300119133336294,
+     "transfer_entropy": 0.017562660138912247,
+     "visibility": 0.9996793845147872
+    },
+    {
+     "crystallized": 0.91015625,
+     "full_cycle_residual": 0.14532721992222072,
+     "conditional_mi": 0.046272068605170816,
+     "transfer_entropy": 0.015527599306427253,
+     "visibility": 0.9998153137382119
+    },
+    {
+     "crystallized": 0.91064453125,
+     "full_cycle_residual": 0.16527129773311355,
+     "conditional_mi": 0.05712250903279012,
+     "transfer_entropy": 0.014570273983759366,
+     "visibility": 0.9998912297042418
+    },
+    {
+     "crystallized": 0.9189453125,
+     "full_cycle_residual": 0.11910551681560647,
+     "conditional_mi": 0.0648553084907492,
+     "transfer_entropy": 0.01625861463619248,
+     "visibility": 0.9998221963327513
+    },
+    {
+     "crystallized": 0.9228515625,
+     "full_cycle_residual": 0.17674612949135574,
+     "conditional_mi": 0.053600985731155376,
+     "transfer_entropy": 0.017764573104356557,
+     "visibility": 0.9999811455996028
+    },
+    {
+     "crystallized": 0.91845703125,
+     "full_cycle_residual": 0.14525241165312486,
+     "conditional_mi": 0.056365777475573885,
+     "transfer_entropy": 0.01885748434688302,
+     "visibility": 0.9996831969181053
+    },
+    {
+     "crystallized": 0.92529296875,
+     "full_cycle_residual": 0.1290304815475873,
+     "conditional_mi": 0.07393544945024963,
+     "transfer_entropy": 0.02183003483583951,
+     "visibility": 0.999986943153536
+    },
+    {
+     "crystallized": 0.91796875,
+     "full_cycle_residual": 0.17758221100980895,
+     "conditional_mi": 0.061503040318599926,
+     "transfer_entropy": 0.01805734707457774,
+     "visibility": 0.9999174702317403
+    },
+    {
+     "crystallized": 0.91455078125,
+     "full_cycle_residual": 0.1119357387653116,
+     "conditional_mi": 0.057870678633115125,
+     "transfer_entropy": 0.02023996782992038,
+     "visibility": 0.9999741456232827
+    },
+    {
+     "crystallized": 0.93017578125,
+     "full_cycle_residual": 0.14599986944078508,
+     "conditional_mi": 0.05814844862727505,
+     "transfer_entropy": 0.01550049140088515,
+     "visibility": 0.9997840896939418
+    },
+    {
+     "crystallized": 0.90625,
+     "full_cycle_residual": 0.18219046293419577,
+     "conditional_mi": 0.05569199880087875,
+     "transfer_entropy": 0.01803496254939316,
+     "visibility": 0.9997507577065315
+    },
+    {
+     "crystallized": 0.89892578125,
+     "full_cycle_residual": 0.13844562601083182,
+     "conditional_mi": 0.04011054108775616,
+     "transfer_entropy": 0.017643200001992862,
+     "visibility": 0.9998889004601772
+    },
+    {
+     "crystallized": 0.9111328125,
+     "full_cycle_residual": 0.15805889687481614,
+     "conditional_mi": 0.06828569728163641,
+     "transfer_entropy": 0.01974198893596194,
+     "visibility": 0.9995866656668755
+    },
+    {
+     "crystallized": 0.90673828125,
+     "full_cycle_residual": 0.1914806991678633,
+     "conditional_mi": 0.06751537385873417,
+     "transfer_entropy": 0.01861682989629636,
+     "visibility": 0.9999256402233134
+    },
+    {
+     "crystallized": 0.90673828125,
+     "full_cycle_residual": 0.15452350084693336,
+     "conditional_mi": 0.06184350911965572,
+     "transfer_entropy": 0.01943922473043555,
+     "visibility": 0.9997955399255314
+    },
+    {
+     "crystallized": 0.9140625,
+     "full_cycle_residual": 0.14736773024772123,
+     "conditional_mi": 0.06336142374243703,
+     "transfer_entropy": 0.01629471805456748,
+     "visibility": 0.999392652226502
+    },
+    {
+     "crystallized": 0.890625,
+     "full_cycle_residual": 0.2198219213587075,
+     "conditional_mi": 0.060451009737426356,
+     "transfer_entropy": 0.01839219366712453,
+     "visibility": 0.998901803228097
+    },
+    {
+     "crystallized": 0.9072265625,
+     "full_cycle_residual": 0.1833350927352196,
+     "conditional_mi": 0.06354085567931175,
+     "transfer_entropy": 0.021537199679692087,
+     "visibility": 0.999665871640269
+    },
+    {
+     "crystallized": 0.91552734375,
+     "full_cycle_residual": 0.1556359944720398,
+     "conditional_mi": 0.05739236125976978,
+     "transfer_entropy": 0.015687722290464865,
+     "visibility": 0.9998607636024204
+    },
+    {
+     "crystallized": 0.93017578125,
+     "full_cycle_residual": 0.14866485840179483,
+     "conditional_mi": 0.05645657097281698,
+     "transfer_entropy": 0.012627962367047467,
+     "visibility": 0.9996981702009714
+    },
+    {
+     "crystallized": 0.9091796875,
+     "full_cycle_residual": 0.1415965839763756,
+     "conditional_mi": 0.0602867910576172,
+     "transfer_entropy": 0.015570491194900426,
+     "visibility": 0.9995726671541861
+    },
+    {
+     "crystallized": 0.912109375,
+     "full_cycle_residual": 0.20687414467786924,
+     "conditional_mi": 0.05213809772814672,
+     "transfer_entropy": 0.01670002761468152,
+     "visibility": 0.9997146259475436
+    },
+    {
+     "crystallized": 0.921875,
+     "full_cycle_residual": 0.15168348806219473,
+     "conditional_mi": 0.05873865056755475,
+     "transfer_entropy": 0.01681781119006333,
+     "visibility": 0.9998498568887897
+    },
+    {
+     "crystallized": 0.90625,
+     "full_cycle_residual": 0.2034480163129028,
+     "conditional_mi": 0.06660358743520858,
+     "transfer_entropy": 0.01738330442791121,
+     "visibility": 0.9996404870411174
+    },
+    {
+     "crystallized": 0.91357421875,
+     "full_cycle_residual": 0.1704929693377033,
+     "conditional_mi": 0.05365092401430057,
+     "transfer_entropy": 0.016801707929918065,
+     "visibility": 0.9997966532657907
+    },
+    {
+     "crystallized": 0.91552734375,
+     "full_cycle_residual": 0.1733679436810355,
+     "conditional_mi": 0.04380253730707045,
+     "transfer_entropy": 0.014047227663040174,
+     "visibility": 0.9991039473238236
+    },
+    {
+     "crystallized": 0.91015625,
+     "full_cycle_residual": 0.16856809764572805,
+     "conditional_mi": 0.07585178706808243,
+     "transfer_entropy": 0.018592365833608664,
+     "visibility": 0.9991992173799467
+    },
+    {
+     "crystallized": 0.921875,
+     "full_cycle_residual": 0.13123601065284665,
+     "conditional_mi": 0.0690877511816406,
+     "transfer_entropy": 0.022347852854182188,
+     "visibility": 0.9998406402407672
+    },
+    {
+     "crystallized": 0.90234375,
+     "full_cycle_residual": 0.15238988049231633,
+     "conditional_mi": 0.05378475180782788,
+     "transfer_entropy": 0.017800366683118837,
+     "visibility": 0.999599338326985
+    },
+    {
+     "crystallized": 0.91357421875,
+     "full_cycle_residual": 0.16388321981523585,
+     "conditional_mi": 0.05547191627936994,
+     "transfer_entropy": 0.01387304976497143,
+     "visibility": 0.9998648164855982
+    },
+    {
+     "crystallized": 0.92333984375,
+     "full_cycle_residual": 0.14500876773934407,
+     "conditional_mi": 0.0788923335149855,
+     "transfer_entropy": 0.020403861763004863,
+     "visibility": 0.9997644605321249
+    },
+    {
+     "crystallized": 0.9140625,
+     "full_cycle_residual": 0.19547803501475966,
+     "conditional_mi": 0.059788788040805944,
+     "transfer_entropy": 0.018203523341132608,
+     "visibility": 0.9997059356641304
+    },
+    {
+     "crystallized": 0.9072265625,
+     "full_cycle_residual": 0.20185227864409416,
+     "conditional_mi": 0.0578555642150609,
+     "transfer_entropy": 0.01753350276416905,
+     "visibility": 0.9997165358962293
+    },
+    {
+     "crystallized": 0.91455078125,
+     "full_cycle_residual": 0.19104786428457196,
+     "conditional_mi": 0.0670865700507333,
+     "transfer_entropy": 0.01609614524948857,
+     "visibility": 0.9999638555947233
+    },
+    {
+     "crystallized": 0.9111328125,
+     "full_cycle_residual": 0.17369007645081902,
+     "conditional_mi": 0.06239851896454968,
+     "transfer_entropy": 0.01676053013309365,
+     "visibility": 0.9998187149410224
+    },
+    {
+     "crystallized": 0.92578125,
+     "full_cycle_residual": 0.16549027787518747,
+     "conditional_mi": 0.05890651541067493,
+     "transfer_entropy": 0.018559385147045904,
+     "visibility": 0.9997664918273143
+    },
+    {
+     "crystallized": 0.896484375,
+     "full_cycle_residual": 0.1518051053502901,
+     "conditional_mi": 0.043892844305776314,
+     "transfer_entropy": 0.014744903510796466,
+     "visibility": 0.9996690959041737
+    },
+    {
+     "crystallized": 0.90966796875,
+     "full_cycle_residual": 0.20157172032417456,
+     "conditional_mi": 0.051255350068503736,
+     "transfer_entropy": 0.01697640975780265,
+     "visibility": 0.9992230007681897
+    },
+    {
+     "crystallized": 0.91064453125,
+     "full_cycle_residual": 0.20165843382579457,
+     "conditional_mi": 0.05500176470251487,
+     "transfer_entropy": 0.016552327461293086,
+     "visibility": 0.9992617631017804
+    },
+    {
+     "crystallized": 0.8994140625,
+     "full_cycle_residual": 0.1777627429278249,
+     "conditional_mi": 0.06664960523032389,
+     "transfer_entropy": 0.0187587413142133,
+     "visibility": 0.9997782121271106
+    },
+    {
+     "crystallized": 0.91455078125,
+     "full_cycle_residual": 0.13251590266126062,
+     "conditional_mi": 0.050186922450524175,
+     "transfer_entropy": 0.016525995956078763,
+     "visibility": 0.9999142050590135
+    },
+    {
+     "crystallized": 0.92236328125,
+     "full_cycle_residual": 0.1463812805269355,
+     "conditional_mi": 0.06751017257324521,
+     "transfer_entropy": 0.02110945461541218,
+     "visibility": 0.999869588176279
+    },
+    {
+     "crystallized": 0.90283203125,
+     "full_cycle_residual": 0.18166249076858693,
+     "conditional_mi": 0.07778398951503743,
+     "transfer_entropy": 0.018175655140204094,
+     "visibility": 0.9995847315053382
+    },
+    {
+     "crystallized": 0.92041015625,
+     "full_cycle_residual": 0.1901832049232606,
+     "conditional_mi": 0.06668146118661908,
+     "transfer_entropy": 0.018324535866615213,
+     "visibility": 0.9998385199099845
+    },
+    {
+     "crystallized": 0.9072265625,
+     "full_cycle_residual": 0.16325574828193637,
+     "conditional_mi": 0.05668250193506081,
+     "transfer_entropy": 0.017631242810805286,
+     "visibility": 0.9997010775449169
+    },
+    {
+     "crystallized": 0.91015625,
+     "full_cycle_residual": 0.1425182709741935,
+     "conditional_mi": 0.05659899056420903,
+     "transfer_entropy": 0.01383316300373766,
+     "visibility": 0.999672901234936
+    },
+    {
+     "crystallized": 0.9189453125,
+     "full_cycle_residual": 0.1701394959488935,
+     "conditional_mi": 0.06371614874542479,
+     "transfer_entropy": 0.019738109698446363,
+     "visibility": 0.9999457160989903
+    },
+    {
+     "crystallized": 0.92529296875,
+     "full_cycle_residual": 0.135591251508221,
+     "conditional_mi": 0.07437257100152735,
+     "transfer_entropy": 0.01916461792756078,
+     "visibility": 0.9996136032600905
+    },
+    {
+     "crystallized": 0.900390625,
+     "full_cycle_residual": 0.16414328604314796,
+     "conditional_mi": 0.049955168827289925,
+     "transfer_entropy": 0.019904959084070764,
+     "visibility": 0.9997130709623999
+    },
+    {
+     "crystallized": 0.9248046875,
+     "full_cycle_residual": 0.1491960287578701,
+     "conditional_mi": 0.05453567712443414,
+     "transfer_entropy": 0.016051697083165475,
+     "visibility": 0.9998833426604867
+    },
+    {
+     "crystallized": 0.90576171875,
+     "full_cycle_residual": 0.17578588005651613,
+     "conditional_mi": 0.06165345516225091,
+     "transfer_entropy": 0.019910091434656878,
+     "visibility": 0.999754107166298
+    },
+    {
+     "crystallized": 0.90771484375,
+     "full_cycle_residual": 0.1680321137722314,
+     "conditional_mi": 0.061356443990107506,
+     "transfer_entropy": 0.015565513880016833,
+     "visibility": 0.9997826958779024
+    },
+    {
+     "crystallized": 0.9140625,
+     "full_cycle_residual": 0.15436631813732654,
+     "conditional_mi": 0.053340561391627225,
+     "transfer_entropy": 0.019777909686628833,
+     "visibility": 0.9997598495112139
+    },
+    {
+     "crystallized": 0.9111328125,
+     "full_cycle_residual": 0.20695894055738823,
+     "conditional_mi": 0.058098572737032304,
+     "transfer_entropy": 0.015396346268767187,
+     "visibility": 0.9999469896289298
+    },
+    {
+     "crystallized": 0.90087890625,
+     "full_cycle_residual": 0.183315286728212,
+     "conditional_mi": 0.0546631750503028,
+     "transfer_entropy": 0.01932662039675069,
+     "visibility": 0.9996614312841188
+    },
+    {
+     "crystallized": 0.9033203125,
+     "full_cycle_residual": 0.1674526734061128,
+     "conditional_mi": 0.05123138365409727,
+     "transfer_entropy": 0.01975589765406419,
+     "visibility": 0.9997475691503822
+    },
+    {
+     "crystallized": 0.90966796875,
+     "full_cycle_residual": 0.14708191633985174,
+     "conditional_mi": 0.059779784273623134,
+     "transfer_entropy": 0.017415886869537395,
+     "visibility": 0.9999474790468583
+    },
+    {
+     "crystallized": 0.923828125,
+     "full_cycle_residual": 0.10678495451543801,
+     "conditional_mi": 0.06887762546876292,
+     "transfer_entropy": 0.0190981906309276,
+     "visibility": 0.9999589682546217
+    },
+    {
+     "crystallized": 0.9091796875,
+     "full_cycle_residual": 0.19725461535245756,
+     "conditional_mi": 0.05418184783361006,
+     "transfer_entropy": 0.01644240453298537,
+     "visibility": 0.999971752658573
+    },
+    {
+     "crystallized": 0.91796875,
+     "full_cycle_residual": 0.17950173650993495,
+     "conditional_mi": 0.06138537656575286,
+     "transfer_entropy": 0.019655681557855766,
+     "visibility": 0.9999197203488288
+    },
+    {
+     "crystallized": 0.90625,
+     "full_cycle_residual": 0.18330792977954619,
+     "conditional_mi": 0.06986778563781999,
+     "transfer_entropy": 0.018235314232438207,
+     "visibility": 0.9998564292266819
+    },
+    {
+     "crystallized": 0.90380859375,
+     "full_cycle_residual": 0.21451644015473822,
+     "conditional_mi": 0.04382392709950904,
+     "transfer_entropy": 0.016848419415891807,
+     "visibility": 0.9980327614038124
+    },
+    {
+     "crystallized": 0.919921875,
+     "full_cycle_residual": 0.1549773183067893,
+     "conditional_mi": 0.045586615180781165,
+     "transfer_entropy": 0.01566924598885901,
+     "visibility": 0.9996185060591115
+    },
+    {
+     "crystallized": 0.91162109375,
+     "full_cycle_residual": 0.16583434960584317,
+     "conditional_mi": 0.06088389298683204,
+     "transfer_entropy": 0.021099141556173765,
+     "visibility": 0.9999162568281413
+    },
+    {
+     "crystallized": 0.91455078125,
+     "full_cycle_residual": 0.16241369028079286,
+     "conditional_mi": 0.05955902190802276,
+     "transfer_entropy": 0.016066477549412744,
+     "visibility": 0.9999654142786594
+    },
+    {
+     "crystallized": 0.91259765625,
+     "full_cycle_residual": 0.17026381298966067,
+     "conditional_mi": 0.04942508880710475,
+     "transfer_entropy": 0.01597470370730443,
+     "visibility": 0.9998858946380053
+    },
+    {
+     "crystallized": 0.9248046875,
+     "full_cycle_residual": 0.1450419392222378,
+     "conditional_mi": 0.06860769216287257,
+     "transfer_entropy": 0.015644906196157965,
+     "visibility": 0.9995735455576195
+    },
+    {
+     "crystallized": 0.919921875,
+     "full_cycle_residual": 0.15381507384351323,
+     "conditional_mi": 0.051234030788794564,
+     "transfer_entropy": 0.01698054622476185,
+     "visibility": 0.9996797908427123
+    },
+    {
+     "crystallized": 0.91796875,
+     "full_cycle_residual": 0.1329522947809632,
+     "conditional_mi": 0.06130846280872984,
+     "transfer_entropy": 0.019217432055840204,
+     "visibility": 0.9998596996822522
+    },
+    {
+     "crystallized": 0.904296875,
+     "full_cycle_residual": 0.1636472952559337,
+     "conditional_mi": 0.061656525814747044,
+     "transfer_entropy": 0.019027886880931374,
+     "visibility": 0.9994819998365209
+    },
+    {
+     "crystallized": 0.9130859375,
+     "full_cycle_residual": 0.18967707372133502,
+     "conditional_mi": 0.05769146785452149,
+     "transfer_entropy": 0.017044400889842617,
+     "visibility": 0.9998765855897107
+    },
+    {
+     "crystallized": 0.916015625,
+     "full_cycle_residual": 0.15325451486243413,
+     "conditional_mi": 0.05330926954688069,
+     "transfer_entropy": 0.018344731635902653,
+     "visibility": 0.9998626443167848
+    },
+    {
+     "crystallized": 0.90185546875,
+     "full_cycle_residual": 0.18872348154591706,
+     "conditional_mi": 0.07141096770247707,
+     "transfer_entropy": 0.017029787129280608,
+     "visibility": 0.9997908385251857
+    },
+    {
+     "crystallized": 0.908203125,
+     "full_cycle_residual": 0.16556568948261938,
+     "conditional_mi": 0.05654461257471296,
+     "transfer_entropy": 0.014364713608604493,
+     "visibility": 0.999654533665675
+    },
+    {
+     "crystallized": 0.9208984375,
+     "full_cycle_residual": 0.15388608072522741,
+     "conditional_mi": 0.06065826374804725,
+     "transfer_entropy": 0.014139158437537049,
+     "visibility": 0.9995106482340576
+    },
+    {
+     "crystallized": 0.90283203125,
+     "full_cycle_residual": 0.19857384963743924,
+     "conditional_mi": 0.05534324304101424,
+     "transfer_entropy": 0.020525866621525963,
+     "visibility": 0.9997952025098547
+    },
+    {
+     "crystallized": 0.91015625,
+     "full_cycle_residual": 0.19720322090821568,
+     "conditional_mi": 0.06529877668967422,
+     "transfer_entropy": 0.017220721562815722,
+     "visibility": 0.999944019872641
+    },
+    {
+     "crystallized": 0.923828125,
+     "full_cycle_residual": 0.17802207359777975,
+     "conditional_mi": 0.05815140412624061,
+     "transfer_entropy": 0.016182007888682178,
+     "visibility": 0.9998015625849646
+    },
+    {
+     "crystallized": 0.91943359375,
+     "full_cycle_residual": 0.17023654799446492,
+     "conditional_mi": 0.06667456465634475,
+     "transfer_entropy": 0.017233374741480602,
+     "visibility": 0.9999096636725798
+    },
+    {
+     "crystallized": 0.91748046875,
+     "full_cycle_residual": 0.1475896824532017,
+     "conditional_mi": 0.05255447636704003,
+     "transfer_entropy": 0.02218436841973681,
+     "visibility": 0.9998400700153759
+    },
+    {
+     "crystallized": 0.90478515625,
+     "full_cycle_residual": 0.21795360000152325,
+     "conditional_mi": 0.05817062581631611,
+     "transfer_entropy": 0.01715988998317062,
+     "visibility": 0.9999259633324574
+    },
+    {
+     "crystallized": 0.91162109375,
+     "full_cycle_residual": 0.1334682475346776,
+     "conditional_mi": 0.04939667174881384,
+     "transfer_entropy": 0.014176793834038698,
+     "visibility": 0.9997936297536654
+    },
+    {
+     "crystallized": 0.90283203125,
+     "full_cycle_residual": 0.16617579760158926,
+     "conditional_mi": 0.06075953343490273,
+     "transfer_entropy": 0.018942950603319925,
+     "visibility": 0.9997226461180548
+    },
+    {
+     "crystallized": 0.9296875,
+     "full_cycle_residual": 0.1363038590239166,
+     "conditional_mi": 0.06601269545430091,
+     "transfer_entropy": 0.016844517247203695,
+     "visibility": 0.9999104312249837
+    },
+    {
+     "crystallized": 0.90673828125,
+     "full_cycle_residual": 0.18660546066825665,
+     "conditional_mi": 0.05450856555490321,
+     "transfer_entropy": 0.01822357804531051,
+     "visibility": 0.999616112742605
+    },
+    {
+     "crystallized": 0.9130859375,
+     "full_cycle_residual": 0.2022621107702885,
+     "conditional_mi": 0.05237041175132415,
+     "transfer_entropy": 0.015263025510616007,
+     "visibility": 0.9997303613545457
+    },
+    {
+     "crystallized": 0.91748046875,
+     "full_cycle_residual": 0.15655943034735634,
+     "conditional_mi": 0.06842589203288374,
+     "transfer_entropy": 0.016037053559195918,
+     "visibility": 0.999879904693022
+    },
+    {
+     "crystallized": 0.92431640625,
+     "full_cycle_residual": 0.13710585833428135,
+     "conditional_mi": 0.05626055873274197,
+     "transfer_entropy": 0.014896014936644128,
+     "visibility": 0.9996344720785414
+    },
+    {
+     "crystallized": 0.908203125,
+     "full_cycle_residual": 0.15017490394935065,
+     "conditional_mi": 0.06529066326146149,
+     "transfer_entropy": 0.017931407049100002,
+     "visibility": 0.9998032165674876
+    },
+    {
+     "crystallized": 0.9013671875,
+     "full_cycle_residual": 0.16108273124439973,
+     "conditional_mi": 0.0671352301575529,
+     "transfer_entropy": 0.025011086866792473,
+     "visibility": 0.9997565023179097
+    },
+    {
+     "crystallized": 0.927734375,
+     "full_cycle_residual": 0.14693088150458253,
+     "conditional_mi": 0.07008448791994436,
+     "transfer_entropy": 0.019474381628504615,
+     "visibility": 0.9998690424571002
+    },
+    {
+     "crystallized": 0.9140625,
+     "full_cycle_residual": 0.16382712387452772,
+     "conditional_mi": 0.09436844837065943,
+     "transfer_entropy": 0.018622343852256473,
+     "visibility": 0.9993603578147497
+    }
+   ]
+  },
+  "robustness": {
+   "uncoupled": [
+    {
+     "crystallized": 0.748046875,
+     "full_cycle_residual": 0.11125039857861822,
+     "conditional_mi": 0.030085479246626103,
+     "transfer_entropy": 0.020331956318024428,
+     "visibility": 0.9930883426893632
+    },
+    {
+     "crystallized": 0.6884765625,
+     "full_cycle_residual": 0.13050470601446254,
+     "conditional_mi": 0.04549961662105103,
+     "transfer_entropy": 0.01742367171093917,
+     "visibility": 0.9699341069070996
+    },
+    {
+     "crystallized": 0.7265625,
+     "full_cycle_residual": 0.19911329329342128,
+     "conditional_mi": 0.04077021623187146,
+     "transfer_entropy": 0.022969659985909257,
+     "visibility": 0.9876746537536576
+    },
+    {
+     "crystallized": 0.7587890625,
+     "full_cycle_residual": 0.09143841124976912,
+     "conditional_mi": 0.029517574512210227,
+     "transfer_entropy": 0.01970343270886934,
+     "visibility": 0.996058401646313
+    },
+    {
+     "crystallized": 0.7236328125,
+     "full_cycle_residual": 0.17046535535582671,
+     "conditional_mi": 0.03831924361770684,
+     "transfer_entropy": 0.022538253147827578,
+     "visibility": 0.9902482480294496
+    },
+    {
+     "crystallized": 0.7236328125,
+     "full_cycle_residual": 0.10396395920003017,
+     "conditional_mi": 0.06633549670789188,
+     "transfer_entropy": 0.019262308510702663,
+     "visibility": 0.985960618585653
+    },
+    {
+     "crystallized": 0.708984375,
+     "full_cycle_residual": 0.0625807122212458,
+     "conditional_mi": 0.0387155043153802,
+     "transfer_entropy": 0.02971604482715227,
+     "visibility": 0.9981464839082902
+    },
+    {
+     "crystallized": 0.7216796875,
+     "full_cycle_residual": 0.0882883643917182,
+     "conditional_mi": 0.07329253339637291,
+     "transfer_entropy": 0.023052134940982502,
+     "visibility": 0.990420474384113
+    },
+    {
+     "crystallized": 0.703125,
+     "full_cycle_residual": 0.2194944244417718,
+     "conditional_mi": 0.048555282836312844,
+     "transfer_entropy": 0.028617682914255916,
+     "visibility": 0.999517711255404
+    },
+    {
+     "crystallized": 0.7578125,
+     "full_cycle_residual": 0.17484439277672306,
+     "conditional_mi": 0.03332702399666091,
+     "transfer_entropy": 0.022644616794159217,
+     "visibility": 0.9953242733670872
+    },
+    {
+     "crystallized": 0.7265625,
+     "full_cycle_residual": 0.07267911036565347,
+     "conditional_mi": 0.06813880918277143,
+     "transfer_entropy": 0.02355830713259502,
+     "visibility": 0.9986715397706998
+    },
+    {
+     "crystallized": 0.7548828125,
+     "full_cycle_residual": 0.16019744520277268,
+     "conditional_mi": 0.04792611524727797,
+     "transfer_entropy": 0.021131004147166746,
+     "visibility": 0.997947394236762
+    },
+    {
+     "crystallized": 0.748046875,
+     "full_cycle_residual": 0.14806439304664115,
+     "conditional_mi": 0.036249755234099845,
+     "transfer_entropy": 0.02214130683441549,
+     "visibility": 0.9996480062573079
+    },
+    {
+     "crystallized": 0.7802734375,
+     "full_cycle_residual": 0.16280208743319743,
+     "conditional_mi": 0.03933811203843314,
+     "transfer_entropy": 0.024511241146151625,
+     "visibility": 0.9993436312754417
+    },
+    {
+     "crystallized": 0.7080078125,
+     "full_cycle_residual": 0.08680138333394392,
+     "conditional_mi": 0.0378638681571875,
+     "transfer_entropy": 0.026509441063331748,
+     "visibility": 0.9794779861922686
+    },
+    {
+     "crystallized": 0.7119140625,
+     "full_cycle_residual": 0.14089287927940009,
+     "conditional_mi": 0.05986910701441717,
+     "transfer_entropy": 0.021490297198320147,
+     "visibility": 0.9949269319259696
+    },
+    {
+     "crystallized": 0.7685546875,
+     "full_cycle_residual": 0.10128157136871692,
+     "conditional_mi": 0.04124105353482933,
+     "transfer_entropy": 0.020035091282835607,
+     "visibility": 0.9980378053275889
+    },
+    {
+     "crystallized": 0.775390625,
+     "full_cycle_residual": 0.09528719570331386,
+     "conditional_mi": 0.04854189061328284,
+     "transfer_entropy": 0.02151448500060478,
+     "visibility": 0.9960891749222103
+    },
+    {
+     "crystallized": 0.6845703125,
+     "full_cycle_residual": 0.09108536995757191,
+     "conditional_mi": 0.06684499204336845,
+     "transfer_entropy": 0.020499083978923003,
+     "visibility": 0.9965555262646338
+    },
+    {
+     "crystallized": 0.7705078125,
+     "full_cycle_residual": 0.14464324742280377,
+     "conditional_mi": 0.046210822901571746,
+     "transfer_entropy": 0.023720267669423176,
+     "visibility": 0.9990094414574229
+    },
+    {
+     "crystallized": 0.69921875,
+     "full_cycle_residual": 0.18205385409343594,
+     "conditional_mi": 0.027810091126206176,
+     "transfer_entropy": 0.018520219005833987,
+     "visibility": 0.9835273210047452
+    },
+    {
+     "crystallized": 0.7529296875,
+     "full_cycle_residual": 0.19494306790831786,
+     "conditional_mi": 0.029184599901487765,
+     "transfer_entropy": 0.01946733427419795,
+     "visibility": 0.998458404170314
+    },
+    {
+     "crystallized": 0.72265625,
+     "full_cycle_residual": 0.17760716077702846,
+     "conditional_mi": 0.04709386587892804,
+     "transfer_entropy": 0.02384829224496324,
+     "visibility": 0.9930705421047517
+    },
+    {
+     "crystallized": 0.740234375,
+     "full_cycle_residual": 0.09184576959697419,
+     "conditional_mi": 0.03612489238457215,
+     "transfer_entropy": 0.0217931776940014,
+     "visibility": 0.9978172213078603
+    },
+    {
+     "crystallized": 0.77734375,
+     "full_cycle_residual": 0.09798746189787372,
+     "conditional_mi": 0.029281636525107204,
+     "transfer_entropy": 0.020332418046451407,
+     "visibility": 0.9989160571989154
+    },
+    {
+     "crystallized": 0.755859375,
+     "full_cycle_residual": 0.15095416526718433,
+     "conditional_mi": 0.038286213180060445,
+     "transfer_entropy": 0.01970242821595033,
+     "visibility": 0.997187800616658
+    },
+    {
+     "crystallized": 0.7548828125,
+     "full_cycle_residual": 0.11379488361925183,
+     "conditional_mi": 0.036518573042137153,
+     "transfer_entropy": 0.02456751867272194,
+     "visibility": 0.9982231198708954
+    },
+    {
+     "crystallized": 0.7265625,
+     "full_cycle_residual": 0.06775732754063611,
+     "conditional_mi": 0.0397139715123947,
+     "transfer_entropy": 0.023711777061616604,
+     "visibility": 0.9870992044800891
+    },
+    {
+     "crystallized": 0.689453125,
+     "full_cycle_residual": 0.14546723769160796,
+     "conditional_mi": 0.02976613346787457,
+     "transfer_entropy": 0.018403394658358732,
+     "visibility": 0.9964430541857595
+    },
+    {
+     "crystallized": 0.7451171875,
+     "full_cycle_residual": 0.09497285876140568,
+     "conditional_mi": 0.06692074586247657,
+     "transfer_entropy": 0.021627781249321937,
+     "visibility": 0.9994494437654273
+    },
+    {
+     "crystallized": 0.7373046875,
+     "full_cycle_residual": 0.2641528339183935,
+     "conditional_mi": 0.043694010339668736,
+     "transfer_entropy": 0.02283503483277056,
+     "visibility": 0.9908654458254333
+    },
+    {
+     "crystallized": 0.73828125,
+     "full_cycle_residual": 0.13131908929613362,
+     "conditional_mi": 0.03298643575068895,
+     "transfer_entropy": 0.020747424284994646,
+     "visibility": 0.9994214075721534
+    },
+    {
+     "crystallized": 0.7626953125,
+     "full_cycle_residual": 0.1290774180048509,
+     "conditional_mi": 0.05138135624677445,
+     "transfer_entropy": 0.01749545732239961,
+     "visibility": 0.9964778197561528
+    },
+    {
+     "crystallized": 0.78125,
+     "full_cycle_residual": 0.1461721092064057,
+     "conditional_mi": 0.0540426770508289,
+     "transfer_entropy": 0.022859861228268306,
+     "visibility": 0.9981564567269406
+    },
+    {
+     "crystallized": 0.6953125,
+     "full_cycle_residual": 0.1486697094591528,
+     "conditional_mi": 0.032575209663746746,
+     "transfer_entropy": 0.01754535098658749,
+     "visibility": 0.9849015610710459
+    },
+    {
+     "crystallized": 0.763671875,
+     "full_cycle_residual": 0.14467576932682344,
+     "conditional_mi": 0.05604829450912738,
+     "transfer_entropy": 0.024117579786558305,
+     "visibility": 0.9953831233776869
+    },
+    {
+     "crystallized": 0.751953125,
+     "full_cycle_residual": 0.11749054685707942,
+     "conditional_mi": 0.030220587921736725,
+     "transfer_entropy": 0.024442645864026585,
+     "visibility": 0.9948542172077453
+    },
+    {
+     "crystallized": 0.7666015625,
+     "full_cycle_residual": 0.08574674274473901,
+     "conditional_mi": 0.03832224288895461,
+     "transfer_entropy": 0.025714432162292692,
+     "visibility": 0.9978151145000457
+    },
+    {
+     "crystallized": 0.7646484375,
+     "full_cycle_residual": 0.1633944352799273,
+     "conditional_mi": 0.03955211045903852,
+     "transfer_entropy": 0.022604540377813676,
+     "visibility": 0.9955918661519335
+    },
+    {
+     "crystallized": 0.716796875,
+     "full_cycle_residual": 0.14577270833238332,
+     "conditional_mi": 0.04719496089231591,
+     "transfer_entropy": 0.028103630995983953,
+     "visibility": 0.9917571249452336
+    },
+    {
+     "crystallized": 0.7099609375,
+     "full_cycle_residual": 0.11035222330295713,
+     "conditional_mi": 0.05758102936704874,
+     "transfer_entropy": 0.024071966967566083,
+     "visibility": 0.9858036655056612
+    },
+    {
+     "crystallized": 0.6962890625,
+     "full_cycle_residual": 0.15183653904851907,
+     "conditional_mi": 0.05078632426309963,
+     "transfer_entropy": 0.02434890225263009,
+     "visibility": 0.993223433865292
+    },
+    {
+     "crystallized": 0.7470703125,
+     "full_cycle_residual": 0.17086395129445767,
+     "conditional_mi": 0.02871721451470512,
+     "transfer_entropy": 0.02262325932326487,
+     "visibility": 0.9967966105838448
+    },
+    {
+     "crystallized": 0.751953125,
+     "full_cycle_residual": 0.12341280679859516,
+     "conditional_mi": 0.04497540730574292,
+     "transfer_entropy": 0.023493835925141666,
+     "visibility": 0.9969461151318205
+    },
+    {
+     "crystallized": 0.7490234375,
+     "full_cycle_residual": 0.16609932713662282,
+     "conditional_mi": 0.04448544264387842,
+     "transfer_entropy": 0.01955208968097763,
+     "visibility": 0.9985705150700787
+    },
+    {
+     "crystallized": 0.73828125,
+     "full_cycle_residual": 0.2120299403136388,
+     "conditional_mi": 0.0433256984892465,
+     "transfer_entropy": 0.01510489901036159,
+     "visibility": 0.9978798947881008
+    },
+    {
+     "crystallized": 0.755859375,
+     "full_cycle_residual": 0.18566371094680978,
+     "conditional_mi": 0.02488794450168269,
+     "transfer_entropy": 0.021123309287316133,
+     "visibility": 0.9941301697309278
+    },
+    {
+     "crystallized": 0.7333984375,
+     "full_cycle_residual": 0.2597645369300328,
+     "conditional_mi": 0.036281473919129635,
+     "transfer_entropy": 0.02354181718912736,
+     "visibility": 0.9937716470382534
+    },
+    {
+     "crystallized": 0.7626953125,
+     "full_cycle_residual": 0.16101405662726456,
+     "conditional_mi": 0.04270502887277663,
+     "transfer_entropy": 0.021677921888466966,
+     "visibility": 0.9969498672777599
+    },
+    {
+     "crystallized": 0.736328125,
+     "full_cycle_residual": 0.0558744346862445,
+     "conditional_mi": 0.047368557337701886,
+     "transfer_entropy": 0.02151812643518643,
+     "visibility": 0.9998606612574749
+    },
+    {
+     "crystallized": 0.73828125,
+     "full_cycle_residual": 0.09301265687481904,
+     "conditional_mi": 0.03788279644134709,
+     "transfer_entropy": 0.026977189564623177,
+     "visibility": 0.9990415959591563
+    },
+    {
+     "crystallized": 0.7490234375,
+     "full_cycle_residual": 0.09695449261791807,
+     "conditional_mi": 0.03504348903162376,
+     "transfer_entropy": 0.022654560627532485,
+     "visibility": 0.9990865934832162
+    },
+    {
+     "crystallized": 0.7138671875,
+     "full_cycle_residual": 0.14115706053794805,
+     "conditional_mi": 0.04683366679096444,
+     "transfer_entropy": 0.02615555746893558,
+     "visibility": 0.9936495944290706
+    },
+    {
+     "crystallized": 0.779296875,
+     "full_cycle_residual": 0.0939987493220713,
+     "conditional_mi": 0.0273128483403238,
+     "transfer_entropy": 0.025022056587886116,
+     "visibility": 0.997651001784494
+    },
+    {
+     "crystallized": 0.751953125,
+     "full_cycle_residual": 0.12023009652721237,
+     "conditional_mi": 0.035953433872655455,
+     "transfer_entropy": 0.021944833349305023,
+     "visibility": 0.994315564572246
+    },
+    {
+     "crystallized": 0.763671875,
+     "full_cycle_residual": 0.2100943332772724,
+     "conditional_mi": 0.030209041143414897,
+     "transfer_entropy": 0.022722101382749067,
+     "visibility": 0.9941687537508693
+    },
+    {
+     "crystallized": 0.763671875,
+     "full_cycle_residual": 0.0529704685675899,
+     "conditional_mi": 0.044516220430587575,
+     "transfer_entropy": 0.028968713497880175,
+     "visibility": 0.9992435664669249
+    },
+    {
+     "crystallized": 0.7666015625,
+     "full_cycle_residual": 0.10523325658894993,
+     "conditional_mi": 0.03355084660686984,
+     "transfer_entropy": 0.02162027209440964,
+     "visibility": 0.9993528386180365
+    },
+    {
+     "crystallized": 0.7646484375,
+     "full_cycle_residual": 0.21945634304257072,
+     "conditional_mi": 0.027923871415818684,
+     "transfer_entropy": 0.025656493823400836,
+     "visibility": 0.9984073006550134
+    },
+    {
+     "crystallized": 0.7060546875,
+     "full_cycle_residual": 0.17513213871729622,
+     "conditional_mi": 0.03476958831313311,
+     "transfer_entropy": 0.018342116487344243,
+     "visibility": 0.9991092948052998
+    },
+    {
+     "crystallized": 0.720703125,
+     "full_cycle_residual": 0.16673161411066947,
+     "conditional_mi": 0.03247269297991501,
+     "transfer_entropy": 0.022011309979099516,
+     "visibility": 0.9989415843754703
+    },
+    {
+     "crystallized": 0.76953125,
+     "full_cycle_residual": 0.10943752176922053,
+     "conditional_mi": 0.04114808412806361,
+     "transfer_entropy": 0.02247728101383803,
+     "visibility": 0.9944908971537149
+    },
+    {
+     "crystallized": 0.7666015625,
+     "full_cycle_residual": 0.16190547142989326,
+     "conditional_mi": 0.04367760766631989,
+     "transfer_entropy": 0.02380513720078792,
+     "visibility": 0.9983218215784728
+    },
+    {
+     "crystallized": 0.7509765625,
+     "full_cycle_residual": 0.20403454402212,
+     "conditional_mi": 0.04190282841518172,
+     "transfer_entropy": 0.02080887284014987,
+     "visibility": 0.9961539050571544
+    },
+    {
+     "crystallized": 0.759765625,
+     "full_cycle_residual": 0.06130947770087277,
+     "conditional_mi": 0.04008351958086936,
+     "transfer_entropy": 0.022264103065500692,
+     "visibility": 0.9930669802182042
+    },
+    {
+     "crystallized": 0.7626953125,
+     "full_cycle_residual": 0.09458585487840997,
+     "conditional_mi": 0.049710053686886455,
+     "transfer_entropy": 0.027293294548695498,
+     "visibility": 0.9945608939580627
+    },
+    {
+     "crystallized": 0.7626953125,
+     "full_cycle_residual": 0.1843598272346823,
+     "conditional_mi": 0.0382870150984626,
+     "transfer_entropy": 0.022942142386226338,
+     "visibility": 0.9934147555796495
+    },
+    {
+     "crystallized": 0.7197265625,
+     "full_cycle_residual": 0.12970920006443415,
+     "conditional_mi": 0.045092908649009,
+     "transfer_entropy": 0.019753771858306103,
+     "visibility": 0.9976116774454085
+    },
+    {
+     "crystallized": 0.7685546875,
+     "full_cycle_residual": 0.11924545481976882,
+     "conditional_mi": 0.03457584474860392,
+     "transfer_entropy": 0.021290348177428513,
+     "visibility": 0.9981525585959984
+    },
+    {
+     "crystallized": 0.7451171875,
+     "full_cycle_residual": 0.29007765883738085,
+     "conditional_mi": 0.032908065022589764,
+     "transfer_entropy": 0.020038266806610163,
+     "visibility": 0.9984396507196276
+    },
+    {
+     "crystallized": 0.748046875,
+     "full_cycle_residual": 0.07434940336999714,
+     "conditional_mi": 0.05171452877075066,
+     "transfer_entropy": 0.023576072147812068,
+     "visibility": 0.9974699863683034
+    },
+    {
+     "crystallized": 0.7607421875,
+     "full_cycle_residual": 0.1870521241613524,
+     "conditional_mi": 0.04898253625306315,
+     "transfer_entropy": 0.02089677135340322,
+     "visibility": 0.9948089475558521
+    },
+    {
+     "crystallized": 0.7490234375,
+     "full_cycle_residual": 0.199954949757907,
+     "conditional_mi": 0.05562193693392286,
+     "transfer_entropy": 0.023188750112789046,
+     "visibility": 0.999256382239791
+    },
+    {
+     "crystallized": 0.7373046875,
+     "full_cycle_residual": 0.09444954441452892,
+     "conditional_mi": 0.04177229458997068,
+     "transfer_entropy": 0.022763776814488743,
+     "visibility": 0.998732061827822
+    },
+    {
+     "crystallized": 0.751953125,
+     "full_cycle_residual": 0.15184562614978953,
+     "conditional_mi": 0.028146288652539504,
+     "transfer_entropy": 0.017911595464080457,
+     "visibility": 0.9971376557217432
+    },
+    {
+     "crystallized": 0.7216796875,
+     "full_cycle_residual": 0.1064063703423721,
+     "conditional_mi": 0.07885576752130027,
+     "transfer_entropy": 0.02160635243758585,
+     "visibility": 0.9592619531198975
+    },
+    {
+     "crystallized": 0.7265625,
+     "full_cycle_residual": 0.17075166315182877,
+     "conditional_mi": 0.05849359539534931,
+     "transfer_entropy": 0.02398701589438001,
+     "visibility": 0.9990715005655751
+    },
+    {
+     "crystallized": 0.7744140625,
+     "full_cycle_residual": 0.17126402133955565,
+     "conditional_mi": 0.033499911540741,
+     "transfer_entropy": 0.021058982651125824,
+     "visibility": 0.996897617487839
+    },
+    {
+     "crystallized": 0.7734375,
+     "full_cycle_residual": 0.16730191355446294,
+     "conditional_mi": 0.03005820952863462,
+     "transfer_entropy": 0.02372968794053151,
+     "visibility": 0.9984562597216639
+    },
+    {
+     "crystallized": 0.7490234375,
+     "full_cycle_residual": 0.13572028963297025,
+     "conditional_mi": 0.037656728616074664,
+     "transfer_entropy": 0.021975081867889948,
+     "visibility": 0.9973586746837586
+    },
+    {
+     "crystallized": 0.75,
+     "full_cycle_residual": 0.1904213735540411,
+     "conditional_mi": 0.03997699190072227,
+     "transfer_entropy": 0.02171501595106853,
+     "visibility": 0.9998566894856589
+    },
+    {
+     "crystallized": 0.73046875,
+     "full_cycle_residual": 0.11435811648750271,
+     "conditional_mi": 0.035345265445970574,
+     "transfer_entropy": 0.020476086715391775,
+     "visibility": 0.9932555720788947
+    },
+    {
+     "crystallized": 0.787109375,
+     "full_cycle_residual": 0.10824332026699382,
+     "conditional_mi": 0.03918328950369113,
+     "transfer_entropy": 0.02053430938731986,
+     "visibility": 0.9982963096709371
+    },
+    {
+     "crystallized": 0.76953125,
+     "full_cycle_residual": 0.18805792713908437,
+     "conditional_mi": 0.04136130484366931,
+     "transfer_entropy": 0.019461111319679977,
+     "visibility": 0.9982527917206686
+    },
+    {
+     "crystallized": 0.724609375,
+     "full_cycle_residual": 0.1334800884089729,
+     "conditional_mi": 0.03647696566089528,
+     "transfer_entropy": 0.020874928715980016,
+     "visibility": 0.9980360906289881
+    },
+    {
+     "crystallized": 0.7705078125,
+     "full_cycle_residual": 0.0945295596704811,
+     "conditional_mi": 0.04446480007156543,
+     "transfer_entropy": 0.020146100049165328,
+     "visibility": 0.9969820702804946
+    },
+    {
+     "crystallized": 0.7197265625,
+     "full_cycle_residual": 0.08553990989304507,
+     "conditional_mi": 0.026903213711924737,
+     "transfer_entropy": 0.021016339215930074,
+     "visibility": 0.9995625416733133
+    },
+    {
+     "crystallized": 0.787109375,
+     "full_cycle_residual": 0.12504558505832697,
+     "conditional_mi": 0.023034552229318807,
+     "transfer_entropy": 0.02292174435583921,
+     "visibility": 0.9999240907062872
+    },
+    {
+     "crystallized": 0.7685546875,
+     "full_cycle_residual": 0.11959400509598832,
+     "conditional_mi": 0.03825815459785276,
+     "transfer_entropy": 0.023332848525513466,
+     "visibility": 0.9946941474136469
+    },
+    {
+     "crystallized": 0.7412109375,
+     "full_cycle_residual": 0.20122484122805787,
+     "conditional_mi": 0.04094252666132911,
+     "transfer_entropy": 0.02306607201697476,
+     "visibility": 0.996443899666065
+    },
+    {
+     "crystallized": 0.755859375,
+     "full_cycle_residual": 0.0613057040617037,
+     "conditional_mi": 0.03603102663676413,
+     "transfer_entropy": 0.023068099903935175,
+     "visibility": 0.9984086860703633
+    },
+    {
+     "crystallized": 0.744140625,
+     "full_cycle_residual": 0.1936740018349329,
+     "conditional_mi": 0.03302471161913377,
+     "transfer_entropy": 0.021359478017444363,
+     "visibility": 0.9967257684751291
+    },
+    {
+     "crystallized": 0.755859375,
+     "full_cycle_residual": 0.14114295759524226,
+     "conditional_mi": 0.04704269144072497,
+     "transfer_entropy": 0.022927444686025745,
+     "visibility": 0.9944445496803699
+    },
+    {
+     "crystallized": 0.783203125,
+     "full_cycle_residual": 0.0783394272665901,
+     "conditional_mi": 0.033977233774052686,
+     "transfer_entropy": 0.023416973375847163,
+     "visibility": 0.998594397221214
+    },
+    {
+     "crystallized": 0.78515625,
+     "full_cycle_residual": 0.09653096598741498,
+     "conditional_mi": 0.051284073177970596,
+     "transfer_entropy": 0.024729411072843276,
+     "visibility": 0.9966404945912661
+    },
+    {
+     "crystallized": 0.7197265625,
+     "full_cycle_residual": 0.14035400155600028,
+     "conditional_mi": 0.043662955573548226,
+     "transfer_entropy": 0.027064827380872264,
+     "visibility": 0.9772490890450666
+    }
+   ],
+   "open": [
+    {
+     "crystallized": 0.556640625,
+     "full_cycle_residual": 0.1879184440714493,
+     "conditional_mi": 0.1277189253848695,
+     "transfer_entropy": 0.03252399596856864,
+     "visibility": 0.7987730808274227
+    },
+    {
+     "crystallized": 0.56640625,
+     "full_cycle_residual": 0.20277747652167322,
+     "conditional_mi": 0.06298500029192645,
+     "transfer_entropy": 0.028470158113542185,
+     "visibility": 0.9441203704062421
+    },
+    {
+     "crystallized": 0.484375,
+     "full_cycle_residual": 0.2068548312703002,
+     "conditional_mi": 0.13342104668033863,
+     "transfer_entropy": 0.027814837861248384,
+     "visibility": 0.9587876988936471
+    },
+    {
+     "crystallized": 0.453125,
+     "full_cycle_residual": 0.25821111741448144,
+     "conditional_mi": 0.07297051615990048,
+     "transfer_entropy": 0.030044082954104157,
+     "visibility": 0.46318901454281064
+    },
+    {
+     "crystallized": 0.57421875,
+     "full_cycle_residual": 0.1668287658035424,
+     "conditional_mi": 0.12673470048661473,
+     "transfer_entropy": 0.025534103213733936,
+     "visibility": 0.8702027851919093
+    },
+    {
+     "crystallized": 0.517578125,
+     "full_cycle_residual": 0.21183093500267058,
+     "conditional_mi": 0.1395240870888404,
+     "transfer_entropy": 0.02904152372380706,
+     "visibility": 0.8118495236553772
+    },
+    {
+     "crystallized": 0.46875,
+     "full_cycle_residual": 0.1630893921541664,
+     "conditional_mi": 0.10534959453154957,
+     "transfer_entropy": 0.03475696569871259,
+     "visibility": 0.609277192695374
+    },
+    {
+     "crystallized": 0.53515625,
+     "full_cycle_residual": 0.12467426625883667,
+     "conditional_mi": 0.15904360879087143,
+     "transfer_entropy": 0.031345024228142455,
+     "visibility": 0.8394934117889401
+    },
+    {
+     "crystallized": 0.69140625,
+     "full_cycle_residual": 0.29152931191073905,
+     "conditional_mi": 0.06138540156489926,
+     "transfer_entropy": 0.035894979335645436,
+     "visibility": 0.9973830902746497
+    },
+    {
+     "crystallized": 0.5029296875,
+     "full_cycle_residual": 0.2870939831427025,
+     "conditional_mi": 0.09101534580578602,
+     "transfer_entropy": 0.034597187715779985,
+     "visibility": 0.9358142853453234
+    },
+    {
+     "crystallized": 0.6494140625,
+     "full_cycle_residual": 0.3294633330874551,
+     "conditional_mi": 0.08586779437869412,
+     "transfer_entropy": 0.02332861737899003,
+     "visibility": 0.9946008501707314
+    },
+    {
+     "crystallized": 0.451171875,
+     "full_cycle_residual": 0.14383076786117338,
+     "conditional_mi": 0.14551442043507445,
+     "transfer_entropy": 0.029863778340693498,
+     "visibility": 0.9599684565441119
+    },
+    {
+     "crystallized": 0.533203125,
+     "full_cycle_residual": 0.22579540088588793,
+     "conditional_mi": 0.07250548566602265,
+     "transfer_entropy": 0.03020728677022826,
+     "visibility": 0.9930444093580665
+    },
+    {
+     "crystallized": 0.44140625,
+     "full_cycle_residual": 0.12602651725346886,
+     "conditional_mi": 0.09873890705016153,
+     "transfer_entropy": 0.03642337922055674,
+     "visibility": 0.3547618782872631
+    },
+    {
+     "crystallized": 0.5029296875,
+     "full_cycle_residual": 0.10738609399719194,
+     "conditional_mi": 0.08529810516142447,
+     "transfer_entropy": 0.02801940118279833,
+     "visibility": 0.8513352513607372
+    },
+    {
+     "crystallized": 0.521484375,
+     "full_cycle_residual": 0.18428487882442732,
+     "conditional_mi": 0.08369574987258993,
+     "transfer_entropy": 0.03177222879175076,
+     "visibility": 0.8044414459341467
+    },
+    {
+     "crystallized": 0.4970703125,
+     "full_cycle_residual": 0.23925390447919903,
+     "conditional_mi": 0.14983092043126628,
+     "transfer_entropy": 0.033964740758945594,
+     "visibility": 0.8428393657477422
+    },
+    {
+     "crystallized": 0.580078125,
+     "full_cycle_residual": 0.15646056216884058,
+     "conditional_mi": 0.10745885481747967,
+     "transfer_entropy": 0.031343231113528054,
+     "visibility": 0.988828657754628
+    },
+    {
+     "crystallized": 0.5439453125,
+     "full_cycle_residual": 0.16846119421622058,
+     "conditional_mi": 0.17343492993144036,
+     "transfer_entropy": 0.02885820047330398,
+     "visibility": 0.9879928596858233
+    },
+    {
+     "crystallized": 0.546875,
+     "full_cycle_residual": 0.12185159708480349,
+     "conditional_mi": 0.11573063751835212,
+     "transfer_entropy": 0.027553434173021297,
+     "visibility": 0.7517616113158053
+    },
+    {
+     "crystallized": 0.529296875,
+     "full_cycle_residual": 0.08438480211753654,
+     "conditional_mi": 0.11540901770357574,
+     "transfer_entropy": 0.03138087848175964,
+     "visibility": 0.8573375278951257
+    },
+    {
+     "crystallized": 0.5908203125,
+     "full_cycle_residual": 0.19452813498450625,
+     "conditional_mi": 0.11984238813632025,
+     "transfer_entropy": 0.029172763268334147,
+     "visibility": 0.9870608433336019
+    },
+    {
+     "crystallized": 0.5498046875,
+     "full_cycle_residual": 0.17031719950776242,
+     "conditional_mi": 0.08921433327619194,
+     "transfer_entropy": 0.03405502062122372,
+     "visibility": 0.9106576008928337
+    },
+    {
+     "crystallized": 0.5625,
+     "full_cycle_residual": 0.09365924023090065,
+     "conditional_mi": 0.1608204612054596,
+     "transfer_entropy": 0.027767694109360346,
+     "visibility": 0.9953688611478936
+    },
+    {
+     "crystallized": 0.5029296875,
+     "full_cycle_residual": 0.26136159297832684,
+     "conditional_mi": 0.06499475595936327,
+     "transfer_entropy": 0.036090526826064284,
+     "visibility": 0.9848647934820886
+    },
+    {
+     "crystallized": 0.53515625,
+     "full_cycle_residual": 0.29040817313404077,
+     "conditional_mi": 0.11902082434258597,
+     "transfer_entropy": 0.03444019555147503,
+     "visibility": 0.972936252600091
+    },
+    {
+     "crystallized": 0.48046875,
+     "full_cycle_residual": 0.16416616122277483,
+     "conditional_mi": 0.1135932563541736,
+     "transfer_entropy": 0.031926394942989475,
+     "visibility": 0.6968759399849153
+    },
+    {
+     "crystallized": 0.7236328125,
+     "full_cycle_residual": 0.3844626703829418,
+     "conditional_mi": 0.1046597886004848,
+     "transfer_entropy": 0.02870473193830332,
+     "visibility": 0.9759927420123193
+    },
+    {
+     "crystallized": 0.4765625,
+     "full_cycle_residual": 0.27058977879093166,
+     "conditional_mi": 0.14091351004730363,
+     "transfer_entropy": 0.024573282008745798,
+     "visibility": 0.9455378446870407
+    },
+    {
+     "crystallized": 0.5888671875,
+     "full_cycle_residual": 0.12241557366547487,
+     "conditional_mi": 0.10815035417220283,
+     "transfer_entropy": 0.029217464007096964,
+     "visibility": 0.9339263262441425
+    },
+    {
+     "crystallized": 0.47265625,
+     "full_cycle_residual": 0.17875748627363466,
+     "conditional_mi": 0.11341471910569204,
+     "transfer_entropy": 0.024361786217475118,
+     "visibility": 0.923038770427333
+    },
+    {
+     "crystallized": 0.4755859375,
+     "full_cycle_residual": 0.2657945235075435,
+     "conditional_mi": 0.11855353756884617,
+     "transfer_entropy": 0.029433604885103968,
+     "visibility": 0.9754034524328836
+    },
+    {
+     "crystallized": 0.54296875,
+     "full_cycle_residual": 0.23129269659628618,
+     "conditional_mi": 0.12910621718816037,
+     "transfer_entropy": 0.031950787784566496,
+     "visibility": 0.9993081226271006
+    },
+    {
+     "crystallized": 0.5771484375,
+     "full_cycle_residual": 0.3347225000861421,
+     "conditional_mi": 0.10173382928862892,
+     "transfer_entropy": 0.029452295255417028,
+     "visibility": 0.9695331201087972
+    },
+    {
+     "crystallized": 0.521484375,
+     "full_cycle_residual": 0.2429392828769415,
+     "conditional_mi": 0.08107385976894856,
+     "transfer_entropy": 0.0286493266685426,
+     "visibility": 0.982715424129236
+    },
+    {
+     "crystallized": 0.501953125,
+     "full_cycle_residual": 0.2806444159907168,
+     "conditional_mi": 0.1308175019221634,
+     "transfer_entropy": 0.031245327157584074,
+     "visibility": 0.9562249915620428
+    },
+    {
+     "crystallized": 0.59375,
+     "full_cycle_residual": 0.34500646248073996,
+     "conditional_mi": 0.0802966043754547,
+     "transfer_entropy": 0.030964840122327707,
+     "visibility": 0.9907489336599982
+    },
+    {
+     "crystallized": 0.439453125,
+     "full_cycle_residual": 0.1898685829751951,
+     "conditional_mi": 0.13675322946729127,
+     "transfer_entropy": 0.035171290261376636,
+     "visibility": 0.1928101262976944
+    },
+    {
+     "crystallized": 0.6259765625,
+     "full_cycle_residual": 0.21555469338928726,
+     "conditional_mi": 0.08780960285075794,
+     "transfer_entropy": 0.03180974418715497,
+     "visibility": 0.994017919925591
+    },
+    {
+     "crystallized": 0.611328125,
+     "full_cycle_residual": 0.15324510838583996,
+     "conditional_mi": 0.07343726161504925,
+     "transfer_entropy": 0.03284066448963301,
+     "visibility": 0.990078826610778
+    },
+    {
+     "crystallized": 0.6416015625,
+     "full_cycle_residual": 0.3047909555525857,
+     "conditional_mi": 0.09988589235919593,
+     "transfer_entropy": 0.030588384457975553,
+     "visibility": 0.9810434141456812
+    },
+    {
+     "crystallized": 0.548828125,
+     "full_cycle_residual": 0.2067939878761278,
+     "conditional_mi": 0.12057432374479404,
+     "transfer_entropy": 0.026535499401769965,
+     "visibility": 0.9100855263747151
+    },
+    {
+     "crystallized": 0.5810546875,
+     "full_cycle_residual": 0.2783668926406827,
+     "conditional_mi": 0.10411541906851031,
+     "transfer_entropy": 0.027226343302194006,
+     "visibility": 0.9688972559643437
+    },
+    {
+     "crystallized": 0.5283203125,
+     "full_cycle_residual": 0.20511118599896955,
+     "conditional_mi": 0.07132575310938462,
+     "transfer_entropy": 0.029211803241266238,
+     "visibility": 0.9622977551236488
+    },
+    {
+     "crystallized": 0.58984375,
+     "full_cycle_residual": 0.2670642494679997,
+     "conditional_mi": 0.11227908217064615,
+     "transfer_entropy": 0.031583833302286854,
+     "visibility": 0.9748399414002027
+    },
+    {
+     "crystallized": 0.4892578125,
+     "full_cycle_residual": 0.1696325700639163,
+     "conditional_mi": 0.09208619089628305,
+     "transfer_entropy": 0.031582913541002774,
+     "visibility": 0.9022914876831303
+    },
+    {
+     "crystallized": 0.5908203125,
+     "full_cycle_residual": 0.2275349006231817,
+     "conditional_mi": 0.0518074976263276,
+     "transfer_entropy": 0.028304287984519966,
+     "visibility": 0.989464072915463
+    },
+    {
+     "crystallized": 0.595703125,
+     "full_cycle_residual": 0.29950461360764413,
+     "conditional_mi": 0.10591740438274427,
+     "transfer_entropy": 0.03052710563562996,
+     "visibility": 0.9848958311097884
+    },
+    {
+     "crystallized": 0.458984375,
+     "full_cycle_residual": 0.127445520070614,
+     "conditional_mi": 0.10477934306629863,
+     "transfer_entropy": 0.028708158006749838,
+     "visibility": 0.8941791928353584
+    },
+    {
+     "crystallized": 0.5419921875,
+     "full_cycle_residual": 0.10143913411732844,
+     "conditional_mi": 0.08174462412208319,
+     "transfer_entropy": 0.03495250028537866,
+     "visibility": 0.9334282909802968
+    },
+    {
+     "crystallized": 0.4091796875,
+     "full_cycle_residual": 0.10691230067857833,
+     "conditional_mi": 0.12122965269379635,
+     "transfer_entropy": 0.035019345977058094,
+     "visibility": 0.2780118594221943
+    },
+    {
+     "crystallized": 0.513671875,
+     "full_cycle_residual": 0.22470019631433322,
+     "conditional_mi": 0.1004374812182802,
+     "transfer_entropy": 0.030972612341642183,
+     "visibility": 0.9280331187793255
+    },
+    {
+     "crystallized": 0.5361328125,
+     "full_cycle_residual": 0.1976952513243824,
+     "conditional_mi": 0.10836946955889191,
+     "transfer_entropy": 0.034943311014477806,
+     "visibility": 0.9471477072206381
+    },
+    {
+     "crystallized": 0.537109375,
+     "full_cycle_residual": 0.2830252131654823,
+     "conditional_mi": 0.096060257529595,
+     "transfer_entropy": 0.02925021033978752,
+     "visibility": 0.9811057638401284
+    },
+    {
+     "crystallized": 0.607421875,
+     "full_cycle_residual": 0.11800771454546646,
+     "conditional_mi": 0.09460065538800405,
+     "transfer_entropy": 0.02709274131642307,
+     "visibility": 0.9782415504737041
+    },
+    {
+     "crystallized": 0.4619140625,
+     "full_cycle_residual": 0.0850562898248405,
+     "conditional_mi": 0.11243594047236688,
+     "transfer_entropy": 0.030813851459530476,
+     "visibility": 0.4756317947994005
+    },
+    {
+     "crystallized": 0.5185546875,
+     "full_cycle_residual": 0.13580313415630418,
+     "conditional_mi": 0.15292291238564357,
+     "transfer_entropy": 0.0357351081303346,
+     "visibility": 0.9064122588527711
+    },
+    {
+     "crystallized": 0.5556640625,
+     "full_cycle_residual": 0.28061061415931865,
+     "conditional_mi": 0.1320279226148312,
+     "transfer_entropy": 0.03385034209457055,
+     "visibility": 0.9824258115088214
+    },
+    {
+     "crystallized": 0.6103515625,
+     "full_cycle_residual": 0.19800669909654314,
+     "conditional_mi": 0.08589631459244995,
+     "transfer_entropy": 0.03194591959077858,
+     "visibility": 0.9902253332470345
+    },
+    {
+     "crystallized": 0.5517578125,
+     "full_cycle_residual": 0.2661011588076593,
+     "conditional_mi": 0.0896342238830419,
+     "transfer_entropy": 0.03180714020019148,
+     "visibility": 0.9486406782361578
+    },
+    {
+     "crystallized": 0.6142578125,
+     "full_cycle_residual": 0.3921471126381061,
+     "conditional_mi": 0.11934194730484055,
+     "transfer_entropy": 0.03193870173786803,
+     "visibility": 0.998107706210683
+    },
+    {
+     "crystallized": 0.587890625,
+     "full_cycle_residual": 0.20129415899613373,
+     "conditional_mi": 0.08417528683507189,
+     "transfer_entropy": 0.032627713016131994,
+     "visibility": 0.9994465825794941
+    },
+    {
+     "crystallized": 0.5830078125,
+     "full_cycle_residual": 0.14146742049970606,
+     "conditional_mi": 0.12478809302126047,
+     "transfer_entropy": 0.026960027920591375,
+     "visibility": 0.807963541098263
+    },
+    {
+     "crystallized": 0.5263671875,
+     "full_cycle_residual": 0.2230989614435618,
+     "conditional_mi": 0.1370274088092901,
+     "transfer_entropy": 0.024424985107933877,
+     "visibility": 0.9529931885197536
+    },
+    {
+     "crystallized": 0.4736328125,
+     "full_cycle_residual": 0.20884789061091902,
+     "conditional_mi": 0.11680597486121923,
+     "transfer_entropy": 0.035413211210336595,
+     "visibility": 0.35282404041955
+    },
+    {
+     "crystallized": 0.5595703125,
+     "full_cycle_residual": 0.22831618670748038,
+     "conditional_mi": 0.08023116987343414,
+     "transfer_entropy": 0.0293896351970851,
+     "visibility": 0.7923273085110305
+    },
+    {
+     "crystallized": 0.5205078125,
+     "full_cycle_residual": 0.21967819434002914,
+     "conditional_mi": 0.12367395011871214,
+     "transfer_entropy": 0.033885526948294796,
+     "visibility": 0.8576217907563856
+    },
+    {
+     "crystallized": 0.6064453125,
+     "full_cycle_residual": 0.14920375946993975,
+     "conditional_mi": 0.08557152612161785,
+     "transfer_entropy": 0.028189351801133827,
+     "visibility": 0.940325827842947
+    },
+    {
+     "crystallized": 0.5732421875,
+     "full_cycle_residual": 0.17627542257442755,
+     "conditional_mi": 0.10637973800354632,
+     "transfer_entropy": 0.03122122049044036,
+     "visibility": 0.9923013365345889
+    },
+    {
+     "crystallized": 0.451171875,
+     "full_cycle_residual": 0.11526197651618468,
+     "conditional_mi": 0.09420462363265908,
+     "transfer_entropy": 0.02935646322952611,
+     "visibility": 0.9225269403706143
+    },
+    {
+     "crystallized": 0.5615234375,
+     "full_cycle_residual": 0.11105212748485258,
+     "conditional_mi": 0.09650770091385968,
+     "transfer_entropy": 0.030392269845870373,
+     "visibility": 0.8669521222688548
+    },
+    {
+     "crystallized": 0.404296875,
+     "full_cycle_residual": 0.17731345114406044,
+     "conditional_mi": 0.1360569874670946,
+     "transfer_entropy": 0.03208148087221339,
+     "visibility": 0.03825036060945936
+    },
+    {
+     "crystallized": 0.5185546875,
+     "full_cycle_residual": 0.24461646358302405,
+     "conditional_mi": 0.07826903415979451,
+     "transfer_entropy": 0.03175843147219538,
+     "visibility": 0.9639628841548794
+    },
+    {
+     "crystallized": 0.5185546875,
+     "full_cycle_residual": 0.08942984573629284,
+     "conditional_mi": 0.09360574094278634,
+     "transfer_entropy": 0.02868075281825493,
+     "visibility": 0.9959312240531503
+    },
+    {
+     "crystallized": 0.6474609375,
+     "full_cycle_residual": 0.22855908944809097,
+     "conditional_mi": 0.10047172026386002,
+     "transfer_entropy": 0.028099036537175853,
+     "visibility": 0.9345937214580126
+    },
+    {
+     "crystallized": 0.4736328125,
+     "full_cycle_residual": 0.2346213722219736,
+     "conditional_mi": 0.150471962492802,
+     "transfer_entropy": 0.029884999862011038,
+     "visibility": 0.9641662893137934
+    },
+    {
+     "crystallized": 0.486328125,
+     "full_cycle_residual": 0.17342188180027868,
+     "conditional_mi": 0.09030963177732941,
+     "transfer_entropy": 0.031794286948418196,
+     "visibility": 0.9884502085815808
+    },
+    {
+     "crystallized": 0.5478515625,
+     "full_cycle_residual": 0.19779028300110937,
+     "conditional_mi": 0.12441453037095794,
+     "transfer_entropy": 0.02651933734974002,
+     "visibility": 0.989700039269287
+    },
+    {
+     "crystallized": 0.58984375,
+     "full_cycle_residual": 0.2758162444964112,
+     "conditional_mi": 0.08991225310414036,
+     "transfer_entropy": 0.027044394324300437,
+     "visibility": 0.9951301055568674
+    },
+    {
+     "crystallized": 0.5947265625,
+     "full_cycle_residual": 0.17395111807623326,
+     "conditional_mi": 0.08750959206259741,
+     "transfer_entropy": 0.03013959983398054,
+     "visibility": 0.8940541496743081
+    },
+    {
+     "crystallized": 0.4775390625,
+     "full_cycle_residual": 0.134529063493403,
+     "conditional_mi": 0.09590861030924952,
+     "transfer_entropy": 0.03113222319968711,
+     "visibility": 0.9664886144135278
+    },
+    {
+     "crystallized": 0.6640625,
+     "full_cycle_residual": 0.1404904416734396,
+     "conditional_mi": 0.06612369326325515,
+     "transfer_entropy": 0.0251363650978895,
+     "visibility": 0.972943597002898
+    },
+    {
+     "crystallized": 0.5625,
+     "full_cycle_residual": 0.21349777314302512,
+     "conditional_mi": 0.12189612577758727,
+     "transfer_entropy": 0.03581169997781335,
+     "visibility": 0.9808456856316463
+    },
+    {
+     "crystallized": 0.4716796875,
+     "full_cycle_residual": 0.06525219063195609,
+     "conditional_mi": 0.09048515452816075,
+     "transfer_entropy": 0.033801176471785925,
+     "visibility": 0.9424246744868745
+    },
+    {
+     "crystallized": 0.388671875,
+     "full_cycle_residual": 0.13733315785957434,
+     "conditional_mi": 0.09399577358454583,
+     "transfer_entropy": 0.03562028963641528,
+     "visibility": 0.9318401329371537
+    },
+    {
+     "crystallized": 0.5703125,
+     "full_cycle_residual": 0.1830902171302225,
+     "conditional_mi": 0.11845325638333949,
+     "transfer_entropy": 0.02628101238828155,
+     "visibility": 0.9787221679760865
+    },
+    {
+     "crystallized": 0.466796875,
+     "full_cycle_residual": 0.16118366075857607,
+     "conditional_mi": 0.1036900114122984,
+     "transfer_entropy": 0.027714041477687638,
+     "visibility": 0.9846348950550814
+    },
+    {
+     "crystallized": 0.5185546875,
+     "full_cycle_residual": 0.2216374085949882,
+     "conditional_mi": 0.10327464773838245,
+     "transfer_entropy": 0.03272407659043211,
+     "visibility": 0.9929004518914903
+    },
+    {
+     "crystallized": 0.55078125,
+     "full_cycle_residual": 0.05578503878224278,
+     "conditional_mi": 0.10532403438433106,
+     "transfer_entropy": 0.0321900620555236,
+     "visibility": 0.9381965239686051
+    },
+    {
+     "crystallized": 0.544921875,
+     "full_cycle_residual": 0.20570699487812064,
+     "conditional_mi": 0.06484020511008108,
+     "transfer_entropy": 0.03790059132189154,
+     "visibility": 0.9761101671283032
+    },
+    {
+     "crystallized": 0.552734375,
+     "full_cycle_residual": 0.1726232817589794,
+     "conditional_mi": 0.1174300648516064,
+     "transfer_entropy": 0.023743174742109196,
+     "visibility": 0.9309012597674867
+    },
+    {
+     "crystallized": 0.4580078125,
+     "full_cycle_residual": 0.22639585280612598,
+     "conditional_mi": 0.1403162904627664,
+     "transfer_entropy": 0.032350193926511644,
+     "visibility": 0.7749022272446825
+    },
+    {
+     "crystallized": 0.5439453125,
+     "full_cycle_residual": 0.11349277080572615,
+     "conditional_mi": 0.11224228330950445,
+     "transfer_entropy": 0.030720184379428157,
+     "visibility": 0.9189813919414517
+    },
+    {
+     "crystallized": 0.5751953125,
+     "full_cycle_residual": 0.12007476235670984,
+     "conditional_mi": 0.16531553837365545,
+     "transfer_entropy": 0.031047515242745845,
+     "visibility": 0.9877117206974962
+    },
+    {
+     "crystallized": 0.564453125,
+     "full_cycle_residual": 0.2833915272106201,
+     "conditional_mi": 0.20231855013187905,
+     "transfer_entropy": 0.034831947718020125,
+     "visibility": 0.9977269959054993
+    },
+    {
+     "crystallized": 0.4326171875,
+     "full_cycle_residual": 0.11475649127099245,
+     "conditional_mi": 0.1248482919342424,
+     "transfer_entropy": 0.031146561688094168,
+     "visibility": 0.13183833319371563
+    }
+   ],
+   "gated": [
+    {
+     "crystallized": 0.8662109375,
+     "full_cycle_residual": 0.03795604179547178,
+     "conditional_mi": 0.05521106786940517,
+     "transfer_entropy": 0.028097775069952712,
+     "visibility": 0.9995456587003544
+    },
+    {
+     "crystallized": 0.8701171875,
+     "full_cycle_residual": 0.13342101831182493,
+     "conditional_mi": 0.05408217495904399,
+     "transfer_entropy": 0.029445058716328586,
+     "visibility": 0.9993603112423924
+    },
+    {
+     "crystallized": 0.8603515625,
+     "full_cycle_residual": 0.0478623295850201,
+     "conditional_mi": 0.06796709471226477,
+     "transfer_entropy": 0.032279695475382855,
+     "visibility": 0.9998978312308408
+    },
+    {
+     "crystallized": 0.8486328125,
+     "full_cycle_residual": 0.056785438666737686,
+     "conditional_mi": 0.03741651971266421,
+     "transfer_entropy": 0.022128225349307324,
+     "visibility": 0.9997601054051375
+    },
+    {
+     "crystallized": 0.8720703125,
+     "full_cycle_residual": 0.040104350401225425,
+     "conditional_mi": 0.05211343178378755,
+     "transfer_entropy": 0.02561788729961251,
+     "visibility": 0.9990924628830337
+    },
+    {
+     "crystallized": 0.84375,
+     "full_cycle_residual": 0.06520845596153223,
+     "conditional_mi": 0.07582309878292537,
+     "transfer_entropy": 0.025045993800979646,
+     "visibility": 0.9999680090942275
+    },
+    {
+     "crystallized": 0.8623046875,
+     "full_cycle_residual": 0.0700227941883478,
+     "conditional_mi": 0.07243103994750731,
+     "transfer_entropy": 0.036208190090791466,
+     "visibility": 0.9997633760803475
+    },
+    {
+     "crystallized": 0.8525390625,
+     "full_cycle_residual": 0.047941160496805704,
+     "conditional_mi": 0.12271701834956847,
+     "transfer_entropy": 0.029407791771719666,
+     "visibility": 0.9997797875217913
+    },
+    {
+     "crystallized": 0.8662109375,
+     "full_cycle_residual": 0.09349714066098049,
+     "conditional_mi": 0.1040235931256828,
+     "transfer_entropy": 0.03740357629553073,
+     "visibility": 0.9998586452256986
+    },
+    {
+     "crystallized": 0.8505859375,
+     "full_cycle_residual": 0.059853162892646326,
+     "conditional_mi": 0.0621919538422563,
+     "transfer_entropy": 0.02764502050174476,
+     "visibility": 0.9994406441318607
+    },
+    {
+     "crystallized": 0.869140625,
+     "full_cycle_residual": 0.06998518833229755,
+     "conditional_mi": 0.08396039253471789,
+     "transfer_entropy": 0.031355621608654745,
+     "visibility": 0.9999124406395443
+    },
+    {
+     "crystallized": 0.8984375,
+     "full_cycle_residual": 0.04926564669023069,
+     "conditional_mi": 0.059647812899084544,
+     "transfer_entropy": 0.02908452306725874,
+     "visibility": 0.9995729760185581
+    },
+    {
+     "crystallized": 0.8798828125,
+     "full_cycle_residual": 0.03677721042694296,
+     "conditional_mi": 0.07275245315454519,
+     "transfer_entropy": 0.03165824432608783,
+     "visibility": 0.9991112981838886
+    },
+    {
+     "crystallized": 0.8681640625,
+     "full_cycle_residual": 0.047503416419311176,
+     "conditional_mi": 0.06265402355127751,
+     "transfer_entropy": 0.028425305508192927,
+     "visibility": 0.9998127798508036
+    },
+    {
+     "crystallized": 0.8447265625,
+     "full_cycle_residual": 0.05970472737087308,
+     "conditional_mi": 0.06595403462879454,
+     "transfer_entropy": 0.0356652275636351,
+     "visibility": 0.9999503807653085
+    },
+    {
+     "crystallized": 0.8486328125,
+     "full_cycle_residual": 0.09686985685530818,
+     "conditional_mi": 0.07647572386665574,
+     "transfer_entropy": 0.02790284835057573,
+     "visibility": 0.9990464329686677
+    },
+    {
+     "crystallized": 0.876953125,
+     "full_cycle_residual": 0.08959863978267905,
+     "conditional_mi": 0.08520507490156587,
+     "transfer_entropy": 0.028305066317609703,
+     "visibility": 0.9993585762199775
+    },
+    {
+     "crystallized": 0.873046875,
+     "full_cycle_residual": 0.10032985555822078,
+     "conditional_mi": 0.0525061099603871,
+     "transfer_entropy": 0.02579074647265431,
+     "visibility": 0.9996867206628356
+    },
+    {
+     "crystallized": 0.884765625,
+     "full_cycle_residual": 0.056229876878801974,
+     "conditional_mi": 0.12851070181146043,
+     "transfer_entropy": 0.02995510013702485,
+     "visibility": 0.9999066882713219
+    },
+    {
+     "crystallized": 0.8603515625,
+     "full_cycle_residual": 0.041157308163217485,
+     "conditional_mi": 0.05653293920640983,
+     "transfer_entropy": 0.02770183391759529,
+     "visibility": 0.9998429954907179
+    },
+    {
+     "crystallized": 0.8701171875,
+     "full_cycle_residual": 0.07141857796337796,
+     "conditional_mi": 0.0622753829697069,
+     "transfer_entropy": 0.03024651481285645,
+     "visibility": 0.9998594304872627
+    },
+    {
+     "crystallized": 0.880859375,
+     "full_cycle_residual": 0.047038168093415954,
+     "conditional_mi": 0.06501722485529368,
+     "transfer_entropy": 0.027543858996348744,
+     "visibility": 0.9998063683189048
+    },
+    {
+     "crystallized": 0.892578125,
+     "full_cycle_residual": 0.04663877804881426,
+     "conditional_mi": 0.048667447692679826,
+     "transfer_entropy": 0.029831556523465783,
+     "visibility": 0.9993485101366172
+    },
+    {
+     "crystallized": 0.86328125,
+     "full_cycle_residual": 0.1064453038113794,
+     "conditional_mi": 0.057606112328000586,
+     "transfer_entropy": 0.028574662544470598,
+     "visibility": 0.9993120191301508
+    },
+    {
+     "crystallized": 0.869140625,
+     "full_cycle_residual": 0.048599072022575615,
+     "conditional_mi": 0.07422234950098758,
+     "transfer_entropy": 0.0276981512321568,
+     "visibility": 0.9998036065778698
+    },
+    {
+     "crystallized": 0.8544921875,
+     "full_cycle_residual": 0.04661514206023803,
+     "conditional_mi": 0.045044411343584945,
+     "transfer_entropy": 0.029592758314747936,
+     "visibility": 0.9999549752598752
+    },
+    {
+     "crystallized": 0.880859375,
+     "full_cycle_residual": 0.0472158007359406,
+     "conditional_mi": 0.07246382743311668,
+     "transfer_entropy": 0.02891165967662125,
+     "visibility": 0.9995057989228333
+    },
+    {
+     "crystallized": 0.8642578125,
+     "full_cycle_residual": 0.041164557454672915,
+     "conditional_mi": 0.04689701380155609,
+     "transfer_entropy": 0.03193281598767785,
+     "visibility": 0.99928396169977
+    },
+    {
+     "crystallized": 0.865234375,
+     "full_cycle_residual": 0.04693803833450253,
+     "conditional_mi": 0.03799472422129305,
+     "transfer_entropy": 0.02507501755508343,
+     "visibility": 0.99949385250926
+    },
+    {
+     "crystallized": 0.8564453125,
+     "full_cycle_residual": 0.08354804440066552,
+     "conditional_mi": 0.05446264933994191,
+     "transfer_entropy": 0.02521119434224378,
+     "visibility": 0.9997833004499511
+    },
+    {
+     "crystallized": 0.8515625,
+     "full_cycle_residual": 0.05803742983004377,
+     "conditional_mi": 0.07009260379716584,
+     "transfer_entropy": 0.02936786311895868,
+     "visibility": 0.9996187909187072
+    },
+    {
+     "crystallized": 0.8798828125,
+     "full_cycle_residual": 0.05068761153549979,
+     "conditional_mi": 0.0645655932992268,
+     "transfer_entropy": 0.027802213350758918,
+     "visibility": 0.9996056784285123
+    },
+    {
+     "crystallized": 0.8564453125,
+     "full_cycle_residual": 0.04307076381866613,
+     "conditional_mi": 0.07439354229560498,
+     "transfer_entropy": 0.025370876776339753,
+     "visibility": 0.9998863121569893
+    },
+    {
+     "crystallized": 0.8623046875,
+     "full_cycle_residual": 0.053401623031756176,
+     "conditional_mi": 0.06910881852123119,
+     "transfer_entropy": 0.028284665775472822,
+     "visibility": 0.9992109789326691
+    },
+    {
+     "crystallized": 0.8447265625,
+     "full_cycle_residual": 0.11687107693056689,
+     "conditional_mi": 0.05832302021547997,
+     "transfer_entropy": 0.024770129757395953,
+     "visibility": 0.999674088829093
+    },
+    {
+     "crystallized": 0.869140625,
+     "full_cycle_residual": 0.03870591236149997,
+     "conditional_mi": 0.06738737387040418,
+     "transfer_entropy": 0.028532389489947907,
+     "visibility": 0.9987543564264141
+    },
+    {
+     "crystallized": 0.88671875,
+     "full_cycle_residual": 0.0416495833170394,
+     "conditional_mi": 0.06558536199660552,
+     "transfer_entropy": 0.032499363266752825,
+     "visibility": 0.9994675107210815
+    },
+    {
+     "crystallized": 0.90625,
+     "full_cycle_residual": 0.06035158394201253,
+     "conditional_mi": 0.064169248848785,
+     "transfer_entropy": 0.03558107380516184,
+     "visibility": 0.9999225578801444
+    },
+    {
+     "crystallized": 0.849609375,
+     "full_cycle_residual": 0.05552141011500335,
+     "conditional_mi": 0.04952953818248797,
+     "transfer_entropy": 0.026860509617491684,
+     "visibility": 0.9994120878349275
+    },
+    {
+     "crystallized": 0.859375,
+     "full_cycle_residual": 0.04235703469942897,
+     "conditional_mi": 0.07301873203498249,
+     "transfer_entropy": 0.030932487035039435,
+     "visibility": 0.9999219600254988
+    },
+    {
+     "crystallized": 0.8486328125,
+     "full_cycle_residual": 0.09398033298644158,
+     "conditional_mi": 0.09866689225552562,
+     "transfer_entropy": 0.03628138609414526,
+     "visibility": 0.9991388161861002
+    },
+    {
+     "crystallized": 0.8515625,
+     "full_cycle_residual": 0.067803285549756,
+     "conditional_mi": 0.0645677204998845,
+     "transfer_entropy": 0.030191526354939897,
+     "visibility": 0.9994000378590158
+    },
+    {
+     "crystallized": 0.87890625,
+     "full_cycle_residual": 0.04324693134014736,
+     "conditional_mi": 0.05634460729115397,
+     "transfer_entropy": 0.027034234582113858,
+     "visibility": 0.9995651487896954
+    },
+    {
+     "crystallized": 0.876953125,
+     "full_cycle_residual": 0.043748679567687875,
+     "conditional_mi": 0.0441583991707206,
+     "transfer_entropy": 0.027566264951882535,
+     "visibility": 0.9997562882163266
+    },
+    {
+     "crystallized": 0.8603515625,
+     "full_cycle_residual": 0.048422453210424876,
+     "conditional_mi": 0.05955858153958365,
+     "transfer_entropy": 0.024553280022326745,
+     "visibility": 0.9990087405822669
+    },
+    {
+     "crystallized": 0.8779296875,
+     "full_cycle_residual": 0.043603664679077406,
+     "conditional_mi": 0.05637325735081492,
+     "transfer_entropy": 0.023096897561773026,
+     "visibility": 0.9999158578351083
+    },
+    {
+     "crystallized": 0.849609375,
+     "full_cycle_residual": 0.0628369763735912,
+     "conditional_mi": 0.04112293709238348,
+     "transfer_entropy": 0.027351520580924858,
+     "visibility": 0.999642229832204
+    },
+    {
+     "crystallized": 0.8525390625,
+     "full_cycle_residual": 0.10069064160630226,
+     "conditional_mi": 0.04969716105806345,
+     "transfer_entropy": 0.02852423421749675,
+     "visibility": 0.99945364046234
+    },
+    {
+     "crystallized": 0.8447265625,
+     "full_cycle_residual": 0.05815536770722131,
+     "conditional_mi": 0.06939284506987918,
+     "transfer_entropy": 0.02751840328430755,
+     "visibility": 0.9993233424530483
+    },
+    {
+     "crystallized": 0.875,
+     "full_cycle_residual": 0.03600412236387585,
+     "conditional_mi": 0.08025468854626233,
+     "transfer_entropy": 0.030527181739220866,
+     "visibility": 0.9999727625256833
+    },
+    {
+     "crystallized": 0.8916015625,
+     "full_cycle_residual": 0.045295538798566924,
+     "conditional_mi": 0.07418053211506367,
+     "transfer_entropy": 0.03567580720514508,
+     "visibility": 0.999871328276463
+    },
+    {
+     "crystallized": 0.8779296875,
+     "full_cycle_residual": 0.07945823266784899,
+     "conditional_mi": 0.09090440141514781,
+     "transfer_entropy": 0.03224313947929963,
+     "visibility": 0.9998008812958079
+    },
+    {
+     "crystallized": 0.8671875,
+     "full_cycle_residual": 0.0414329226251753,
+     "conditional_mi": 0.059775062417546154,
+     "transfer_entropy": 0.028912825043877818,
+     "visibility": 0.9999590076590177
+    },
+    {
+     "crystallized": 0.880859375,
+     "full_cycle_residual": 0.04865436805889527,
+     "conditional_mi": 0.06759749522214807,
+     "transfer_entropy": 0.02821922982406126,
+     "visibility": 0.9998426891481466
+    },
+    {
+     "crystallized": 0.853515625,
+     "full_cycle_residual": 0.08331697487351226,
+     "conditional_mi": 0.10362892744098494,
+     "transfer_entropy": 0.03331813405342174,
+     "visibility": 0.9999753277298642
+    },
+    {
+     "crystallized": 0.8583984375,
+     "full_cycle_residual": 0.04572255677628684,
+     "conditional_mi": 0.06522605354621804,
+     "transfer_entropy": 0.026095910935501135,
+     "visibility": 0.9989066758366979
+    },
+    {
+     "crystallized": 0.8671875,
+     "full_cycle_residual": 0.05459515108106176,
+     "conditional_mi": 0.05698711522381639,
+     "transfer_entropy": 0.03304533567117455,
+     "visibility": 0.9993668423567966
+    },
+    {
+     "crystallized": 0.8701171875,
+     "full_cycle_residual": 0.05954977614515655,
+     "conditional_mi": 0.0684480449306628,
+     "transfer_entropy": 0.0276761043002202,
+     "visibility": 0.9995462624769995
+    },
+    {
+     "crystallized": 0.8798828125,
+     "full_cycle_residual": 0.09607995080993885,
+     "conditional_mi": 0.04402842230583035,
+     "transfer_entropy": 0.03431450106304703,
+     "visibility": 0.9996917120868054
+    },
+    {
+     "crystallized": 0.8671875,
+     "full_cycle_residual": 0.043837470829846695,
+     "conditional_mi": 0.07011156569026004,
+     "transfer_entropy": 0.03050756617891234,
+     "visibility": 0.9994748144483857
+    },
+    {
+     "crystallized": 0.849609375,
+     "full_cycle_residual": 0.052990886089904,
+     "conditional_mi": 0.044966140066955713,
+     "transfer_entropy": 0.028717553316659847,
+     "visibility": 0.9990684982853157
+    },
+    {
+     "crystallized": 0.876953125,
+     "full_cycle_residual": 0.040125871898314715,
+     "conditional_mi": 0.05418950040711135,
+     "transfer_entropy": 0.027199427207292366,
+     "visibility": 0.9995259552244604
+    },
+    {
+     "crystallized": 0.85546875,
+     "full_cycle_residual": 0.04483740209300856,
+     "conditional_mi": 0.07986676987344014,
+     "transfer_entropy": 0.029358573817187247,
+     "visibility": 0.9994983018077409
+    },
+    {
+     "crystallized": 0.8896484375,
+     "full_cycle_residual": 0.07285570582729921,
+     "conditional_mi": 0.06679739049788075,
+     "transfer_entropy": 0.02673803808625841,
+     "visibility": 0.9989198945409987
+    },
+    {
+     "crystallized": 0.875,
+     "full_cycle_residual": 0.04925952144091912,
+     "conditional_mi": 0.05103360061486842,
+     "transfer_entropy": 0.02868501464576473,
+     "visibility": 0.9989411728553313
+    },
+    {
+     "crystallized": 0.849609375,
+     "full_cycle_residual": 0.06416695333337234,
+     "conditional_mi": 0.054598532766939704,
+     "transfer_entropy": 0.030117790588522448,
+     "visibility": 0.999865225616469
+    },
+    {
+     "crystallized": 0.8798828125,
+     "full_cycle_residual": 0.047563535698490464,
+     "conditional_mi": 0.051292208661805144,
+     "transfer_entropy": 0.02691750517878007,
+     "visibility": 0.9997238016795773
+    },
+    {
+     "crystallized": 0.8603515625,
+     "full_cycle_residual": 0.09885665148124372,
+     "conditional_mi": 0.0513660654830345,
+     "transfer_entropy": 0.0249819635596277,
+     "visibility": 0.9989045182487416
+    },
+    {
+     "crystallized": 0.892578125,
+     "full_cycle_residual": 0.03500611119448074,
+     "conditional_mi": 0.07491032731068104,
+     "transfer_entropy": 0.02656627045365428,
+     "visibility": 0.9997111199589143
+    },
+    {
+     "crystallized": 0.8955078125,
+     "full_cycle_residual": 0.04680330615085725,
+     "conditional_mi": 0.06536239951414663,
+     "transfer_entropy": 0.025549472166596716,
+     "visibility": 0.9999712443338526
+    },
+    {
+     "crystallized": 0.859375,
+     "full_cycle_residual": 0.03599297168953363,
+     "conditional_mi": 0.04947476677960593,
+     "transfer_entropy": 0.025405286732052366,
+     "visibility": 0.9987460859895991
+    },
+    {
+     "crystallized": 0.8720703125,
+     "full_cycle_residual": 0.06531206532640704,
+     "conditional_mi": 0.06665219627387252,
+     "transfer_entropy": 0.027963171507056534,
+     "visibility": 0.9997707663615651
+    },
+    {
+     "crystallized": 0.8876953125,
+     "full_cycle_residual": 0.054575403186186866,
+     "conditional_mi": 0.06820836185404659,
+     "transfer_entropy": 0.02724214866789949,
+     "visibility": 0.9996514892995926
+    },
+    {
+     "crystallized": 0.85546875,
+     "full_cycle_residual": 0.060371143409861994,
+     "conditional_mi": 0.07797857710008325,
+     "transfer_entropy": 0.029941180515457855,
+     "visibility": 0.9998999903432096
+    },
+    {
+     "crystallized": 0.8486328125,
+     "full_cycle_residual": 0.04541535082341282,
+     "conditional_mi": 0.06754900716482941,
+     "transfer_entropy": 0.02869775516101022,
+     "visibility": 0.9997327840442131
+    },
+    {
+     "crystallized": 0.8720703125,
+     "full_cycle_residual": 0.04847193368653295,
+     "conditional_mi": 0.08524982148432284,
+     "transfer_entropy": 0.02592678999603804,
+     "visibility": 0.9997482596408848
+    },
+    {
+     "crystallized": 0.8955078125,
+     "full_cycle_residual": 0.04304435506520748,
+     "conditional_mi": 0.07968190959073146,
+     "transfer_entropy": 0.034051602540370145,
+     "visibility": 0.9990622376077377
+    },
+    {
+     "crystallized": 0.8779296875,
+     "full_cycle_residual": 0.04396392226195382,
+     "conditional_mi": 0.05567066470176239,
+     "transfer_entropy": 0.025643166832918705,
+     "visibility": 0.9991228398897201
+    },
+    {
+     "crystallized": 0.8544921875,
+     "full_cycle_residual": 0.06154282302443955,
+     "conditional_mi": 0.06884065597771793,
+     "transfer_entropy": 0.031196469282176523,
+     "visibility": 0.9997848541657366
+    },
+    {
+     "crystallized": 0.8349609375,
+     "full_cycle_residual": 0.08330421238834099,
+     "conditional_mi": 0.06588117360227536,
+     "transfer_entropy": 0.027301544166616,
+     "visibility": 0.9994871941874621
+    },
+    {
+     "crystallized": 0.861328125,
+     "full_cycle_residual": 0.05462416102543566,
+     "conditional_mi": 0.08607405558156206,
+     "transfer_entropy": 0.02787074152047857,
+     "visibility": 0.9994624860505948
+    },
+    {
+     "crystallized": 0.8310546875,
+     "full_cycle_residual": 0.0916027295788018,
+     "conditional_mi": 0.05225591491048784,
+     "transfer_entropy": 0.02670164317034056,
+     "visibility": 0.9996860151294472
+    },
+    {
+     "crystallized": 0.8662109375,
+     "full_cycle_residual": 0.03940323951445342,
+     "conditional_mi": 0.06326999234542902,
+     "transfer_entropy": 0.029291275972993986,
+     "visibility": 0.9998515379557136
+    },
+    {
+     "crystallized": 0.8349609375,
+     "full_cycle_residual": 0.06657927982402939,
+     "conditional_mi": 0.07139954779343888,
+     "transfer_entropy": 0.027389962194222725,
+     "visibility": 0.9990141992024886
+    },
+    {
+     "crystallized": 0.90234375,
+     "full_cycle_residual": 0.05160762397140996,
+     "conditional_mi": 0.06943676484402378,
+     "transfer_entropy": 0.028364994256508777,
+     "visibility": 0.9996111480647791
+    },
+    {
+     "crystallized": 0.8828125,
+     "full_cycle_residual": 0.05531962574267246,
+     "conditional_mi": 0.0673554457482731,
+     "transfer_entropy": 0.025299184418184278,
+     "visibility": 0.9996068791534181
+    },
+    {
+     "crystallized": 0.859375,
+     "full_cycle_residual": 0.06246550486062972,
+     "conditional_mi": 0.061684006140940356,
+     "transfer_entropy": 0.026348578984728224,
+     "visibility": 0.9996859716099623
+    },
+    {
+     "crystallized": 0.880859375,
+     "full_cycle_residual": 0.0825482508551583,
+     "conditional_mi": 0.045647029438377666,
+     "transfer_entropy": 0.03152556705260185,
+     "visibility": 0.9997210211616301
+    },
+    {
+     "crystallized": 0.87890625,
+     "full_cycle_residual": 0.045855488410289344,
+     "conditional_mi": 0.06227120474117989,
+     "transfer_entropy": 0.026420340290593685,
+     "visibility": 0.9993468119270318
+    },
+    {
+     "crystallized": 0.8759765625,
+     "full_cycle_residual": 0.050854297365827396,
+     "conditional_mi": 0.07860989295482552,
+     "transfer_entropy": 0.025910279606189288,
+     "visibility": 0.9997614706893841
+    },
+    {
+     "crystallized": 0.85546875,
+     "full_cycle_residual": 0.10385443625883677,
+     "conditional_mi": 0.05534499281491811,
+     "transfer_entropy": 0.024104687050098373,
+     "visibility": 0.9997353179967051
+    },
+    {
+     "crystallized": 0.845703125,
+     "full_cycle_residual": 0.08747589111869125,
+     "conditional_mi": 0.04795835987815538,
+     "transfer_entropy": 0.02680940820700438,
+     "visibility": 0.999185767201656
+    },
+    {
+     "crystallized": 0.8916015625,
+     "full_cycle_residual": 0.04378512441154728,
+     "conditional_mi": 0.08833777561785638,
+     "transfer_entropy": 0.02818734272277972,
+     "visibility": 0.9999035363337616
+    },
+    {
+     "crystallized": 0.884765625,
+     "full_cycle_residual": 0.04573823528974387,
+     "conditional_mi": 0.07825494410107083,
+     "transfer_entropy": 0.029290232628693482,
+     "visibility": 0.9999558290395718
+    },
+    {
+     "crystallized": 0.896484375,
+     "full_cycle_residual": 0.06904184161667569,
+     "conditional_mi": 0.07525054929198191,
+     "transfer_entropy": 0.029139200048219304,
+     "visibility": 0.9996604684595323
+    },
+    {
+     "crystallized": 0.8671875,
+     "full_cycle_residual": 0.0886253381663996,
+     "conditional_mi": 0.08455337800872806,
+     "transfer_entropy": 0.036316316454184344,
+     "visibility": 0.999444235787399
+    }
+   ],
+   "gated_ablation": [
+    {
+     "crystallized": 0.908203125,
+     "full_cycle_residual": 0.24073156671393042,
+     "conditional_mi": 0.054988646138292914,
+     "transfer_entropy": 0.0162063439680426,
+     "visibility": 0.9996591402379923
+    },
+    {
+     "crystallized": 0.90771484375,
+     "full_cycle_residual": 0.1413763000329881,
+     "conditional_mi": 0.04962382297710018,
+     "transfer_entropy": 0.018026014876593374,
+     "visibility": 0.9992255848726685
+    },
+    {
+     "crystallized": 0.9169921875,
+     "full_cycle_residual": 0.19159564095553624,
+     "conditional_mi": 0.0651660220812355,
+     "transfer_entropy": 0.020209541326312395,
+     "visibility": 0.9998978282960327
+    },
+    {
+     "crystallized": 0.89990234375,
+     "full_cycle_residual": 0.1604732794641452,
+     "conditional_mi": 0.05031595528920562,
+     "transfer_entropy": 0.01417616746337566,
+     "visibility": 0.9999883796536893
+    },
+    {
+     "crystallized": 0.91552734375,
+     "full_cycle_residual": 0.17739781741186164,
+     "conditional_mi": 0.062663007208522,
+     "transfer_entropy": 0.017517674758316826,
+     "visibility": 0.9997509242356107
+    },
+    {
+     "crystallized": 0.91162109375,
+     "full_cycle_residual": 0.16524151423580766,
+     "conditional_mi": 0.07155943147501771,
+     "transfer_entropy": 0.01890649591755043,
+     "visibility": 0.9999605484141311
+    },
+    {
+     "crystallized": 0.9130859375,
+     "full_cycle_residual": 0.17341872721904006,
+     "conditional_mi": 0.06782853375835311,
+     "transfer_entropy": 0.02035668578450574,
+     "visibility": 0.9989619475686335
+    },
+    {
+     "crystallized": 0.908203125,
+     "full_cycle_residual": 0.17008969386771672,
+     "conditional_mi": 0.0757022125991985,
+     "transfer_entropy": 0.018545228596859083,
+     "visibility": 0.9998985092544396
+    },
+    {
+     "crystallized": 0.92626953125,
+     "full_cycle_residual": 0.10414793957070387,
+     "conditional_mi": 0.0645356478251711,
+     "transfer_entropy": 0.01970202030487089,
+     "visibility": 0.9998708562382598
+    },
+    {
+     "crystallized": 0.9033203125,
+     "full_cycle_residual": 0.1730283488749655,
+     "conditional_mi": 0.05219306660473142,
+     "transfer_entropy": 0.01716554565125195,
+     "visibility": 0.9998631817824607
+    },
+    {
+     "crystallized": 0.91064453125,
+     "full_cycle_residual": 0.2502403510191648,
+     "conditional_mi": 0.058739891025791885,
+     "transfer_entropy": 0.018584543551742282,
+     "visibility": 0.9999432930750396
+    },
+    {
+     "crystallized": 0.92041015625,
+     "full_cycle_residual": 0.20924060055799906,
+     "conditional_mi": 0.0485733513573052,
+     "transfer_entropy": 0.017604802047154828,
+     "visibility": 0.9997825921755019
+    },
+    {
+     "crystallized": 0.9111328125,
+     "full_cycle_residual": 0.19641556074703487,
+     "conditional_mi": 0.069335890958645,
+     "transfer_entropy": 0.018566659225548527,
+     "visibility": 0.9997347153350132
+    },
+    {
+     "crystallized": 0.91015625,
+     "full_cycle_residual": 0.13333738411730314,
+     "conditional_mi": 0.05661388752973203,
+     "transfer_entropy": 0.01745130434188345,
+     "visibility": 0.9999534841027133
+    },
+    {
+     "crystallized": 0.9140625,
+     "full_cycle_residual": 0.16037966767869655,
+     "conditional_mi": 0.07385058628109636,
+     "transfer_entropy": 0.02287775392717242,
+     "visibility": 0.9996686360428428
+    },
+    {
+     "crystallized": 0.90478515625,
+     "full_cycle_residual": 0.17821457117682352,
+     "conditional_mi": 0.06445737170539093,
+     "transfer_entropy": 0.01908183922274376,
+     "visibility": 0.9992749721111466
+    },
+    {
+     "crystallized": 0.92041015625,
+     "full_cycle_residual": 0.15383530814441415,
+     "conditional_mi": 0.07980952297313865,
+     "transfer_entropy": 0.019205554674019663,
+     "visibility": 0.9995700210558238
+    },
+    {
+     "crystallized": 0.9150390625,
+     "full_cycle_residual": 0.16938537847566748,
+     "conditional_mi": 0.061332951606873035,
+     "transfer_entropy": 0.016584029492794205,
+     "visibility": 0.9994574298779553
+    },
+    {
+     "crystallized": 0.92333984375,
+     "full_cycle_residual": 0.15395970717656862,
+     "conditional_mi": 0.08048354592497904,
+     "transfer_entropy": 0.01693320046184994,
+     "visibility": 0.9998407037385735
+    },
+    {
+     "crystallized": 0.91943359375,
+     "full_cycle_residual": 0.15494131709152628,
+     "conditional_mi": 0.05272905174518151,
+     "transfer_entropy": 0.01642813182125145,
+     "visibility": 0.9997503502416488
+    },
+    {
+     "crystallized": 0.91943359375,
+     "full_cycle_residual": 0.13441393897872259,
+     "conditional_mi": 0.0679394382184479,
+     "transfer_entropy": 0.018786160117269506,
+     "visibility": 0.9997451432177845
+    },
+    {
+     "crystallized": 0.921875,
+     "full_cycle_residual": 0.17284493700071693,
+     "conditional_mi": 0.06179403668267155,
+     "transfer_entropy": 0.019969859734413602,
+     "visibility": 0.9998605236755367
+    },
+    {
+     "crystallized": 0.919921875,
+     "full_cycle_residual": 0.15134473286334266,
+     "conditional_mi": 0.05396045817617075,
+     "transfer_entropy": 0.016750629346753833,
+     "visibility": 0.9999741193834195
+    },
+    {
+     "crystallized": 0.91796875,
+     "full_cycle_residual": 0.15181665100274885,
+     "conditional_mi": 0.05726072522740036,
+     "transfer_entropy": 0.018037295383434737,
+     "visibility": 0.9999293784401511
+    },
+    {
+     "crystallized": 0.90869140625,
+     "full_cycle_residual": 0.11217304431034798,
+     "conditional_mi": 0.06736460442341552,
+     "transfer_entropy": 0.017611583191239306,
+     "visibility": 0.9998999107640109
+    },
+    {
+     "crystallized": 0.90576171875,
+     "full_cycle_residual": 0.1540604573257519,
+     "conditional_mi": 0.04425874693171886,
+     "transfer_entropy": 0.017980476834409797,
+     "visibility": 0.9996869084067106
+    },
+    {
+     "crystallized": 0.9208984375,
+     "full_cycle_residual": 0.1454264293384062,
+     "conditional_mi": 0.08242365475282898,
+     "transfer_entropy": 0.018135782697810538,
+     "visibility": 0.9999865203951784
+    },
+    {
+     "crystallized": 0.90869140625,
+     "full_cycle_residual": 0.19395937224219678,
+     "conditional_mi": 0.06673823535426027,
+     "transfer_entropy": 0.022307081814702808,
+     "visibility": 0.9992000511649416
+    },
+    {
+     "crystallized": 0.92138671875,
+     "full_cycle_residual": 0.14296457322802777,
+     "conditional_mi": 0.06192933394656508,
+     "transfer_entropy": 0.01713709061831758,
+     "visibility": 0.9999702120963805
+    },
+    {
+     "crystallized": 0.91943359375,
+     "full_cycle_residual": 0.10058937411625557,
+     "conditional_mi": 0.06559467892866698,
+     "transfer_entropy": 0.01564584191294777,
+     "visibility": 0.9998881434812833
+    },
+    {
+     "crystallized": 0.9013671875,
+     "full_cycle_residual": 0.16063124339209126,
+     "conditional_mi": 0.05067962260947274,
+     "transfer_entropy": 0.016473659774818142,
+     "visibility": 0.9995077291344067
+    },
+    {
+     "crystallized": 0.92236328125,
+     "full_cycle_residual": 0.125585202665344,
+     "conditional_mi": 0.06972515951239751,
+     "transfer_entropy": 0.01854133998600531,
+     "visibility": 0.999551596091864
+    },
+    {
+     "crystallized": 0.9208984375,
+     "full_cycle_residual": 0.2038193259470996,
+     "conditional_mi": 0.0722706630786175,
+     "transfer_entropy": 0.019043586709160714,
+     "visibility": 0.9999340527984312
+    },
+    {
+     "crystallized": 0.9130859375,
+     "full_cycle_residual": 0.18584689697957563,
+     "conditional_mi": 0.07214483456719786,
+     "transfer_entropy": 0.01881559343658959,
+     "visibility": 0.9997560475747298
+    },
+    {
+     "crystallized": 0.9013671875,
+     "full_cycle_residual": 0.14784064287662474,
+     "conditional_mi": 0.04984902693469138,
+     "transfer_entropy": 0.01554193757268677,
+     "visibility": 0.999842919887758
+    },
+    {
+     "crystallized": 0.9189453125,
+     "full_cycle_residual": 0.15418773178751727,
+     "conditional_mi": 0.07074816299380614,
+     "transfer_entropy": 0.018952070283703597,
+     "visibility": 0.999701287174118
+    },
+    {
+     "crystallized": 0.91748046875,
+     "full_cycle_residual": 0.16627093506559779,
+     "conditional_mi": 0.060067831737672245,
+     "transfer_entropy": 0.018817169228088976,
+     "visibility": 0.9996847529801011
+    },
+    {
+     "crystallized": 0.923828125,
+     "full_cycle_residual": 0.17589181702531417,
+     "conditional_mi": 0.06483069594812305,
+     "transfer_entropy": 0.023102459376380908,
+     "visibility": 0.9999787955062798
+    },
+    {
+     "crystallized": 0.90576171875,
+     "full_cycle_residual": 0.13567546659681456,
+     "conditional_mi": 0.06771737538797291,
+     "transfer_entropy": 0.0165594388498572,
+     "visibility": 0.9999527716228209
+    },
+    {
+     "crystallized": 0.90185546875,
+     "full_cycle_residual": 0.1928647917184254,
+     "conditional_mi": 0.06529606629994586,
+     "transfer_entropy": 0.018382716664055457,
+     "visibility": 0.99984079124962
+    },
+    {
+     "crystallized": 0.8935546875,
+     "full_cycle_residual": 0.18161306886653986,
+     "conditional_mi": 0.07324894523167896,
+     "transfer_entropy": 0.02080413090932433,
+     "visibility": 0.999697192801397
+    },
+    {
+     "crystallized": 0.90771484375,
+     "full_cycle_residual": 0.16653629935202463,
+     "conditional_mi": 0.06383021394639707,
+     "transfer_entropy": 0.01808997002233646,
+     "visibility": 0.9998004827254838
+    },
+    {
+     "crystallized": 0.91748046875,
+     "full_cycle_residual": 0.20473330148026553,
+     "conditional_mi": 0.06969546361828623,
+     "transfer_entropy": 0.015552582023930226,
+     "visibility": 0.9997301610793364
+    },
+    {
+     "crystallized": 0.92041015625,
+     "full_cycle_residual": 0.12443424044424933,
+     "conditional_mi": 0.0445569531900804,
+     "transfer_entropy": 0.017576318896329348,
+     "visibility": 0.9998938030153804
+    },
+    {
+     "crystallized": 0.91455078125,
+     "full_cycle_residual": 0.152751676320583,
+     "conditional_mi": 0.05874157645330967,
+     "transfer_entropy": 0.01574667627266041,
+     "visibility": 0.9988438399278258
+    },
+    {
+     "crystallized": 0.9140625,
+     "full_cycle_residual": 0.1620336748051344,
+     "conditional_mi": 0.05430290756024398,
+     "transfer_entropy": 0.015646817631217967,
+     "visibility": 0.9999499080136405
+    },
+    {
+     "crystallized": 0.9052734375,
+     "full_cycle_residual": 0.20119655231316513,
+     "conditional_mi": 0.04772392568260841,
+     "transfer_entropy": 0.01841088302061219,
+     "visibility": 0.9996982102456641
+    },
+    {
+     "crystallized": 0.9052734375,
+     "full_cycle_residual": 0.1797056783893391,
+     "conditional_mi": 0.04728715426553037,
+     "transfer_entropy": 0.01771591402480443,
+     "visibility": 0.9997715636743741
+    },
+    {
+     "crystallized": 0.92333984375,
+     "full_cycle_residual": 0.09702121538254511,
+     "conditional_mi": 0.07416906154076552,
+     "transfer_entropy": 0.020444919034253054,
+     "visibility": 0.9999113488476115
+    },
+    {
+     "crystallized": 0.90771484375,
+     "full_cycle_residual": 0.17381043250549616,
+     "conditional_mi": 0.068348587898988,
+     "transfer_entropy": 0.01717516999257431,
+     "visibility": 0.9998940347509481
+    },
+    {
+     "crystallized": 0.92138671875,
+     "full_cycle_residual": 0.1470210881726358,
+     "conditional_mi": 0.05328871148999457,
+     "transfer_entropy": 0.0196911447252364,
+     "visibility": 0.9999307572480194
+    },
+    {
+     "crystallized": 0.919921875,
+     "full_cycle_residual": 0.1496521456404216,
+     "conditional_mi": 0.07157885063904526,
+     "transfer_entropy": 0.02012177755102324,
+     "visibility": 0.9999813269312242
+    },
+    {
+     "crystallized": 0.92236328125,
+     "full_cycle_residual": 0.18654170159267375,
+     "conditional_mi": 0.04934462810091684,
+     "transfer_entropy": 0.01863033090991637,
+     "visibility": 0.9998515520515548
+    },
+    {
+     "crystallized": 0.9072265625,
+     "full_cycle_residual": 0.19193696635347518,
+     "conditional_mi": 0.06478654791649635,
+     "transfer_entropy": 0.017806877346721924,
+     "visibility": 0.9998437251515836
+    },
+    {
+     "crystallized": 0.90625,
+     "full_cycle_residual": 0.13285789363745243,
+     "conditional_mi": 0.06824762096662819,
+     "transfer_entropy": 0.022247020277186697,
+     "visibility": 0.9997750493436067
+    },
+    {
+     "crystallized": 0.91162109375,
+     "full_cycle_residual": 0.1487841322037876,
+     "conditional_mi": 0.056708435110364656,
+     "transfer_entropy": 0.015883221443756795,
+     "visibility": 0.9995743247522857
+    },
+    {
+     "crystallized": 0.91552734375,
+     "full_cycle_residual": 0.1587235932040673,
+     "conditional_mi": 0.054452363879809805,
+     "transfer_entropy": 0.015585351368303168,
+     "visibility": 0.9997900072258034
+    },
+    {
+     "crystallized": 0.91796875,
+     "full_cycle_residual": 0.1347213952106888,
+     "conditional_mi": 0.059849777941416674,
+     "transfer_entropy": 0.01755730917054493,
+     "visibility": 0.9998380843224486
+    },
+    {
+     "crystallized": 0.9208984375,
+     "full_cycle_residual": 0.11568650357614152,
+     "conditional_mi": 0.06119130629443048,
+     "transfer_entropy": 0.018414744280068406,
+     "visibility": 0.9995996860764681
+    },
+    {
+     "crystallized": 0.91259765625,
+     "full_cycle_residual": 0.16752094249284155,
+     "conditional_mi": 0.06739900377321333,
+     "transfer_entropy": 0.016399212343034694,
+     "visibility": 0.9997881214551317
+    },
+    {
+     "crystallized": 0.90478515625,
+     "full_cycle_residual": 0.1424605409659056,
+     "conditional_mi": 0.04795125682941584,
+     "transfer_entropy": 0.017131246121327676,
+     "visibility": 0.9996375000979135
+    },
+    {
+     "crystallized": 0.90673828125,
+     "full_cycle_residual": 0.14315308941705682,
+     "conditional_mi": 0.05016175172245669,
+     "transfer_entropy": 0.016315922427716786,
+     "visibility": 0.9993595748652093
+    },
+    {
+     "crystallized": 0.90771484375,
+     "full_cycle_residual": 0.19970421089872206,
+     "conditional_mi": 0.08157956417167327,
+     "transfer_entropy": 0.023641418961292588,
+     "visibility": 0.9995692056002096
+    },
+    {
+     "crystallized": 0.91552734375,
+     "full_cycle_residual": 0.14144565474474663,
+     "conditional_mi": 0.059301246191613206,
+     "transfer_entropy": 0.01682935356214304,
+     "visibility": 0.9998224889489391
+    },
+    {
+     "crystallized": 0.92431640625,
+     "full_cycle_residual": 0.1395526236599707,
+     "conditional_mi": 0.05867136303011465,
+     "transfer_entropy": 0.01538636401329426,
+     "visibility": 0.9996277432609156
+    },
+    {
+     "crystallized": 0.91015625,
+     "full_cycle_residual": 0.134359087009699,
+     "conditional_mi": 0.06172352433046491,
+     "transfer_entropy": 0.019372301894412216,
+     "visibility": 0.9999753184486465
+    },
+    {
+     "crystallized": 0.92236328125,
+     "full_cycle_residual": 0.20645815337710646,
+     "conditional_mi": 0.04809752569388596,
+     "transfer_entropy": 0.017106076366498586,
+     "visibility": 0.9999226765865369
+    },
+    {
+     "crystallized": 0.91259765625,
+     "full_cycle_residual": 0.1751533724232352,
+     "conditional_mi": 0.053918397930135434,
+     "transfer_entropy": 0.012809830001588215,
+     "visibility": 0.9993868784503149
+    },
+    {
+     "crystallized": 0.9150390625,
+     "full_cycle_residual": 0.16998293533601416,
+     "conditional_mi": 0.08666062987296458,
+     "transfer_entropy": 0.017633388872569423,
+     "visibility": 0.9997702234765304
+    },
+    {
+     "crystallized": 0.92138671875,
+     "full_cycle_residual": 0.16527294894853228,
+     "conditional_mi": 0.06334951909279316,
+     "transfer_entropy": 0.01689547171506971,
+     "visibility": 0.9997924754859113
+    },
+    {
+     "crystallized": 0.90234375,
+     "full_cycle_residual": 0.1729538170349207,
+     "conditional_mi": 0.04533885460398312,
+     "transfer_entropy": 0.01797067187523411,
+     "visibility": 0.998766907137632
+    },
+    {
+     "crystallized": 0.91015625,
+     "full_cycle_residual": 0.1750350396704882,
+     "conditional_mi": 0.06527629986098346,
+     "transfer_entropy": 0.017283009075919353,
+     "visibility": 0.9997211459910235
+    },
+    {
+     "crystallized": 0.921875,
+     "full_cycle_residual": 0.13023559442132962,
+     "conditional_mi": 0.06553273087076744,
+     "transfer_entropy": 0.017312947809437717,
+     "visibility": 0.9998047279102025
+    },
+    {
+     "crystallized": 0.904296875,
+     "full_cycle_residual": 0.17788567897588003,
+     "conditional_mi": 0.05755064328109863,
+     "transfer_entropy": 0.017497655093874197,
+     "visibility": 0.9999149649605804
+    },
+    {
+     "crystallized": 0.9091796875,
+     "full_cycle_residual": 0.14962926352753764,
+     "conditional_mi": 0.06249732186439819,
+     "transfer_entropy": 0.013585079742680401,
+     "visibility": 0.9997279415082382
+    },
+    {
+     "crystallized": 0.91552734375,
+     "full_cycle_residual": 0.19437463515810724,
+     "conditional_mi": 0.06336682358695446,
+     "transfer_entropy": 0.018832473713372332,
+     "visibility": 0.9998177520050606
+    },
+    {
+     "crystallized": 0.92041015625,
+     "full_cycle_residual": 0.16001513618290195,
+     "conditional_mi": 0.06726415559536365,
+     "transfer_entropy": 0.01701567408017725,
+     "visibility": 0.9995331764234815
+    },
+    {
+     "crystallized": 0.92138671875,
+     "full_cycle_residual": 0.18102854479273223,
+     "conditional_mi": 0.05390856949477904,
+     "transfer_entropy": 0.014000568625599728,
+     "visibility": 0.999838159731102
+    },
+    {
+     "crystallized": 0.89208984375,
+     "full_cycle_residual": 0.1469139836538337,
+     "conditional_mi": 0.06541800253693672,
+     "transfer_entropy": 0.018670084387546793,
+     "visibility": 0.9996442141046508
+    },
+    {
+     "crystallized": 0.9013671875,
+     "full_cycle_residual": 0.21616827133000882,
+     "conditional_mi": 0.06581410090719265,
+     "transfer_entropy": 0.018799415517245097,
+     "visibility": 0.9996394378003643
+    },
+    {
+     "crystallized": 0.90771484375,
+     "full_cycle_residual": 0.15905063995759255,
+     "conditional_mi": 0.0665306496077775,
+     "transfer_entropy": 0.01826878187588794,
+     "visibility": 0.9997275458958675
+    },
+    {
+     "crystallized": 0.8896484375,
+     "full_cycle_residual": 0.21272802433687238,
+     "conditional_mi": 0.04991533813011701,
+     "transfer_entropy": 0.017916904902051452,
+     "visibility": 0.9994855825454332
+    },
+    {
+     "crystallized": 0.9208984375,
+     "full_cycle_residual": 0.1644801123472054,
+     "conditional_mi": 0.050303588344983774,
+     "transfer_entropy": 0.019444681914047378,
+     "visibility": 0.99979202246962
+    },
+    {
+     "crystallized": 0.9013671875,
+     "full_cycle_residual": 0.16518127260828844,
+     "conditional_mi": 0.06865491843391397,
+     "transfer_entropy": 0.020712748049733092,
+     "visibility": 0.999786843103927
+    },
+    {
+     "crystallized": 0.916015625,
+     "full_cycle_residual": 0.18507201307636229,
+     "conditional_mi": 0.0706182204670599,
+     "transfer_entropy": 0.02007188818392226,
+     "visibility": 0.9999169314801143
+    },
+    {
+     "crystallized": 0.9150390625,
+     "full_cycle_residual": 0.17803709694594633,
+     "conditional_mi": 0.06622491182998486,
+     "transfer_entropy": 0.01642455655285507,
+     "visibility": 0.9999119048054448
+    },
+    {
+     "crystallized": 0.9111328125,
+     "full_cycle_residual": 0.16440642774668307,
+     "conditional_mi": 0.050729094410210486,
+     "transfer_entropy": 0.017265474626460768,
+     "visibility": 0.9995750940119792
+    },
+    {
+     "crystallized": 0.91748046875,
+     "full_cycle_residual": 0.1718273104867904,
+     "conditional_mi": 0.04673655828165596,
+     "transfer_entropy": 0.019755500183231783,
+     "visibility": 0.9993814253879625
+    },
+    {
+     "crystallized": 0.92333984375,
+     "full_cycle_residual": 0.18045066770954374,
+     "conditional_mi": 0.056992296433758076,
+     "transfer_entropy": 0.01648382615779068,
+     "visibility": 0.9992992747283922
+    },
+    {
+     "crystallized": 0.9130859375,
+     "full_cycle_residual": 0.1874482371913055,
+     "conditional_mi": 0.06494863840490996,
+     "transfer_entropy": 0.01717443903164113,
+     "visibility": 0.9998947990217295
+    },
+    {
+     "crystallized": 0.91259765625,
+     "full_cycle_residual": 0.1789579159169414,
+     "conditional_mi": 0.06086359743373025,
+     "transfer_entropy": 0.016714775099584276,
+     "visibility": 0.999951732409752
+    },
+    {
+     "crystallized": 0.90478515625,
+     "full_cycle_residual": 0.1919207683399768,
+     "conditional_mi": 0.05856613265992128,
+     "transfer_entropy": 0.018593321821694087,
+     "visibility": 0.9994777694508346
+    },
+    {
+     "crystallized": 0.9208984375,
+     "full_cycle_residual": 0.17063714218057727,
+     "conditional_mi": 0.0594726059909413,
+     "transfer_entropy": 0.017991204893346036,
+     "visibility": 0.9999106185760398
+    },
+    {
+     "crystallized": 0.9228515625,
+     "full_cycle_residual": 0.15360543292759726,
+     "conditional_mi": 0.06862781856708015,
+     "transfer_entropy": 0.016133288122991665,
+     "visibility": 0.9998616549420797
+    },
+    {
+     "crystallized": 0.92236328125,
+     "full_cycle_residual": 0.16918405302580214,
+     "conditional_mi": 0.08022526124996249,
+     "transfer_entropy": 0.01936610492750554,
+     "visibility": 0.9997850633773621
+    },
+    {
+     "crystallized": 0.91064453125,
+     "full_cycle_residual": 0.2028268449818434,
+     "conditional_mi": 0.07574167073482935,
+     "transfer_entropy": 0.019245312366034256,
+     "visibility": 0.999616278527663
+    }
+   ]
+  }
+ },
+ "H": {
+  "primary": {
+   "H1_gated_cryst": 0.8681437174479166,
+   "H2_fullcycle_gated": 0.062456476562758885,
+   "H2_fullcycle_open": 0.19404227491500312,
+   "H2_fullcycle_uncoupled": 0.13315666908212956,
+   "H2_fullcycle_ablation": 0.16609920063264308,
+   "pt_half_gated_unscored": 0.048812209167427234,
+   "H3_cmi_gated_minus_uncoupled": 0.020951565499995838,
+   "H3_cmi_paired_se": 0.0015295454213916028,
+   "H3_cmi_gated": 0.06537092366755091,
+   "H3_cmi_uncoupled": 0.04441935816755508,
+   "H3_cmi_open": 0.10548698855921557,
+   "te_gated_minus_uncoupled_unscored": 0.006124835841510967,
+   "final_mi_gated_unscored": 0.16453403777153808,
+   "final_mi_uncoupled_unscored": 0.17567141495676983,
+   "H4_V_gated": 0.9995365759768268,
+   "H4_V_open": 0.8875487950799247,
+   "H5_chsh_S": {
+    "uncoupled": 2.0,
+    "open": 1.7013888888888888,
+    "gated": 2.0
+   },
+   "H6_gated_minus_uncoupled_cryst": 0.12595621744791663,
+   "H7_mechanism_fullcycle_gain": 0.1036427240698842,
+   "open_cryst": 0.5349019368489584,
+   "uncoupled_cryst": 0.7421875,
+   "ablation_cryst": 0.9130503336588541,
+   "symmetry_error_gated": 0.0
+  },
+  "robustness": {
+   "H1_gated_cryst": 0.867584228515625,
+   "H2_fullcycle_gated": 0.060173184625799576,
+   "H2_fullcycle_open": 0.19763279196898154,
+   "H2_fullcycle_uncoupled": 0.13861478426273535,
+   "H2_fullcycle_ablation": 0.16563059669004584,
+   "pt_half_gated_unscored": 0.0470935290010859,
+   "H3_cmi_gated_minus_uncoupled": 0.024616652770675703,
+   "H3_cmi_paired_se": 0.0015034543483663327,
+   "H3_cmi_gated": 0.06622187364861927,
+   "H3_cmi_uncoupled": 0.04160522087794356,
+   "H3_cmi_open": 0.10804334218303839,
+   "te_gated_minus_uncoupled_unscored": 0.006428619181154342,
+   "final_mi_gated_unscored": 0.16638927991924132,
+   "final_mi_uncoupled_unscored": 0.17539903614811378,
+   "H4_V_gated": 0.9995695375222375,
+   "H4_V_open": 0.8808854219977142,
+   "H5_chsh_S": {
+    "uncoupled": 2.0,
+    "open": 1.5902777777777777,
+    "gated": 2.0
+   },
+   "H6_gated_minus_uncoupled_cryst": 0.12256876627604163,
+   "H7_mechanism_fullcycle_gain": 0.10545741206424628,
+   "open_cryst": 0.5371907552083334,
+   "uncoupled_cryst": 0.7450154622395834,
+   "ablation_cryst": 0.9131825764973959,
+   "symmetry_error_gated": 0.0
+  }
+ },
+ "scaling": {
+  "primary": {
+   "long_cryst": 0.8714396158854167,
+   "long_traj_last50": 0.8707480875651041,
+   "long_bubbles": 24.0,
+   "long_generation": 2.6875,
+   "one_bubbles": 48.0,
+   "one_generation": 5.0,
+   "one_cryst": 0.8702952067057291,
+   "one_spawns": 47.0
+  },
+  "robustness": {
+   "long_cryst": 0.8683064778645834,
+   "long_traj_last50": 0.8687567138671874,
+   "long_bubbles": 24.0,
+   "long_generation": 2.6875,
+   "one_bubbles": 48.0,
+   "one_generation": 5.0,
+   "one_cryst": 0.8697001139322916,
+   "one_spawns": 47.0
+  },
+  "caps": {
+   "12": {
+    "cryst": 0.8693644205729166,
+    "bubbles": 12.0,
+    "generation": 1.9375,
+    "spawns": 8.0,
+    "sec_per_run": 0.11509836362500891,
+    "sec_per_bubble_step": 7.992941918403397e-05,
+    "sec_per_spawn": 0.014387295453126114
+   },
+   "24": {
+    "cryst": 0.8711649576822916,
+    "bubbles": 24.0,
+    "generation": 2.6875,
+    "spawns": 20.0,
+    "sec_per_run": 0.19304727875004346,
+    "sec_per_bubble_step": 6.703030512154287e-05,
+    "sec_per_spawn": 0.009652363937502174
+   },
+   "48": {
+    "cryst": 0.8711446126302083,
+    "bubbles": 48.0,
+    "generation": 3.625,
+    "spawns": 44.0,
+    "sec_per_run": 0.38180181650005807,
+    "sec_per_bubble_step": 6.628503758681564e-05,
+    "sec_per_spawn": 0.008677314011364956
+   },
+   "96": {
+    "cryst": 0.871136983235677,
+    "bubbles": 96.0,
+    "generation": 4.5625,
+    "spawns": 92.0,
+    "sec_per_run": 0.8084398295001165,
+    "sec_per_bubble_step": 7.017706853299623e-05,
+    "sec_per_spawn": 0.008787389451088224
+   }
+  }
+ },
+ "verdict": {
+  "H1_gated_cryst": true,
+  "H2_fullcycle": true,
+  "H3_conditional_mi": true,
+  "H4_visibility": true,
+  "H5_chsh_ceiling": true,
+  "H6_portal_causality": true,
+  "H7_mechanism_effect": true,
+  "H8_long_horizon": false,
+  "H9_cap_scaling": true,
+  "H10_one_bubble": true
+ },
+ "pass": "9/10",
+ "observer_diff": 0.0,
+ "note": "Classical toy only; FAILs kept. Bars unchanged from v0.4.0; observables corrected with mechanical reasons in prereg_v0.5.0.md. Pilot seeds 990000s disclosed, excluded. v0.4.0 H2/H3 and v0.3.0 FAILs remain."
+}
