@@ -1,0 +1,3639 @@
+{
+ "prereg": "v0.4.0",
+ "protocol": {
+  "membranes": 2,
+  "ellipse": "rotating",
+  "portals": 0.3,
+  "portal_mode": "gated",
+  "calib": 3.0,
+  "bmax": 24,
+  "recreate": false
+ },
+ "splits": {
+  "primary": {
+   "uncoupled": {
+    "crystallized": 0.7633056640625,
+    "symmetry_error": 0.03571492088723426,
+    "pt_residual": 0.4841127294530363,
+    "residual_mi": 0.14381563677063225,
+    "visibility": 0.9969236673888741,
+    "bubbles_final": 4.0,
+    "chsh_proper_S": 2.0,
+    "wave_correlator_S_paste_unscored": 2.8052857888785443
+   },
+   "open": {
+    "crystallized": 0.4688618977864583,
+    "symmetry_error": 0.07528028988132617,
+    "pt_residual": 0.6913612350518602,
+    "residual_mi": 0.3382515349910957,
+    "visibility": 0.7653030295801727,
+    "bubbles_final": 4.0,
+    "chsh_proper_S": 1.1666666666666667,
+    "wave_correlator_S_paste_unscored": 1.5135259396283176
+   },
+   "gated": {
+    "crystallized": 0.8906504313151041,
+    "symmetry_error": 0.04100211762170386,
+    "pt_residual": 0.3419960645279286,
+    "residual_mi": 0.12767030089362183,
+    "visibility": 0.9996572205948765,
+    "bubbles_final": 4.0,
+    "chsh_proper_S": 1.9999999999999998,
+    "wave_correlator_S_paste_unscored": 2.825842487911886
+   }
+  },
+  "robustness": {
+   "uncoupled": {
+    "crystallized": 0.7632191975911459,
+    "symmetry_error": 0.03636458977397309,
+    "pt_residual": 0.4876979733965366,
+    "residual_mi": 0.1451616560288645,
+    "visibility": 0.9970138202376798,
+    "bubbles_final": 4.0,
+    "chsh_proper_S": 2.0,
+    "wave_correlator_S_paste_unscored": 2.8059661725659364
+   },
+   "open": {
+    "crystallized": 0.4679209391276042,
+    "symmetry_error": 0.07421736886139803,
+    "pt_residual": 0.6862107499611027,
+    "residual_mi": 0.35103837507033675,
+    "visibility": 0.6977308586157903,
+    "bubbles_final": 4.0,
+    "chsh_proper_S": 0.9722222222222222,
+    "wave_correlator_S_paste_unscored": 1.2514685527980154
+   },
+   "gated": {
+    "crystallized": 0.8917032877604166,
+    "symmetry_error": 0.041087657472829206,
+    "pt_residual": 0.34209123826860194,
+    "residual_mi": 0.1301182875087848,
+    "visibility": 0.9996331319317778,
+    "bubbles_final": 4.0,
+    "chsh_proper_S": 2.0,
+    "wave_correlator_S_paste_unscored": 2.825661038439089
+   }
+  }
+ },
+ "per_seed": {
+  "primary": {
+   "uncoupled": [
+    {
+     "crystallized": 0.7705078125,
+     "pt_residual": 0.464589893018445,
+     "residual_mi": 0.16761041978638203,
+     "visibility": 0.9955476464437424
+    },
+    {
+     "crystallized": 0.73388671875,
+     "pt_residual": 0.480035686611809,
+     "residual_mi": 0.1514705358070699,
+     "visibility": 0.99323120697998
+    },
+    {
+     "crystallized": 0.7451171875,
+     "pt_residual": 0.5585084802472948,
+     "residual_mi": 0.17673881064300256,
+     "visibility": 0.9978263145117788
+    },
+    {
+     "crystallized": 0.759765625,
+     "pt_residual": 0.4543771937052165,
+     "residual_mi": 0.14326420914326643,
+     "visibility": 0.9967456918134141
+    },
+    {
+     "crystallized": 0.78271484375,
+     "pt_residual": 0.4422371530689981,
+     "residual_mi": 0.1699918448289434,
+     "visibility": 0.9986400678195456
+    },
+    {
+     "crystallized": 0.775390625,
+     "pt_residual": 0.465535324017685,
+     "residual_mi": 0.15663123802583692,
+     "visibility": 0.9990085012449975
+    },
+    {
+     "crystallized": 0.78759765625,
+     "pt_residual": 0.4645974135254634,
+     "residual_mi": 0.139825665014524,
+     "visibility": 0.999077026291173
+    },
+    {
+     "crystallized": 0.76171875,
+     "pt_residual": 0.4746675379017121,
+     "residual_mi": 0.15374750181182548,
+     "visibility": 0.9995001430496363
+    },
+    {
+     "crystallized": 0.77197265625,
+     "pt_residual": 0.5100754469913051,
+     "residual_mi": 0.11562783795600633,
+     "visibility": 0.9929203810064321
+    },
+    {
+     "crystallized": 0.74365234375,
+     "pt_residual": 0.49983224434269113,
+     "residual_mi": 0.1300527448392672,
+     "visibility": 0.9960442078545484
+    },
+    {
+     "crystallized": 0.77783203125,
+     "pt_residual": 0.4762562531953212,
+     "residual_mi": 0.1446060849059678,
+     "visibility": 0.9991562423462669
+    },
+    {
+     "crystallized": 0.787109375,
+     "pt_residual": 0.47283233979756123,
+     "residual_mi": 0.15888782250479086,
+     "visibility": 0.9992872436012418
+    },
+    {
+     "crystallized": 0.7763671875,
+     "pt_residual": 0.48596209523772516,
+     "residual_mi": 0.13997529918486362,
+     "visibility": 0.9974702793309558
+    },
+    {
+     "crystallized": 0.7705078125,
+     "pt_residual": 0.5037471581387589,
+     "residual_mi": 0.19097214071454935,
+     "visibility": 0.997083296465692
+    },
+    {
+     "crystallized": 0.75390625,
+     "pt_residual": 0.4472878039373782,
+     "residual_mi": 0.14087847412701462,
+     "visibility": 0.9984754423887139
+    },
+    {
+     "crystallized": 0.76416015625,
+     "pt_residual": 0.44631709041601075,
+     "residual_mi": 0.12965308393130054,
+     "visibility": 0.991585986619103
+    },
+    {
+     "crystallized": 0.7392578125,
+     "pt_residual": 0.4905115766235185,
+     "residual_mi": 0.15108567627544703,
+     "visibility": 0.9918372155225584
+    },
+    {
+     "crystallized": 0.75048828125,
+     "pt_residual": 0.5628694379316153,
+     "residual_mi": 0.13942093457251897,
+     "visibility": 0.9978839754976301
+    },
+    {
+     "crystallized": 0.77099609375,
+     "pt_residual": 0.4873381179114621,
+     "residual_mi": 0.12870053401093398,
+     "visibility": 0.9950300853168165
+    },
+    {
+     "crystallized": 0.78076171875,
+     "pt_residual": 0.5130199915515871,
+     "residual_mi": 0.1365357974545632,
+     "visibility": 0.9943386784415721
+    },
+    {
+     "crystallized": 0.76708984375,
+     "pt_residual": 0.46907853094952046,
+     "residual_mi": 0.1045797371076632,
+     "visibility": 0.99929166039146
+    },
+    {
+     "crystallized": 0.77783203125,
+     "pt_residual": 0.4847152823520475,
+     "residual_mi": 0.17117427205102156,
+     "visibility": 0.9964001417289025
+    },
+    {
+     "crystallized": 0.73388671875,
+     "pt_residual": 0.418195842065887,
+     "residual_mi": 0.14237906080859652,
+     "visibility": 0.9971970924290564
+    },
+    {
+     "crystallized": 0.7685546875,
+     "pt_residual": 0.43868934324980585,
+     "residual_mi": 0.13784075573097174,
+     "visibility": 0.9971212536597193
+    },
+    {
+     "crystallized": 0.76416015625,
+     "pt_residual": 0.5013845899161471,
+     "residual_mi": 0.14521457505926544,
+     "visibility": 0.9965767455479407
+    },
+    {
+     "crystallized": 0.74365234375,
+     "pt_residual": 0.49093146442358543,
+     "residual_mi": 0.11865787836300573,
+     "visibility": 0.9986656008763041
+    },
+    {
+     "crystallized": 0.7841796875,
+     "pt_residual": 0.49014889496586844,
+     "residual_mi": 0.11981471248670046,
+     "visibility": 0.9982645676823781
+    },
+    {
+     "crystallized": 0.7607421875,
+     "pt_residual": 0.4640608586975036,
+     "residual_mi": 0.1554598801228528,
+     "visibility": 0.9956206678670916
+    },
+    {
+     "crystallized": 0.77001953125,
+     "pt_residual": 0.5478699365109168,
+     "residual_mi": 0.15390946682655268,
+     "visibility": 0.9951801682248674
+    },
+    {
+     "crystallized": 0.765625,
+     "pt_residual": 0.46521516341154123,
+     "residual_mi": 0.17614831925323268,
+     "visibility": 0.9984818997409721
+    },
+    {
+     "crystallized": 0.74755859375,
+     "pt_residual": 0.4961040470914753,
+     "residual_mi": 0.12039769530323961,
+     "visibility": 0.997152498247329
+    },
+    {
+     "crystallized": 0.76708984375,
+     "pt_residual": 0.47645233112837876,
+     "residual_mi": 0.13509880966037688,
+     "visibility": 0.9998283068327387
+    },
+    {
+     "crystallized": 0.759765625,
+     "pt_residual": 0.5096266422431615,
+     "residual_mi": 0.12445409240997389,
+     "visibility": 0.9908018857824461
+    },
+    {
+     "crystallized": 0.7685546875,
+     "pt_residual": 0.4388436210414174,
+     "residual_mi": 0.17513709294110927,
+     "visibility": 0.9962146909405383
+    },
+    {
+     "crystallized": 0.76904296875,
+     "pt_residual": 0.48223112211489266,
+     "residual_mi": 0.14247836553584617,
+     "visibility": 0.9986209431734363
+    },
+    {
+     "crystallized": 0.7861328125,
+     "pt_residual": 0.4613557063228762,
+     "residual_mi": 0.13768608944737995,
+     "visibility": 0.9994806629902478
+    },
+    {
+     "crystallized": 0.74951171875,
+     "pt_residual": 0.5498241566276809,
+     "residual_mi": 0.14060464324254082,
+     "visibility": 0.9989145797403769
+    },
+    {
+     "crystallized": 0.7568359375,
+     "pt_residual": 0.43916337625731466,
+     "residual_mi": 0.1165667102796022,
+     "visibility": 0.9985693683233006
+    },
+    {
+     "crystallized": 0.7763671875,
+     "pt_residual": 0.4652883414202472,
+     "residual_mi": 0.1522515213998328,
+     "visibility": 0.9971330116768627
+    },
+    {
+     "crystallized": 0.787109375,
+     "pt_residual": 0.48385531460720904,
+     "residual_mi": 0.12332339759630323,
+     "visibility": 0.9974950924720466
+    },
+    {
+     "crystallized": 0.75732421875,
+     "pt_residual": 0.5032480945116493,
+     "residual_mi": 0.12599049341884733,
+     "visibility": 0.998698288695186
+    },
+    {
+     "crystallized": 0.7568359375,
+     "pt_residual": 0.4525597550292309,
+     "residual_mi": 0.18334117421321514,
+     "visibility": 0.9965528714202584
+    },
+    {
+     "crystallized": 0.7646484375,
+     "pt_residual": 0.43886324129170823,
+     "residual_mi": 0.14628835687348687,
+     "visibility": 0.9998617151757928
+    },
+    {
+     "crystallized": 0.74658203125,
+     "pt_residual": 0.5050804476286723,
+     "residual_mi": 0.13742983840542383,
+     "visibility": 0.9955236300815602
+    },
+    {
+     "crystallized": 0.7744140625,
+     "pt_residual": 0.4204394522829789,
+     "residual_mi": 0.12091049330690966,
+     "visibility": 0.9985031025659818
+    },
+    {
+     "crystallized": 0.787109375,
+     "pt_residual": 0.40522311003701655,
+     "residual_mi": 0.17746137227675754,
+     "visibility": 0.9995035810673409
+    },
+    {
+     "crystallized": 0.7626953125,
+     "pt_residual": 0.47515442301464983,
+     "residual_mi": 0.13066932029515596,
+     "visibility": 0.9995822211475579
+    },
+    {
+     "crystallized": 0.7587890625,
+     "pt_residual": 0.42140456276401494,
+     "residual_mi": 0.17161106936937498,
+     "visibility": 0.9972722303095516
+    },
+    {
+     "crystallized": 0.7373046875,
+     "pt_residual": 0.46276275664997507,
+     "residual_mi": 0.10919027190307218,
+     "visibility": 0.9953226121228861
+    },
+    {
+     "crystallized": 0.77783203125,
+     "pt_residual": 0.48074801969330777,
+     "residual_mi": 0.11775609789294034,
+     "visibility": 0.9933065106657771
+    },
+    {
+     "crystallized": 0.7685546875,
+     "pt_residual": 0.4553468818550144,
+     "residual_mi": 0.1265490717869373,
+     "visibility": 0.999846622421314
+    },
+    {
+     "crystallized": 0.771484375,
+     "pt_residual": 0.5214935600522429,
+     "residual_mi": 0.1462512471577513,
+     "visibility": 0.9986254790268091
+    },
+    {
+     "crystallized": 0.76171875,
+     "pt_residual": 0.4967253317409493,
+     "residual_mi": 0.154904200295832,
+     "visibility": 0.9975526745181834
+    },
+    {
+     "crystallized": 0.7744140625,
+     "pt_residual": 0.4849874354013883,
+     "residual_mi": 0.1227074194841823,
+     "visibility": 0.9996567016394563
+    },
+    {
+     "crystallized": 0.74462890625,
+     "pt_residual": 0.5203112744513728,
+     "residual_mi": 0.15494503551560004,
+     "visibility": 0.9988640507995048
+    },
+    {
+     "crystallized": 0.7763671875,
+     "pt_residual": 0.46941979378277077,
+     "residual_mi": 0.16997778352921689,
+     "visibility": 0.9998421328739024
+    },
+    {
+     "crystallized": 0.7841796875,
+     "pt_residual": 0.45752164557359054,
+     "residual_mi": 0.1604012615467505,
+     "visibility": 0.9984734910252837
+    },
+    {
+     "crystallized": 0.7734375,
+     "pt_residual": 0.510538782391168,
+     "residual_mi": 0.14033198174176462,
+     "visibility": 0.9971360098365826
+    },
+    {
+     "crystallized": 0.75537109375,
+     "pt_residual": 0.5507638089523909,
+     "residual_mi": 0.12556749019088845,
+     "visibility": 0.9982379221171576
+    },
+    {
+     "crystallized": 0.76318359375,
+     "pt_residual": 0.4894964281135226,
+     "residual_mi": 0.13086428616859438,
+     "visibility": 0.997644730166493
+    },
+    {
+     "crystallized": 0.78369140625,
+     "pt_residual": 0.42228443128931825,
+     "residual_mi": 0.15420094619200667,
+     "visibility": 0.997909643616614
+    },
+    {
+     "crystallized": 0.76318359375,
+     "pt_residual": 0.5044769543574974,
+     "residual_mi": 0.20437523196282636,
+     "visibility": 0.9936875305914943
+    },
+    {
+     "crystallized": 0.76025390625,
+     "pt_residual": 0.48238977649538245,
+     "residual_mi": 0.15934850043347318,
+     "visibility": 0.9977704777197525
+    },
+    {
+     "crystallized": 0.7646484375,
+     "pt_residual": 0.47723814025359224,
+     "residual_mi": 0.19731154482364477,
+     "visibility": 0.9992288701877889
+    },
+    {
+     "crystallized": 0.75537109375,
+     "pt_residual": 0.5168413407671365,
+     "residual_mi": 0.1362779687953959,
+     "visibility": 0.9972578625659194
+    },
+    {
+     "crystallized": 0.78662109375,
+     "pt_residual": 0.4362689098568201,
+     "residual_mi": 0.13848527922665302,
+     "visibility": 0.9967780617109792
+    },
+    {
+     "crystallized": 0.76806640625,
+     "pt_residual": 0.47697245121657045,
+     "residual_mi": 0.14609100666741412,
+     "visibility": 0.998350978151059
+    },
+    {
+     "crystallized": 0.7705078125,
+     "pt_residual": 0.4994024175722601,
+     "residual_mi": 0.14877796338627927,
+     "visibility": 0.9990975555402286
+    },
+    {
+     "crystallized": 0.73681640625,
+     "pt_residual": 0.5475983124570556,
+     "residual_mi": 0.13093385286026482,
+     "visibility": 0.9995343304031289
+    },
+    {
+     "crystallized": 0.7578125,
+     "pt_residual": 0.5113905184433241,
+     "residual_mi": 0.11994374323700441,
+     "visibility": 0.9942772870068265
+    },
+    {
+     "crystallized": 0.75537109375,
+     "pt_residual": 0.4569869829675568,
+     "residual_mi": 0.18428160191342954,
+     "visibility": 0.9917819096409104
+    },
+    {
+     "crystallized": 0.74951171875,
+     "pt_residual": 0.4946521054892772,
+     "residual_mi": 0.14220644477822758,
+     "visibility": 0.9831789476294768
+    },
+    {
+     "crystallized": 0.755859375,
+     "pt_residual": 0.48180202426286495,
+     "residual_mi": 0.12428628326660766,
+     "visibility": 0.9962262457076558
+    },
+    {
+     "crystallized": 0.7314453125,
+     "pt_residual": 0.5579214152360996,
+     "residual_mi": 0.14181968999813785,
+     "visibility": 0.996963034372521
+    },
+    {
+     "crystallized": 0.74072265625,
+     "pt_residual": 0.46614336443161253,
+     "residual_mi": 0.13634359648689395,
+     "visibility": 0.9950083226054747
+    },
+    {
+     "crystallized": 0.76708984375,
+     "pt_residual": 0.4833360783977514,
+     "residual_mi": 0.1779477265491898,
+     "visibility": 0.9993450060307968
+    },
+    {
+     "crystallized": 0.78515625,
+     "pt_residual": 0.5123842385921835,
+     "residual_mi": 0.15001839622418653,
+     "visibility": 0.9984712915874816
+    },
+    {
+     "crystallized": 0.74658203125,
+     "pt_residual": 0.5049192468432985,
+     "residual_mi": 0.17392881852046482,
+     "visibility": 0.9956649862766517
+    },
+    {
+     "crystallized": 0.76171875,
+     "pt_residual": 0.5138309614478971,
+     "residual_mi": 0.12397544285814115,
+     "visibility": 0.9921356196653236
+    },
+    {
+     "crystallized": 0.751953125,
+     "pt_residual": 0.5560697207640162,
+     "residual_mi": 0.13354525391259922,
+     "visibility": 0.9966159577236946
+    },
+    {
+     "crystallized": 0.76611328125,
+     "pt_residual": 0.46453524941506374,
+     "residual_mi": 0.13033425642373545,
+     "visibility": 0.9972806369479594
+    },
+    {
+     "crystallized": 0.765625,
+     "pt_residual": 0.4984731838361946,
+     "residual_mi": 0.10937552723177758,
+     "visibility": 0.996785490811438
+    },
+    {
+     "crystallized": 0.7734375,
+     "pt_residual": 0.4613142760618233,
+     "residual_mi": 0.1465903353411778,
+     "visibility": 0.9989155705676674
+    },
+    {
+     "crystallized": 0.76513671875,
+     "pt_residual": 0.4718911935210294,
+     "residual_mi": 0.1426771129267188,
+     "visibility": 0.9965171874084036
+    },
+    {
+     "crystallized": 0.7666015625,
+     "pt_residual": 0.4416230102955054,
+     "residual_mi": 0.1714381381107902,
+     "visibility": 0.9991687808075282
+    },
+    {
+     "crystallized": 0.7568359375,
+     "pt_residual": 0.4825169480029502,
+     "residual_mi": 0.11327675475280395,
+     "visibility": 0.9910759845836755
+    },
+    {
+     "crystallized": 0.7890625,
+     "pt_residual": 0.43325267442825954,
+     "residual_mi": 0.13395146911781527,
+     "visibility": 0.9994261641202469
+    },
+    {
+     "crystallized": 0.72900390625,
+     "pt_residual": 0.5396159768239691,
+     "residual_mi": 0.13370187525612895,
+     "visibility": 0.9969760073880753
+    },
+    {
+     "crystallized": 0.74853515625,
+     "pt_residual": 0.5360822335077693,
+     "residual_mi": 0.1374675198975299,
+     "visibility": 0.9964530252107905
+    },
+    {
+     "crystallized": 0.74560546875,
+     "pt_residual": 0.5261419217691856,
+     "residual_mi": 0.16228670079686916,
+     "visibility": 0.9956737277955737
+    },
+    {
+     "crystallized": 0.7490234375,
+     "pt_residual": 0.5496396359236109,
+     "residual_mi": 0.12747622182369758,
+     "visibility": 0.9966416321339989
+    },
+    {
+     "crystallized": 0.75439453125,
+     "pt_residual": 0.4864668686862066,
+     "residual_mi": 0.13704173577166176,
+     "visibility": 0.9966879634399327
+    },
+    {
+     "crystallized": 0.7412109375,
+     "pt_residual": 0.515703209728891,
+     "residual_mi": 0.10719151156261959,
+     "visibility": 0.9923729299602031
+    },
+    {
+     "crystallized": 0.78076171875,
+     "pt_residual": 0.43517708687171713,
+     "residual_mi": 0.1502773247131401,
+     "visibility": 0.9988332815672091
+    },
+    {
+     "crystallized": 0.77392578125,
+     "pt_residual": 0.4413187966302834,
+     "residual_mi": 0.12780578931661452,
+     "visibility": 0.9959938773080464
+    },
+    {
+     "crystallized": 0.775390625,
+     "pt_residual": 0.4924387620608659,
+     "residual_mi": 0.1393075683079307,
+     "visibility": 0.9988788419969787
+    }
+   ],
+   "open": [
+    {
+     "crystallized": 0.54345703125,
+     "pt_residual": 0.6858790267574819,
+     "residual_mi": 0.31013463795312,
+     "visibility": 0.9297749473620122
+    },
+    {
+     "crystallized": 0.43408203125,
+     "pt_residual": 0.6627769096675413,
+     "residual_mi": 0.2897095213941927,
+     "visibility": 0.7831094283810235
+    },
+    {
+     "crystallized": 0.49951171875,
+     "pt_residual": 0.664364029560648,
+     "residual_mi": 0.3181384867793389,
+     "visibility": 0.9752862035576401
+    },
+    {
+     "crystallized": 0.458984375,
+     "pt_residual": 0.6423574468508396,
+     "residual_mi": 0.33903929837317687,
+     "visibility": 0.7262377780529614
+    },
+    {
+     "crystallized": 0.50390625,
+     "pt_residual": 0.5937852867389591,
+     "residual_mi": 0.35540571460655296,
+     "visibility": 0.8204981000803833
+    },
+    {
+     "crystallized": 0.51220703125,
+     "pt_residual": 0.6727185591059042,
+     "residual_mi": 0.3048906654917902,
+     "visibility": 0.9170596917503133
+    },
+    {
+     "crystallized": 0.52392578125,
+     "pt_residual": 0.6251880601147499,
+     "residual_mi": 0.2944537793009559,
+     "visibility": 0.9426234269793632
+    },
+    {
+     "crystallized": 0.54345703125,
+     "pt_residual": 0.6716449670702747,
+     "residual_mi": 0.349881608761157,
+     "visibility": 0.9655310454035227
+    },
+    {
+     "crystallized": 0.41650390625,
+     "pt_residual": 0.7362276115645756,
+     "residual_mi": 0.3089080655320297,
+     "visibility": 0.28225759338626866
+    },
+    {
+     "crystallized": 0.42529296875,
+     "pt_residual": 0.7209730847932956,
+     "residual_mi": 0.35772661728398386,
+     "visibility": 0.7329712264784752
+    },
+    {
+     "crystallized": 0.5078125,
+     "pt_residual": 0.6686962310622503,
+     "residual_mi": 0.36186016149975364,
+     "visibility": 0.9753034913696549
+    },
+    {
+     "crystallized": 0.5673828125,
+     "pt_residual": 0.7350525893882617,
+     "residual_mi": 0.38081661099130576,
+     "visibility": 0.8761268860342393
+    },
+    {
+     "crystallized": 0.548828125,
+     "pt_residual": 0.761239810083562,
+     "residual_mi": 0.33358644218175143,
+     "visibility": 0.9568416822695743
+    },
+    {
+     "crystallized": 0.5,
+     "pt_residual": 0.688467885398354,
+     "residual_mi": 0.38910707761615027,
+     "visibility": 0.8487288856718097
+    },
+    {
+     "crystallized": 0.48876953125,
+     "pt_residual": 0.7131446156935863,
+     "residual_mi": 0.38900324943715175,
+     "visibility": 0.8186392020315897
+    },
+    {
+     "crystallized": 0.4052734375,
+     "pt_residual": 0.6957443495269363,
+     "residual_mi": 0.3545645753274071,
+     "visibility": 0.9584427058301308
+    },
+    {
+     "crystallized": 0.44287109375,
+     "pt_residual": 0.7219224655162182,
+     "residual_mi": 0.33727470769565754,
+     "visibility": 0.9734868157881452
+    },
+    {
+     "crystallized": 0.3955078125,
+     "pt_residual": 0.6787159815903582,
+     "residual_mi": 0.3734776784851321,
+     "visibility": 0.8038716324382333
+    },
+    {
+     "crystallized": 0.42041015625,
+     "pt_residual": 0.6858432048061227,
+     "residual_mi": 0.32043614884595617,
+     "visibility": 0.9087741687535025
+    },
+    {
+     "crystallized": 0.427734375,
+     "pt_residual": 0.6948469796930464,
+     "residual_mi": 0.30085016438091416,
+     "visibility": 0.15756070205353656
+    },
+    {
+     "crystallized": 0.53759765625,
+     "pt_residual": 0.7674069343878186,
+     "residual_mi": 0.31952226876283235,
+     "visibility": 0.9689110469648033
+    },
+    {
+     "crystallized": 0.46337890625,
+     "pt_residual": 0.7300471316625174,
+     "residual_mi": 0.3090639369141914,
+     "visibility": 0.9237744487054226
+    },
+    {
+     "crystallized": 0.40087890625,
+     "pt_residual": 0.5826342389682547,
+     "residual_mi": 0.4363258045978559,
+     "visibility": 0.6743223068400163
+    },
+    {
+     "crystallized": 0.41845703125,
+     "pt_residual": 0.6134932386603509,
+     "residual_mi": 0.3732166776252439,
+     "visibility": 0.7546853490317669
+    },
+    {
+     "crystallized": 0.45947265625,
+     "pt_residual": 0.7678493720004498,
+     "residual_mi": 0.29279676825509054,
+     "visibility": 0.49910498088105404
+    },
+    {
+     "crystallized": 0.4267578125,
+     "pt_residual": 0.6791447890179372,
+     "residual_mi": 0.34233256590178346,
+     "visibility": 0.07029124295944664
+    },
+    {
+     "crystallized": 0.431640625,
+     "pt_residual": 0.6595757559668638,
+     "residual_mi": 0.3442367603210494,
+     "visibility": 0.009105502442035415
+    },
+    {
+     "crystallized": 0.47021484375,
+     "pt_residual": 0.7516119450501637,
+     "residual_mi": 0.3636583527909954,
+     "visibility": 0.7201175997921833
+    },
+    {
+     "crystallized": 0.5576171875,
+     "pt_residual": 0.7377809883321118,
+     "residual_mi": 0.37436279421502694,
+     "visibility": 0.9983079535880007
+    },
+    {
+     "crystallized": 0.53515625,
+     "pt_residual": 0.7338653974442849,
+     "residual_mi": 0.3375046015155607,
+     "visibility": 0.8423709999318889
+    },
+    {
+     "crystallized": 0.51904296875,
+     "pt_residual": 0.6450515375851985,
+     "residual_mi": 0.29874295219727187,
+     "visibility": 0.9981488003904295
+    },
+    {
+     "crystallized": 0.4453125,
+     "pt_residual": 0.7463079614388461,
+     "residual_mi": 0.3695755421341221,
+     "visibility": 0.18778011117558568
+    },
+    {
+     "crystallized": 0.44970703125,
+     "pt_residual": 0.6902574538133399,
+     "residual_mi": 0.285669831231439,
+     "visibility": 0.8630230450158175
+    },
+    {
+     "crystallized": 0.43212890625,
+     "pt_residual": 0.6201784333885308,
+     "residual_mi": 0.36520400419229954,
+     "visibility": 0.28073013564810495
+    },
+    {
+     "crystallized": 0.44482421875,
+     "pt_residual": 0.5767164653410424,
+     "residual_mi": 0.3943718615536587,
+     "visibility": 0.5359255865510748
+    },
+    {
+     "crystallized": 0.5205078125,
+     "pt_residual": 0.6543567535715146,
+     "residual_mi": 0.2826854190007791,
+     "visibility": 0.8151104344903254
+    },
+    {
+     "crystallized": 0.43505859375,
+     "pt_residual": 0.7144203109396814,
+     "residual_mi": 0.3408933674311545,
+     "visibility": 0.691950466230046
+    },
+    {
+     "crystallized": 0.45654296875,
+     "pt_residual": 0.6013351559082013,
+     "residual_mi": 0.33597612610595934,
+     "visibility": 0.525572920333787
+    },
+    {
+     "crystallized": 0.45166015625,
+     "pt_residual": 0.6953075211360217,
+     "residual_mi": 0.3522626439919896,
+     "visibility": 0.5569169851975799
+    },
+    {
+     "crystallized": 0.482421875,
+     "pt_residual": 0.6391274820437672,
+     "residual_mi": 0.3770666626621502,
+     "visibility": 0.3123908800096288
+    },
+    {
+     "crystallized": 0.5087890625,
+     "pt_residual": 0.7090311999795756,
+     "residual_mi": 0.300976084878199,
+     "visibility": 0.9207550737491654
+    },
+    {
+     "crystallized": 0.39111328125,
+     "pt_residual": 0.6454304661065424,
+     "residual_mi": 0.32068771988189854,
+     "visibility": 0.9035351012101365
+    },
+    {
+     "crystallized": 0.50341796875,
+     "pt_residual": 0.6737690383806592,
+     "residual_mi": 0.3264222185201115,
+     "visibility": 0.9623316484512223
+    },
+    {
+     "crystallized": 0.41259765625,
+     "pt_residual": 0.6895316699402556,
+     "residual_mi": 0.38027457827536143,
+     "visibility": 0.7031644581420778
+    },
+    {
+     "crystallized": 0.51123046875,
+     "pt_residual": 0.7718723806060386,
+     "residual_mi": 0.30463510175687897,
+     "visibility": 0.9201514299230429
+    },
+    {
+     "crystallized": 0.482421875,
+     "pt_residual": 0.6631816084474575,
+     "residual_mi": 0.41147450958860193,
+     "visibility": 0.9586993014282115
+    },
+    {
+     "crystallized": 0.521484375,
+     "pt_residual": 0.748512717691823,
+     "residual_mi": 0.33055512704177903,
+     "visibility": 0.9759499176368642
+    },
+    {
+     "crystallized": 0.48291015625,
+     "pt_residual": 0.5885869909927671,
+     "residual_mi": 0.358234290215181,
+     "visibility": 0.8735870637404551
+    },
+    {
+     "crystallized": 0.5107421875,
+     "pt_residual": 0.7129164633781665,
+     "residual_mi": 0.2644070284165737,
+     "visibility": 0.9444755769880765
+    },
+    {
+     "crystallized": 0.4189453125,
+     "pt_residual": 0.722504495118326,
+     "residual_mi": 0.32084234431057607,
+     "visibility": 0.8615884734018717
+    },
+    {
+     "crystallized": 0.55126953125,
+     "pt_residual": 0.7476555868388608,
+     "residual_mi": 0.30934825406972727,
+     "visibility": 0.8553879216743112
+    },
+    {
+     "crystallized": 0.552734375,
+     "pt_residual": 0.727230516326193,
+     "residual_mi": 0.27297321122737633,
+     "visibility": 0.7478004764214982
+    },
+    {
+     "crystallized": 0.421875,
+     "pt_residual": 0.6591339056243084,
+     "residual_mi": 0.40077580755389824,
+     "visibility": 0.8636473426521709
+    },
+    {
+     "crystallized": 0.40673828125,
+     "pt_residual": 0.7232596429305829,
+     "residual_mi": 0.3554522844688354,
+     "visibility": 0.8574877981046394
+    },
+    {
+     "crystallized": 0.5068359375,
+     "pt_residual": 0.6877792999106446,
+     "residual_mi": 0.33371984528296755,
+     "visibility": 0.8433790793878746
+    },
+    {
+     "crystallized": 0.58642578125,
+     "pt_residual": 0.7012205145879055,
+     "residual_mi": 0.33690839761572433,
+     "visibility": 0.9754610738785751
+    },
+    {
+     "crystallized": 0.50244140625,
+     "pt_residual": 0.6822427999034908,
+     "residual_mi": 0.3738042366812619,
+     "visibility": 0.9869043137579374
+    },
+    {
+     "crystallized": 0.41162109375,
+     "pt_residual": 0.6234351314921328,
+     "residual_mi": 0.3342111461953922,
+     "visibility": 0.8647582997527623
+    },
+    {
+     "crystallized": 0.48681640625,
+     "pt_residual": 0.692299514245259,
+     "residual_mi": 0.35378082121195603,
+     "visibility": 0.9439521109073732
+    },
+    {
+     "crystallized": 0.4599609375,
+     "pt_residual": 0.7321877445953555,
+     "residual_mi": 0.3178710471059269,
+     "visibility": 0.9968832598210567
+    },
+    {
+     "crystallized": 0.4033203125,
+     "pt_residual": 0.6304604598484417,
+     "residual_mi": 0.35651238459655277,
+     "visibility": 0.9694076644187057
+    },
+    {
+     "crystallized": 0.5107421875,
+     "pt_residual": 0.6565455369249826,
+     "residual_mi": 0.33247563304910677,
+     "visibility": 0.6652302216099116
+    },
+    {
+     "crystallized": 0.53076171875,
+     "pt_residual": 0.7471439946697862,
+     "residual_mi": 0.3547967362092809,
+     "visibility": 0.8226558280029441
+    },
+    {
+     "crystallized": 0.4453125,
+     "pt_residual": 0.6517448454865993,
+     "residual_mi": 0.27940161792511703,
+     "visibility": 0.8108644044957501
+    },
+    {
+     "crystallized": 0.44287109375,
+     "pt_residual": 0.7098921918087736,
+     "residual_mi": 0.3339153879193186,
+     "visibility": 0.24659784826488476
+    },
+    {
+     "crystallized": 0.47412109375,
+     "pt_residual": 0.7301477999813615,
+     "residual_mi": 0.33875678784246416,
+     "visibility": 0.9762086955611878
+    },
+    {
+     "crystallized": 0.4794921875,
+     "pt_residual": 0.6621723220941222,
+     "residual_mi": 0.33946316714046443,
+     "visibility": 0.8767708905164463
+    },
+    {
+     "crystallized": 0.46533203125,
+     "pt_residual": 0.7798369241247719,
+     "residual_mi": 0.3810100369481048,
+     "visibility": 0.37117061279475383
+    },
+    {
+     "crystallized": 0.48583984375,
+     "pt_residual": 0.6577161388451722,
+     "residual_mi": 0.360701989368481,
+     "visibility": 0.6916370913845835
+    },
+    {
+     "crystallized": 0.46533203125,
+     "pt_residual": 0.6342564477850915,
+     "residual_mi": 0.33078860120559567,
+     "visibility": 0.6337065324993526
+    },
+    {
+     "crystallized": 0.38720703125,
+     "pt_residual": 0.657444287275917,
+     "residual_mi": 0.35414230230773086,
+     "visibility": 0.9145298826180811
+    },
+    {
+     "crystallized": 0.48583984375,
+     "pt_residual": 0.7222570286196975,
+     "residual_mi": 0.29942585873215505,
+     "visibility": 0.6631692148550448
+    },
+    {
+     "crystallized": 0.49755859375,
+     "pt_residual": 0.7303762394229094,
+     "residual_mi": 0.3718043375823299,
+     "visibility": 0.937201381021361
+    },
+    {
+     "crystallized": 0.4033203125,
+     "pt_residual": 0.6537721648688096,
+     "residual_mi": 0.3425163863571031,
+     "visibility": 0.550834509428888
+    },
+    {
+     "crystallized": 0.46435546875,
+     "pt_residual": 0.7895256089997991,
+     "residual_mi": 0.3150064651213191,
+     "visibility": 0.8111595022429541
+    },
+    {
+     "crystallized": 0.4580078125,
+     "pt_residual": 0.8165065532248017,
+     "residual_mi": 0.31124526532998725,
+     "visibility": 0.9923878547054643
+    },
+    {
+     "crystallized": 0.38330078125,
+     "pt_residual": 0.6726745635902611,
+     "residual_mi": 0.33418199402952825,
+     "visibility": 0.9841723685050113
+    },
+    {
+     "crystallized": 0.548828125,
+     "pt_residual": 0.7645806870753835,
+     "residual_mi": 0.2781299612661051,
+     "visibility": 0.9031855493440683
+    },
+    {
+     "crystallized": 0.5107421875,
+     "pt_residual": 0.6685957339712447,
+     "residual_mi": 0.34019023030854817,
+     "visibility": 0.47810167296743006
+    },
+    {
+     "crystallized": 0.43798828125,
+     "pt_residual": 0.6964241031850497,
+     "residual_mi": 0.3476258687520822,
+     "visibility": 0.9693529483467896
+    },
+    {
+     "crystallized": 0.43798828125,
+     "pt_residual": 0.6636200764824834,
+     "residual_mi": 0.3529114578724802,
+     "visibility": 0.8982651862955026
+    },
+    {
+     "crystallized": 0.37158203125,
+     "pt_residual": 0.599764347763309,
+     "residual_mi": 0.3454911577873702,
+     "visibility": 0.8843960036509635
+    },
+    {
+     "crystallized": 0.47216796875,
+     "pt_residual": 0.6964960828485187,
+     "residual_mi": 0.34348596650889385,
+     "visibility": 0.7542828727026089
+    },
+    {
+     "crystallized": 0.42333984375,
+     "pt_residual": 0.6880409630545758,
+     "residual_mi": 0.38000149645297276,
+     "visibility": 0.7698492112207034
+    },
+    {
+     "crystallized": 0.55419921875,
+     "pt_residual": 0.7151780884411589,
+     "residual_mi": 0.306126963294338,
+     "visibility": 0.9441499710159171
+    },
+    {
+     "crystallized": 0.39453125,
+     "pt_residual": 0.6808476618778767,
+     "residual_mi": 0.33731880201210096,
+     "visibility": 0.8599526428754215
+    },
+    {
+     "crystallized": 0.5068359375,
+     "pt_residual": 0.7316103119124743,
+     "residual_mi": 0.35612208120425587,
+     "visibility": 0.9733393876104752
+    },
+    {
+     "crystallized": 0.42724609375,
+     "pt_residual": 0.736313466875561,
+     "residual_mi": 0.3047399883943556,
+     "visibility": 0.03903296437993317
+    },
+    {
+     "crystallized": 0.42724609375,
+     "pt_residual": 0.7252852619010222,
+     "residual_mi": 0.391929566760487,
+     "visibility": 0.16879264992186047
+    },
+    {
+     "crystallized": 0.39208984375,
+     "pt_residual": 0.6280344750417352,
+     "residual_mi": 0.3182059614419149,
+     "visibility": 0.9721206601638828
+    },
+    {
+     "crystallized": 0.51904296875,
+     "pt_residual": 0.7711735985490196,
+     "residual_mi": 0.2798838170208337,
+     "visibility": 0.9586425157270602
+    },
+    {
+     "crystallized": 0.4853515625,
+     "pt_residual": 0.6990708668074571,
+     "residual_mi": 0.3348323935012966,
+     "visibility": 0.9554375280583931
+    },
+    {
+     "crystallized": 0.40576171875,
+     "pt_residual": 0.7035326587549051,
+     "residual_mi": 0.3232187734800755,
+     "visibility": 0.6695325264282141
+    },
+    {
+     "crystallized": 0.423828125,
+     "pt_residual": 0.7278894109663099,
+     "residual_mi": 0.3442327727575634,
+     "visibility": 0.04254479588443273
+    },
+    {
+     "crystallized": 0.54052734375,
+     "pt_residual": 0.7062688021106756,
+     "residual_mi": 0.3019668845323511,
+     "visibility": 0.8371317692551017
+    },
+    {
+     "crystallized": 0.4140625,
+     "pt_residual": 0.6376392110523118,
+     "residual_mi": 0.3775000564963651,
+     "visibility": 0.9317093500417956
+    }
+   ],
+   "gated": [
+    {
+     "crystallized": 0.89306640625,
+     "pt_residual": 0.3182002724257056,
+     "residual_mi": 0.13877597790392363,
+     "visibility": 0.9997938714993884
+    },
+    {
+     "crystallized": 0.88037109375,
+     "pt_residual": 0.36713170784029453,
+     "residual_mi": 0.11484125718689288,
+     "visibility": 0.9994972604483185
+    },
+    {
+     "crystallized": 0.857421875,
+     "pt_residual": 0.37019760039514954,
+     "residual_mi": 0.14698651237618524,
+     "visibility": 0.9997604452938528
+    },
+    {
+     "crystallized": 0.8935546875,
+     "pt_residual": 0.3440086711131752,
+     "residual_mi": 0.13498011879270325,
+     "visibility": 0.9997446603996516
+    },
+    {
+     "crystallized": 0.8916015625,
+     "pt_residual": 0.37563931022213737,
+     "residual_mi": 0.13640644747492495,
+     "visibility": 0.9998684759008243
+    },
+    {
+     "crystallized": 0.90869140625,
+     "pt_residual": 0.31307360534253165,
+     "residual_mi": 0.09188084489877907,
+     "visibility": 0.9996124103816849
+    },
+    {
+     "crystallized": 0.89208984375,
+     "pt_residual": 0.3400726649177609,
+     "residual_mi": 0.1337809443259446,
+     "visibility": 0.9997105490280149
+    },
+    {
+     "crystallized": 0.8955078125,
+     "pt_residual": 0.32133794741590826,
+     "residual_mi": 0.1561059878980505,
+     "visibility": 0.9998329946633276
+    },
+    {
+     "crystallized": 0.90673828125,
+     "pt_residual": 0.31025994780086047,
+     "residual_mi": 0.14788201149078287,
+     "visibility": 0.9999747784492393
+    },
+    {
+     "crystallized": 0.9111328125,
+     "pt_residual": 0.3023985925201737,
+     "residual_mi": 0.08461625978996172,
+     "visibility": 0.9997602840805613
+    },
+    {
+     "crystallized": 0.88134765625,
+     "pt_residual": 0.3727163782182272,
+     "residual_mi": 0.11779641545278897,
+     "visibility": 0.9998590674044224
+    },
+    {
+     "crystallized": 0.892578125,
+     "pt_residual": 0.3803778582849383,
+     "residual_mi": 0.12666745546282984,
+     "visibility": 0.9997994564881622
+    },
+    {
+     "crystallized": 0.8974609375,
+     "pt_residual": 0.3513786230973055,
+     "residual_mi": 0.12161401129008266,
+     "visibility": 0.9994111288133828
+    },
+    {
+     "crystallized": 0.8828125,
+     "pt_residual": 0.3850876341631116,
+     "residual_mi": 0.1808202774577182,
+     "visibility": 0.9999400332526707
+    },
+    {
+     "crystallized": 0.90185546875,
+     "pt_residual": 0.3381024716058342,
+     "residual_mi": 0.10652353229722246,
+     "visibility": 0.9999531880827185
+    },
+    {
+     "crystallized": 0.8857421875,
+     "pt_residual": 0.36633991063112,
+     "residual_mi": 0.13034547803802837,
+     "visibility": 0.9995637302724818
+    },
+    {
+     "crystallized": 0.88232421875,
+     "pt_residual": 0.36076994396992335,
+     "residual_mi": 0.11089321214416546,
+     "visibility": 0.9999618136940907
+    },
+    {
+     "crystallized": 0.90869140625,
+     "pt_residual": 0.27390799105885605,
+     "residual_mi": 0.11115896858725348,
+     "visibility": 0.999787913674244
+    },
+    {
+     "crystallized": 0.88427734375,
+     "pt_residual": 0.34962492228595393,
+     "residual_mi": 0.13089165669412792,
+     "visibility": 0.9990482742737854
+    },
+    {
+     "crystallized": 0.892578125,
+     "pt_residual": 0.36106441770729597,
+     "residual_mi": 0.14349984126081075,
+     "visibility": 0.999181987696947
+    },
+    {
+     "crystallized": 0.91943359375,
+     "pt_residual": 0.30066464676861193,
+     "residual_mi": 0.08165768400667812,
+     "visibility": 0.9995952786787023
+    },
+    {
+     "crystallized": 0.88720703125,
+     "pt_residual": 0.3573716835140193,
+     "residual_mi": 0.18543977716417467,
+     "visibility": 0.9998856254011574
+    },
+    {
+     "crystallized": 0.87548828125,
+     "pt_residual": 0.36975548231402333,
+     "residual_mi": 0.1180671690105205,
+     "visibility": 0.9993619217077375
+    },
+    {
+     "crystallized": 0.91552734375,
+     "pt_residual": 0.3173437867115875,
+     "residual_mi": 0.13281198960878718,
+     "visibility": 0.9998982254016074
+    },
+    {
+     "crystallized": 0.896484375,
+     "pt_residual": 0.3216542290334094,
+     "residual_mi": 0.12734607052833682,
+     "visibility": 0.9997028408281631
+    },
+    {
+     "crystallized": 0.896484375,
+     "pt_residual": 0.3220063941893172,
+     "residual_mi": 0.10439928142398142,
+     "visibility": 0.9999412742291622
+    },
+    {
+     "crystallized": 0.908203125,
+     "pt_residual": 0.31812210089128123,
+     "residual_mi": 0.11149040228098424,
+     "visibility": 0.9998256483635154
+    },
+    {
+     "crystallized": 0.89404296875,
+     "pt_residual": 0.3519740556828372,
+     "residual_mi": 0.12743343632637574,
+     "visibility": 0.9999591155132838
+    },
+    {
+     "crystallized": 0.9150390625,
+     "pt_residual": 0.2843102340325864,
+     "residual_mi": 0.12396248284671868,
+     "visibility": 0.9999028839454026
+    },
+    {
+     "crystallized": 0.89697265625,
+     "pt_residual": 0.3248887385729641,
+     "residual_mi": 0.12270968898963969,
+     "visibility": 0.9999042276995436
+    },
+    {
+     "crystallized": 0.88623046875,
+     "pt_residual": 0.34517729514539247,
+     "residual_mi": 0.1340261238997393,
+     "visibility": 0.9998639878032504
+    },
+    {
+     "crystallized": 0.8857421875,
+     "pt_residual": 0.3659854222594689,
+     "residual_mi": 0.14719017173136983,
+     "visibility": 0.9995421408698172
+    },
+    {
+     "crystallized": 0.8603515625,
+     "pt_residual": 0.38878329072823253,
+     "residual_mi": 0.12410254572095071,
+     "visibility": 0.9990248799607458
+    },
+    {
+     "crystallized": 0.9013671875,
+     "pt_residual": 0.31577564087485493,
+     "residual_mi": 0.14500620645763765,
+     "visibility": 0.9999506806600783
+    },
+    {
+     "crystallized": 0.90185546875,
+     "pt_residual": 0.3147054129638681,
+     "residual_mi": 0.11448347246031497,
+     "visibility": 0.9996913367333564
+    },
+    {
+     "crystallized": 0.87939453125,
+     "pt_residual": 0.34133637145104356,
+     "residual_mi": 0.1256438756519412,
+     "visibility": 0.9999185018408641
+    },
+    {
+     "crystallized": 0.89501953125,
+     "pt_residual": 0.3487892861818538,
+     "residual_mi": 0.12115193680331693,
+     "visibility": 0.9999074035540557
+    },
+    {
+     "crystallized": 0.8623046875,
+     "pt_residual": 0.36022052511421154,
+     "residual_mi": 0.12816891100001096,
+     "visibility": 0.9990780138193557
+    },
+    {
+     "crystallized": 0.89208984375,
+     "pt_residual": 0.33669859559897897,
+     "residual_mi": 0.11550815196071605,
+     "visibility": 0.998662289812543
+    },
+    {
+     "crystallized": 0.89599609375,
+     "pt_residual": 0.32913028069826733,
+     "residual_mi": 0.14167517167829505,
+     "visibility": 0.9993717005969751
+    },
+    {
+     "crystallized": 0.884765625,
+     "pt_residual": 0.35902990151157643,
+     "residual_mi": 0.12168427816127292,
+     "visibility": 0.9994581939860128
+    },
+    {
+     "crystallized": 0.8671875,
+     "pt_residual": 0.39741947153434387,
+     "residual_mi": 0.12358127430063211,
+     "visibility": 0.9991431434192048
+    },
+    {
+     "crystallized": 0.87841796875,
+     "pt_residual": 0.36627935663386635,
+     "residual_mi": 0.11706425965450899,
+     "visibility": 0.9994071150734285
+    },
+    {
+     "crystallized": 0.916015625,
+     "pt_residual": 0.2910411416855934,
+     "residual_mi": 0.09925620753942956,
+     "visibility": 0.9998956246670796
+    },
+    {
+     "crystallized": 0.89306640625,
+     "pt_residual": 0.3629016688491616,
+     "residual_mi": 0.12383295799702393,
+     "visibility": 0.9999623006121127
+    },
+    {
+     "crystallized": 0.8828125,
+     "pt_residual": 0.34764515824699693,
+     "residual_mi": 0.15293578901860236,
+     "visibility": 0.9997202392434268
+    },
+    {
+     "crystallized": 0.87841796875,
+     "pt_residual": 0.36099562337666136,
+     "residual_mi": 0.14002535110732386,
+     "visibility": 0.9991502879152109
+    },
+    {
+     "crystallized": 0.8681640625,
+     "pt_residual": 0.37737701411273183,
+     "residual_mi": 0.17536312249236763,
+     "visibility": 0.9995921842131557
+    },
+    {
+     "crystallized": 0.86865234375,
+     "pt_residual": 0.39936635423973904,
+     "residual_mi": 0.10122186656953645,
+     "visibility": 0.9993166696272213
+    },
+    {
+     "crystallized": 0.9033203125,
+     "pt_residual": 0.3406592498158029,
+     "residual_mi": 0.11103678992532064,
+     "visibility": 0.9996937503760888
+    },
+    {
+     "crystallized": 0.88818359375,
+     "pt_residual": 0.3740336892131341,
+     "residual_mi": 0.11955130583720264,
+     "visibility": 0.9998933667862387
+    },
+    {
+     "crystallized": 0.8671875,
+     "pt_residual": 0.35437371751567015,
+     "residual_mi": 0.14273254721326503,
+     "visibility": 0.9995487730985887
+    },
+    {
+     "crystallized": 0.89990234375,
+     "pt_residual": 0.3166647995361286,
+     "residual_mi": 0.13784972969917586,
+     "visibility": 0.9998653345122077
+    },
+    {
+     "crystallized": 0.88330078125,
+     "pt_residual": 0.31735977156296324,
+     "residual_mi": 0.12912690044712286,
+     "visibility": 0.9997639300040285
+    },
+    {
+     "crystallized": 0.876953125,
+     "pt_residual": 0.38716469974543033,
+     "residual_mi": 0.13883142282640049,
+     "visibility": 0.999777873405867
+    },
+    {
+     "crystallized": 0.87548828125,
+     "pt_residual": 0.3631544058409049,
+     "residual_mi": 0.1379145088650592,
+     "visibility": 0.9997194281446385
+    },
+    {
+     "crystallized": 0.87451171875,
+     "pt_residual": 0.36821399127909393,
+     "residual_mi": 0.15652095695028123,
+     "visibility": 0.9999594601374986
+    },
+    {
+     "crystallized": 0.90966796875,
+     "pt_residual": 0.31802324475521954,
+     "residual_mi": 0.13038700293526145,
+     "visibility": 0.999827432645179
+    },
+    {
+     "crystallized": 0.90185546875,
+     "pt_residual": 0.32861349465442874,
+     "residual_mi": 0.1080245600194518,
+     "visibility": 0.9998073045652809
+    },
+    {
+     "crystallized": 0.8955078125,
+     "pt_residual": 0.30964024521434663,
+     "residual_mi": 0.13344036420324698,
+     "visibility": 0.9994209171053583
+    },
+    {
+     "crystallized": 0.88232421875,
+     "pt_residual": 0.35658586061509184,
+     "residual_mi": 0.10735550473374712,
+     "visibility": 0.9987558083205956
+    },
+    {
+     "crystallized": 0.89306640625,
+     "pt_residual": 0.36258866734157325,
+     "residual_mi": 0.1497574788721895,
+     "visibility": 0.9998391157025557
+    },
+    {
+     "crystallized": 0.87939453125,
+     "pt_residual": 0.34588003941265333,
+     "residual_mi": 0.1298862488654354,
+     "visibility": 0.9997676336458766
+    },
+    {
+     "crystallized": 0.88916015625,
+     "pt_residual": 0.33491002250947355,
+     "residual_mi": 0.135915386294907,
+     "visibility": 0.9995268461070299
+    },
+    {
+     "crystallized": 0.88916015625,
+     "pt_residual": 0.3206564586866274,
+     "residual_mi": 0.15230169097441185,
+     "visibility": 0.9999004471705543
+    },
+    {
+     "crystallized": 0.89501953125,
+     "pt_residual": 0.30558372506702847,
+     "residual_mi": 0.12408934190698406,
+     "visibility": 0.9999421502518555
+    },
+    {
+     "crystallized": 0.8564453125,
+     "pt_residual": 0.34976608835358347,
+     "residual_mi": 0.19256789801503502,
+     "visibility": 0.9997456503740465
+    },
+    {
+     "crystallized": 0.904296875,
+     "pt_residual": 0.2737562305432816,
+     "residual_mi": 0.11238054353913716,
+     "visibility": 0.999846265289572
+    },
+    {
+     "crystallized": 0.87890625,
+     "pt_residual": 0.3437615916543128,
+     "residual_mi": 0.10998758860971485,
+     "visibility": 0.9994978765541047
+    },
+    {
+     "crystallized": 0.90625,
+     "pt_residual": 0.3312292512924225,
+     "residual_mi": 0.10209265291457575,
+     "visibility": 0.9995522506565516
+    },
+    {
+     "crystallized": 0.89501953125,
+     "pt_residual": 0.3433201919985035,
+     "residual_mi": 0.13264869745958285,
+     "visibility": 0.9997170678133228
+    },
+    {
+     "crystallized": 0.8798828125,
+     "pt_residual": 0.37279801215002617,
+     "residual_mi": 0.11923922581899087,
+     "visibility": 0.9992349653073933
+    },
+    {
+     "crystallized": 0.8828125,
+     "pt_residual": 0.37067005198298053,
+     "residual_mi": 0.1028408815988243,
+     "visibility": 0.9991491747206758
+    },
+    {
+     "crystallized": 0.8974609375,
+     "pt_residual": 0.34642344038600903,
+     "residual_mi": 0.12796834670482424,
+     "visibility": 0.9998206025345376
+    },
+    {
+     "crystallized": 0.90185546875,
+     "pt_residual": 0.3096466326345294,
+     "residual_mi": 0.11276770563165782,
+     "visibility": 0.9995524568811981
+    },
+    {
+     "crystallized": 0.88916015625,
+     "pt_residual": 0.35717769117787046,
+     "residual_mi": 0.11565922569459362,
+     "visibility": 0.999811056012282
+    },
+    {
+     "crystallized": 0.908203125,
+     "pt_residual": 0.30220610759773403,
+     "residual_mi": 0.1468256891098785,
+     "visibility": 0.9993395301734983
+    },
+    {
+     "crystallized": 0.87548828125,
+     "pt_residual": 0.353694533404175,
+     "residual_mi": 0.15867616267695328,
+     "visibility": 0.9998712508319296
+    },
+    {
+     "crystallized": 0.90478515625,
+     "pt_residual": 0.30513803657900224,
+     "residual_mi": 0.11232628226516282,
+     "visibility": 0.9992162389083973
+    },
+    {
+     "crystallized": 0.8798828125,
+     "pt_residual": 0.32949821893984926,
+     "residual_mi": 0.16149089500500538,
+     "visibility": 0.9998477613776621
+    },
+    {
+     "crystallized": 0.9150390625,
+     "pt_residual": 0.3203326211832752,
+     "residual_mi": 0.11337941314809097,
+     "visibility": 0.9997808246291598
+    },
+    {
+     "crystallized": 0.89990234375,
+     "pt_residual": 0.3631828917165524,
+     "residual_mi": 0.10933981115333767,
+     "visibility": 0.9998172140961432
+    },
+    {
+     "crystallized": 0.87158203125,
+     "pt_residual": 0.38233559629350405,
+     "residual_mi": 0.1266944433644269,
+     "visibility": 0.9997220798368425
+    },
+    {
+     "crystallized": 0.91259765625,
+     "pt_residual": 0.30150725329101413,
+     "residual_mi": 0.11187627036978028,
+     "visibility": 0.9998721019452431
+    },
+    {
+     "crystallized": 0.8837890625,
+     "pt_residual": 0.32384677157126174,
+     "residual_mi": 0.14257742088528177,
+     "visibility": 0.9999671363144216
+    },
+    {
+     "crystallized": 0.8818359375,
+     "pt_residual": 0.35590318357909034,
+     "residual_mi": 0.146780701164803,
+     "visibility": 0.999926745031993
+    },
+    {
+     "crystallized": 0.91796875,
+     "pt_residual": 0.2890450403120338,
+     "residual_mi": 0.09953030364261296,
+     "visibility": 0.9997749555300153
+    },
+    {
+     "crystallized": 0.89501953125,
+     "pt_residual": 0.3194074878793685,
+     "residual_mi": 0.11719851477307212,
+     "visibility": 0.9998636314212919
+    },
+    {
+     "crystallized": 0.892578125,
+     "pt_residual": 0.32601652288352034,
+     "residual_mi": 0.14976233696072513,
+     "visibility": 0.9998992330035903
+    },
+    {
+     "crystallized": 0.8876953125,
+     "pt_residual": 0.37325237250960586,
+     "residual_mi": 0.12087862993354885,
+     "visibility": 0.9994779806408984
+    },
+    {
+     "crystallized": 0.87548828125,
+     "pt_residual": 0.36833886617876055,
+     "residual_mi": 0.13979099217297603,
+     "visibility": 0.9991484505274109
+    },
+    {
+     "crystallized": 0.87646484375,
+     "pt_residual": 0.3792451303893607,
+     "residual_mi": 0.12675639351683599,
+     "visibility": 0.9996269455688682
+    },
+    {
+     "crystallized": 0.88818359375,
+     "pt_residual": 0.35337236639202313,
+     "residual_mi": 0.12039277223089069,
+     "visibility": 0.9989960050081125
+    },
+    {
+     "crystallized": 0.89404296875,
+     "pt_residual": 0.35303395231560364,
+     "residual_mi": 0.11038712524472306,
+     "visibility": 0.9997996265424824
+    },
+    {
+     "crystallized": 0.892578125,
+     "pt_residual": 0.3437187047646102,
+     "residual_mi": 0.11198982067923031,
+     "visibility": 0.9996279048943298
+    },
+    {
+     "crystallized": 0.91064453125,
+     "pt_residual": 0.30745163802796543,
+     "residual_mi": 0.10311353371959463,
+     "visibility": 0.9998845627287825
+    }
+   ]
+  },
+  "robustness": {
+   "uncoupled": [
+    {
+     "crystallized": 0.7529296875,
+     "pt_residual": 0.5327799106514345,
+     "residual_mi": 0.14454096351273615,
+     "visibility": 0.9993062243154388
+    },
+    {
+     "crystallized": 0.7509765625,
+     "pt_residual": 0.47524312312544376,
+     "residual_mi": 0.12458129156270664,
+     "visibility": 0.9987156070248532
+    },
+    {
+     "crystallized": 0.78662109375,
+     "pt_residual": 0.43724373523298443,
+     "residual_mi": 0.1686346847755216,
+     "visibility": 0.9998295586634254
+    },
+    {
+     "crystallized": 0.755859375,
+     "pt_residual": 0.5165563708233549,
+     "residual_mi": 0.1680881392309167,
+     "visibility": 0.9994953184705744
+    },
+    {
+     "crystallized": 0.7880859375,
+     "pt_residual": 0.477509412943596,
+     "residual_mi": 0.13653840699029526,
+     "visibility": 0.9958875637479754
+    },
+    {
+     "crystallized": 0.74462890625,
+     "pt_residual": 0.47945556038878784,
+     "residual_mi": 0.12122044158481056,
+     "visibility": 0.9944418036723139
+    },
+    {
+     "crystallized": 0.767578125,
+     "pt_residual": 0.5028674939606859,
+     "residual_mi": 0.19020015532203427,
+     "visibility": 0.9993226635780784
+    },
+    {
+     "crystallized": 0.74853515625,
+     "pt_residual": 0.4774401490069867,
+     "residual_mi": 0.16478060296552258,
+     "visibility": 0.9970752588822348
+    },
+    {
+     "crystallized": 0.7314453125,
+     "pt_residual": 0.48535975846096235,
+     "residual_mi": 0.13164499542503474,
+     "visibility": 0.997832596621544
+    },
+    {
+     "crystallized": 0.791015625,
+     "pt_residual": 0.4717815532661245,
+     "residual_mi": 0.15811808487350512,
+     "visibility": 0.9989778488081937
+    },
+    {
+     "crystallized": 0.74951171875,
+     "pt_residual": 0.47490288251024204,
+     "residual_mi": 0.13423573426335114,
+     "visibility": 0.9991545201424387
+    },
+    {
+     "crystallized": 0.7509765625,
+     "pt_residual": 0.5151983447037969,
+     "residual_mi": 0.1459894642512529,
+     "visibility": 0.9933982391369539
+    },
+    {
+     "crystallized": 0.77490234375,
+     "pt_residual": 0.4228032256468719,
+     "residual_mi": 0.12665508423586716,
+     "visibility": 0.9992196462379029
+    },
+    {
+     "crystallized": 0.7646484375,
+     "pt_residual": 0.5241506109418138,
+     "residual_mi": 0.17940645251080958,
+     "visibility": 0.9958729472172629
+    },
+    {
+     "crystallized": 0.76953125,
+     "pt_residual": 0.43429975937074,
+     "residual_mi": 0.13167787886348356,
+     "visibility": 0.9997981873007679
+    },
+    {
+     "crystallized": 0.75048828125,
+     "pt_residual": 0.4863277908301221,
+     "residual_mi": 0.13663522511241513,
+     "visibility": 0.9950419043806874
+    },
+    {
+     "crystallized": 0.763671875,
+     "pt_residual": 0.5168917428850409,
+     "residual_mi": 0.14826782109102207,
+     "visibility": 0.9976551491392492
+    },
+    {
+     "crystallized": 0.744140625,
+     "pt_residual": 0.5154474011581164,
+     "residual_mi": 0.1503463073160187,
+     "visibility": 0.9974712610201782
+    },
+    {
+     "crystallized": 0.7587890625,
+     "pt_residual": 0.46256863304599183,
+     "residual_mi": 0.14093190319372964,
+     "visibility": 0.9959851808735775
+    },
+    {
+     "crystallized": 0.771484375,
+     "pt_residual": 0.5176397954590906,
+     "residual_mi": 0.1568093249712884,
+     "visibility": 0.998716009008941
+    },
+    {
+     "crystallized": 0.7451171875,
+     "pt_residual": 0.5318561521809073,
+     "residual_mi": 0.14684596718642304,
+     "visibility": 0.9961355966857905
+    },
+    {
+     "crystallized": 0.76171875,
+     "pt_residual": 0.5268784443962027,
+     "residual_mi": 0.12233925052668637,
+     "visibility": 0.9952447882931929
+    },
+    {
+     "crystallized": 0.77490234375,
+     "pt_residual": 0.42896125542255303,
+     "residual_mi": 0.1647477641355899,
+     "visibility": 0.9983980236061837
+    },
+    {
+     "crystallized": 0.76953125,
+     "pt_residual": 0.4800382061586704,
+     "residual_mi": 0.13689558715834718,
+     "visibility": 0.9961929806162573
+    },
+    {
+     "crystallized": 0.77490234375,
+     "pt_residual": 0.5252947607424974,
+     "residual_mi": 0.14863715159702798,
+     "visibility": 0.9998845503096161
+    },
+    {
+     "crystallized": 0.7763671875,
+     "pt_residual": 0.5217152292545206,
+     "residual_mi": 0.17618127771409056,
+     "visibility": 0.9965251501973325
+    },
+    {
+     "crystallized": 0.76123046875,
+     "pt_residual": 0.5109187702425529,
+     "residual_mi": 0.13780441005147157,
+     "visibility": 0.9962816318880494
+    },
+    {
+     "crystallized": 0.76123046875,
+     "pt_residual": 0.44814383655214185,
+     "residual_mi": 0.15927662223170783,
+     "visibility": 0.9989555231588051
+    },
+    {
+     "crystallized": 0.76904296875,
+     "pt_residual": 0.4772291259821104,
+     "residual_mi": 0.1353882534324881,
+     "visibility": 0.99767725764248
+    },
+    {
+     "crystallized": 0.7763671875,
+     "pt_residual": 0.4918685720973889,
+     "residual_mi": 0.13702582380103298,
+     "visibility": 0.9995557201091346
+    },
+    {
+     "crystallized": 0.7841796875,
+     "pt_residual": 0.4891908708534022,
+     "residual_mi": 0.1696647951778806,
+     "visibility": 0.9971739918941356
+    },
+    {
+     "crystallized": 0.75927734375,
+     "pt_residual": 0.46373373774132115,
+     "residual_mi": 0.13171249444281602,
+     "visibility": 0.9879435867939356
+    },
+    {
+     "crystallized": 0.77490234375,
+     "pt_residual": 0.4433732195075665,
+     "residual_mi": 0.17512075917634704,
+     "visibility": 0.9968430790967467
+    },
+    {
+     "crystallized": 0.72314453125,
+     "pt_residual": 0.4776811727392067,
+     "residual_mi": 0.11759007371496662,
+     "visibility": 0.9889738937898878
+    },
+    {
+     "crystallized": 0.7666015625,
+     "pt_residual": 0.5196006025601166,
+     "residual_mi": 0.1710592466032587,
+     "visibility": 0.9968294973500557
+    },
+    {
+     "crystallized": 0.7685546875,
+     "pt_residual": 0.42026595025920094,
+     "residual_mi": 0.18339338994486262,
+     "visibility": 0.9990487745390659
+    },
+    {
+     "crystallized": 0.76416015625,
+     "pt_residual": 0.5835303935271248,
+     "residual_mi": 0.1272488083375878,
+     "visibility": 0.9973301468821317
+    },
+    {
+     "crystallized": 0.76318359375,
+     "pt_residual": 0.49136254770532883,
+     "residual_mi": 0.13101532567974933,
+     "visibility": 0.9973112196059428
+    },
+    {
+     "crystallized": 0.767578125,
+     "pt_residual": 0.49930515119416574,
+     "residual_mi": 0.11391645526764209,
+     "visibility": 0.9986851751970615
+    },
+    {
+     "crystallized": 0.74072265625,
+     "pt_residual": 0.46695522022906094,
+     "residual_mi": 0.16638340931523066,
+     "visibility": 0.9799035929572584
+    },
+    {
+     "crystallized": 0.74609375,
+     "pt_residual": 0.5102192075188806,
+     "residual_mi": 0.1245030802247673,
+     "visibility": 0.9944890013116588
+    },
+    {
+     "crystallized": 0.75341796875,
+     "pt_residual": 0.5047179623236759,
+     "residual_mi": 0.13753309305825792,
+     "visibility": 0.9989989282667051
+    },
+    {
+     "crystallized": 0.7734375,
+     "pt_residual": 0.44917306650165606,
+     "residual_mi": 0.14702604136727163,
+     "visibility": 0.9996952327173149
+    },
+    {
+     "crystallized": 0.75732421875,
+     "pt_residual": 0.4954129931236239,
+     "residual_mi": 0.12153192945230012,
+     "visibility": 0.9962403373647021
+    },
+    {
+     "crystallized": 0.76708984375,
+     "pt_residual": 0.46924988505244614,
+     "residual_mi": 0.15649937568614103,
+     "visibility": 0.9960872105274883
+    },
+    {
+     "crystallized": 0.7783203125,
+     "pt_residual": 0.49692661136946514,
+     "residual_mi": 0.15070703939068442,
+     "visibility": 0.9974832585783969
+    },
+    {
+     "crystallized": 0.76904296875,
+     "pt_residual": 0.4767305588596109,
+     "residual_mi": 0.10342173831003015,
+     "visibility": 0.9924977538390434
+    },
+    {
+     "crystallized": 0.76513671875,
+     "pt_residual": 0.4661116742484415,
+     "residual_mi": 0.15425044500030777,
+     "visibility": 0.9982980623638518
+    },
+    {
+     "crystallized": 0.771484375,
+     "pt_residual": 0.4431664770559293,
+     "residual_mi": 0.1559729739093267,
+     "visibility": 0.9951685284145153
+    },
+    {
+     "crystallized": 0.77197265625,
+     "pt_residual": 0.4261506326727994,
+     "residual_mi": 0.16826238348968336,
+     "visibility": 0.9991287675278896
+    },
+    {
+     "crystallized": 0.76904296875,
+     "pt_residual": 0.43940913810152626,
+     "residual_mi": 0.10818484209187441,
+     "visibility": 0.9961684064360838
+    },
+    {
+     "crystallized": 0.767578125,
+     "pt_residual": 0.5296451232216925,
+     "residual_mi": 0.12938215765135352,
+     "visibility": 0.9974114486085701
+    },
+    {
+     "crystallized": 0.76513671875,
+     "pt_residual": 0.46084525516128616,
+     "residual_mi": 0.1587030518222031,
+     "visibility": 0.9983033982698726
+    },
+    {
+     "crystallized": 0.7294921875,
+     "pt_residual": 0.4946775184397393,
+     "residual_mi": 0.1183197948279096,
+     "visibility": 0.9958473335563871
+    },
+    {
+     "crystallized": 0.76953125,
+     "pt_residual": 0.5227334930082493,
+     "residual_mi": 0.14717599473682427,
+     "visibility": 0.9972647628371017
+    },
+    {
+     "crystallized": 0.7607421875,
+     "pt_residual": 0.48247477582145387,
+     "residual_mi": 0.15384026696235473,
+     "visibility": 0.9988254284574118
+    },
+    {
+     "crystallized": 0.74609375,
+     "pt_residual": 0.5246963592457482,
+     "residual_mi": 0.11306319390749948,
+     "visibility": 0.9963445490503574
+    },
+    {
+     "crystallized": 0.76513671875,
+     "pt_residual": 0.5367482790185105,
+     "residual_mi": 0.158763643426685,
+     "visibility": 0.9986653727300698
+    },
+    {
+     "crystallized": 0.7841796875,
+     "pt_residual": 0.4380646541752962,
+     "residual_mi": 0.1540342994470005,
+     "visibility": 0.9990289778864467
+    },
+    {
+     "crystallized": 0.759765625,
+     "pt_residual": 0.5116053154202245,
+     "residual_mi": 0.1419588709644132,
+     "visibility": 0.9986946962379901
+    },
+    {
+     "crystallized": 0.77001953125,
+     "pt_residual": 0.49785679210074985,
+     "residual_mi": 0.1144728469900243,
+     "visibility": 0.9951818677086538
+    },
+    {
+     "crystallized": 0.75244140625,
+     "pt_residual": 0.49504399916898023,
+     "residual_mi": 0.1932363628198729,
+     "visibility": 0.9970833480608787
+    },
+    {
+     "crystallized": 0.75927734375,
+     "pt_residual": 0.501608831258084,
+     "residual_mi": 0.13578689452229642,
+     "visibility": 0.9972892727508738
+    },
+    {
+     "crystallized": 0.76318359375,
+     "pt_residual": 0.4469192928970734,
+     "residual_mi": 0.1843249060230916,
+     "visibility": 0.9993779823655754
+    },
+    {
+     "crystallized": 0.7939453125,
+     "pt_residual": 0.4398182224815142,
+     "residual_mi": 0.15697500177321047,
+     "visibility": 0.9983337669370604
+    },
+    {
+     "crystallized": 0.765625,
+     "pt_residual": 0.5215202357615513,
+     "residual_mi": 0.14240930468485294,
+     "visibility": 0.998562116982991
+    },
+    {
+     "crystallized": 0.77197265625,
+     "pt_residual": 0.4872223424481327,
+     "residual_mi": 0.12449850194293981,
+     "visibility": 0.9974869950436304
+    },
+    {
+     "crystallized": 0.763671875,
+     "pt_residual": 0.48843404744125873,
+     "residual_mi": 0.1506447102927165,
+     "visibility": 0.9968557920507944
+    },
+    {
+     "crystallized": 0.76416015625,
+     "pt_residual": 0.5167139891795618,
+     "residual_mi": 0.15166594709294623,
+     "visibility": 0.9972195250405634
+    },
+    {
+     "crystallized": 0.79638671875,
+     "pt_residual": 0.45513699356211335,
+     "residual_mi": 0.17825169777364439,
+     "visibility": 0.9995678312870081
+    },
+    {
+     "crystallized": 0.7548828125,
+     "pt_residual": 0.463712401423639,
+     "residual_mi": 0.1289772113694099,
+     "visibility": 0.9992554569343493
+    },
+    {
+     "crystallized": 0.77783203125,
+     "pt_residual": 0.512818146205199,
+     "residual_mi": 0.1691305600486067,
+     "visibility": 0.9963750341012162
+    },
+    {
+     "crystallized": 0.7373046875,
+     "pt_residual": 0.465767588134361,
+     "residual_mi": 0.1518116467639301,
+     "visibility": 0.9926473155646642
+    },
+    {
+     "crystallized": 0.75048828125,
+     "pt_residual": 0.5233175140986719,
+     "residual_mi": 0.18434727574740192,
+     "visibility": 0.9977871618662968
+    },
+    {
+     "crystallized": 0.78515625,
+     "pt_residual": 0.387125860735651,
+     "residual_mi": 0.12629185905111243,
+     "visibility": 0.9942271656401743
+    },
+    {
+     "crystallized": 0.7880859375,
+     "pt_residual": 0.4623967172410276,
+     "residual_mi": 0.17070414616587695,
+     "visibility": 0.9994219252464942
+    },
+    {
+     "crystallized": 0.7587890625,
+     "pt_residual": 0.4718045178553291,
+     "residual_mi": 0.1576918361409327,
+     "visibility": 0.9992227876816291
+    },
+    {
+     "crystallized": 0.76513671875,
+     "pt_residual": 0.48670131678042516,
+     "residual_mi": 0.11783458465279634,
+     "visibility": 0.9971189105050919
+    },
+    {
+     "crystallized": 0.74462890625,
+     "pt_residual": 0.5227758228288439,
+     "residual_mi": 0.191695520063622,
+     "visibility": 0.9976425139752233
+    },
+    {
+     "crystallized": 0.78662109375,
+     "pt_residual": 0.47400593367875465,
+     "residual_mi": 0.10419703750092736,
+     "visibility": 0.9971588339053843
+    },
+    {
+     "crystallized": 0.7412109375,
+     "pt_residual": 0.48542754316395537,
+     "residual_mi": 0.11647757881909704,
+     "visibility": 0.9965753482903372
+    },
+    {
+     "crystallized": 0.75732421875,
+     "pt_residual": 0.5077833772448529,
+     "residual_mi": 0.15632168985599604,
+     "visibility": 0.9952591005276906
+    },
+    {
+     "crystallized": 0.7802734375,
+     "pt_residual": 0.47774582085736245,
+     "residual_mi": 0.12873474040557906,
+     "visibility": 0.9975879762195986
+    },
+    {
+     "crystallized": 0.78125,
+     "pt_residual": 0.4649390349012501,
+     "residual_mi": 0.1438451638592597,
+     "visibility": 0.9957456551719293
+    },
+    {
+     "crystallized": 0.7666015625,
+     "pt_residual": 0.524582412244064,
+     "residual_mi": 0.1400592238383339,
+     "visibility": 0.9991104886802922
+    },
+    {
+     "crystallized": 0.7607421875,
+     "pt_residual": 0.4736353900799323,
+     "residual_mi": 0.12451692865134163,
+     "visibility": 0.9982312416187755
+    },
+    {
+     "crystallized": 0.75634765625,
+     "pt_residual": 0.5009610990392184,
+     "residual_mi": 0.13838134190861343,
+     "visibility": 0.9963502442426386
+    },
+    {
+     "crystallized": 0.7734375,
+     "pt_residual": 0.497641521740107,
+     "residual_mi": 0.14768916186306072,
+     "visibility": 0.9995383362984586
+    },
+    {
+     "crystallized": 0.74267578125,
+     "pt_residual": 0.5082359721532079,
+     "residual_mi": 0.14936167157283722,
+     "visibility": 0.9981845844002687
+    },
+    {
+     "crystallized": 0.76220703125,
+     "pt_residual": 0.4802330135847207,
+     "residual_mi": 0.10469240831002674,
+     "visibility": 0.9935916717141954
+    },
+    {
+     "crystallized": 0.76123046875,
+     "pt_residual": 0.49088153229201525,
+     "residual_mi": 0.1273689981002923,
+     "visibility": 0.9979530310726115
+    },
+    {
+     "crystallized": 0.72900390625,
+     "pt_residual": 0.5233261039749912,
+     "residual_mi": 0.15231206417942542,
+     "visibility": 0.9985190374764931
+    },
+    {
+     "crystallized": 0.76806640625,
+     "pt_residual": 0.5335799601007472,
+     "residual_mi": 0.14748122137471176,
+     "visibility": 0.9984505378577887
+    },
+    {
+     "crystallized": 0.75048828125,
+     "pt_residual": 0.5277231081814385,
+     "residual_mi": 0.13013379056117635,
+     "visibility": 0.9973737584346016
+    },
+    {
+     "crystallized": 0.74267578125,
+     "pt_residual": 0.48153682137777737,
+     "residual_mi": 0.13443825018767172,
+     "visibility": 0.9943552134048149
+    },
+    {
+     "crystallized": 0.77734375,
+     "pt_residual": 0.5169427157524678,
+     "residual_mi": 0.14407285058893968,
+     "visibility": 0.995951789920697
+    }
+   ],
+   "open": [
+    {
+     "crystallized": 0.47607421875,
+     "pt_residual": 0.7325342885129356,
+     "residual_mi": 0.3632293906262278,
+     "visibility": 0.5891313025991026
+    },
+    {
+     "crystallized": 0.56884765625,
+     "pt_residual": 0.6999738643472846,
+     "residual_mi": 0.3173166500459272,
+     "visibility": 0.8398619514261861
+    },
+    {
+     "crystallized": 0.55859375,
+     "pt_residual": 0.6443974177552803,
+     "residual_mi": 0.3991376158461479,
+     "visibility": 0.943414480553607
+    },
+    {
+     "crystallized": 0.51708984375,
+     "pt_residual": 0.697617306472905,
+     "residual_mi": 0.32140730188793054,
+     "visibility": 0.9660677532532042
+    },
+    {
+     "crystallized": 0.4482421875,
+     "pt_residual": 0.659489685893426,
+     "residual_mi": 0.3677245335808263,
+     "visibility": 0.8524396129879035
+    },
+    {
+     "crystallized": 0.423828125,
+     "pt_residual": 0.6402326442778993,
+     "residual_mi": 0.3247903153635595,
+     "visibility": 0.10502890232948278
+    },
+    {
+     "crystallized": 0.4755859375,
+     "pt_residual": 0.722934269562008,
+     "residual_mi": 0.3406682818723186,
+     "visibility": 0.9933507400329182
+    },
+    {
+     "crystallized": 0.419921875,
+     "pt_residual": 0.718362911858765,
+     "residual_mi": 0.33818491648156335,
+     "visibility": 0.9554403296681557
+    },
+    {
+     "crystallized": 0.49560546875,
+     "pt_residual": 0.7331033395665005,
+     "residual_mi": 0.3677319783144004,
+     "visibility": 0.48697524730446806
+    },
+    {
+     "crystallized": 0.41015625,
+     "pt_residual": 0.6233187999843808,
+     "residual_mi": 0.3685641241506738,
+     "visibility": 0.11977352412433474
+    },
+    {
+     "crystallized": 0.4296875,
+     "pt_residual": 0.7474884359803097,
+     "residual_mi": 0.3210237057774223,
+     "visibility": 0.05135159697538868
+    },
+    {
+     "crystallized": 0.33984375,
+     "pt_residual": 0.6806426823344202,
+     "residual_mi": 0.3433116131784404,
+     "visibility": 0.9802795826390136
+    },
+    {
+     "crystallized": 0.47998046875,
+     "pt_residual": 0.620799065622978,
+     "residual_mi": 0.392003722783012,
+     "visibility": 0.9833030962639463
+    },
+    {
+     "crystallized": 0.4638671875,
+     "pt_residual": 0.7410686257833816,
+     "residual_mi": 0.39023616519473975,
+     "visibility": 0.8288285192870596
+    },
+    {
+     "crystallized": 0.5126953125,
+     "pt_residual": 0.7162260372337012,
+     "residual_mi": 0.284014404322796,
+     "visibility": 0.9828967399754277
+    },
+    {
+     "crystallized": 0.416015625,
+     "pt_residual": 0.6896660599994491,
+     "residual_mi": 0.33823961533799113,
+     "visibility": 0.4423267669933699
+    },
+    {
+     "crystallized": 0.34716796875,
+     "pt_residual": 0.6289736674898265,
+     "residual_mi": 0.36403012787465266,
+     "visibility": 0.8910169754907551
+    },
+    {
+     "crystallized": 0.54150390625,
+     "pt_residual": 0.7318887746518487,
+     "residual_mi": 0.3348639530701944,
+     "visibility": 0.9949560074216375
+    },
+    {
+     "crystallized": 0.4931640625,
+     "pt_residual": 0.7674805436339629,
+     "residual_mi": 0.3309687254921953,
+     "visibility": 0.7444826267080317
+    },
+    {
+     "crystallized": 0.5048828125,
+     "pt_residual": 0.7536414006312239,
+     "residual_mi": 0.2666663051012032,
+     "visibility": 0.7636413976467404
+    },
+    {
+     "crystallized": 0.51513671875,
+     "pt_residual": 0.689453929694923,
+     "residual_mi": 0.33289357682746895,
+     "visibility": 0.9763819835011688
+    },
+    {
+     "crystallized": 0.44677734375,
+     "pt_residual": 0.6272398408583404,
+     "residual_mi": 0.3470335669993214,
+     "visibility": 0.3839956712249848
+    },
+    {
+     "crystallized": 0.53857421875,
+     "pt_residual": 0.7062575098231687,
+     "residual_mi": 0.35427865717593243,
+     "visibility": 0.9425646429419153
+    },
+    {
+     "crystallized": 0.42041015625,
+     "pt_residual": 0.6910152093017168,
+     "residual_mi": 0.34237937190359974,
+     "visibility": 0.12596536805851888
+    },
+    {
+     "crystallized": 0.4453125,
+     "pt_residual": 0.6792386252241303,
+     "residual_mi": 0.37293331745061015,
+     "visibility": 0.77169140179537
+    },
+    {
+     "crystallized": 0.43701171875,
+     "pt_residual": 0.7007590713370131,
+     "residual_mi": 0.34150427039359804,
+     "visibility": 0.9851696350977138
+    },
+    {
+     "crystallized": 0.40869140625,
+     "pt_residual": 0.6099837941452655,
+     "residual_mi": 0.3678514763119103,
+     "visibility": 0.764592358721547
+    },
+    {
+     "crystallized": 0.46875,
+     "pt_residual": 0.6893609876482593,
+     "residual_mi": 0.36375810747361736,
+     "visibility": 0.7885828459013522
+    },
+    {
+     "crystallized": 0.47021484375,
+     "pt_residual": 0.7060708696262437,
+     "residual_mi": 0.36641065716518456,
+     "visibility": 0.9665875994125801
+    },
+    {
+     "crystallized": 0.44384765625,
+     "pt_residual": 0.7538628991364875,
+     "residual_mi": 0.3385948196845682,
+     "visibility": 0.1754825342896
+    },
+    {
+     "crystallized": 0.4697265625,
+     "pt_residual": 0.6297142042625418,
+     "residual_mi": 0.4310031329789201,
+     "visibility": 0.5017130244146393
+    },
+    {
+     "crystallized": 0.5615234375,
+     "pt_residual": 0.6965090891467232,
+     "residual_mi": 0.3355467946436687,
+     "visibility": 0.9865958940605074
+    },
+    {
+     "crystallized": 0.4775390625,
+     "pt_residual": 0.708466855672459,
+     "residual_mi": 0.37426977952165713,
+     "visibility": 0.6464807646620653
+    },
+    {
+     "crystallized": 0.41064453125,
+     "pt_residual": 0.6469700981385238,
+     "residual_mi": 0.32050965758966593,
+     "visibility": 0.9872032040474544
+    },
+    {
+     "crystallized": 0.47607421875,
+     "pt_residual": 0.7472341593865647,
+     "residual_mi": 0.3231887256364265,
+     "visibility": 0.680877683895318
+    },
+    {
+     "crystallized": 0.44775390625,
+     "pt_residual": 0.7001353753117598,
+     "residual_mi": 0.3968111476229536,
+     "visibility": 0.11080605332939374
+    },
+    {
+     "crystallized": 0.48828125,
+     "pt_residual": 0.6057439641560376,
+     "residual_mi": 0.3757369707083036,
+     "visibility": 0.493671617309447
+    },
+    {
+     "crystallized": 0.51953125,
+     "pt_residual": 0.7134421443745802,
+     "residual_mi": 0.3309317365209602,
+     "visibility": 0.9939686953493142
+    },
+    {
+     "crystallized": 0.453125,
+     "pt_residual": 0.7027521586296824,
+     "residual_mi": 0.3698476612109549,
+     "visibility": 0.889206808680334
+    },
+    {
+     "crystallized": 0.50341796875,
+     "pt_residual": 0.7650266752229633,
+     "residual_mi": 0.35388642956455446,
+     "visibility": 0.9148458722203018
+    },
+    {
+     "crystallized": 0.4580078125,
+     "pt_residual": 0.6436017558000099,
+     "residual_mi": 0.3725881860109221,
+     "visibility": 0.44789726927551193
+    },
+    {
+     "crystallized": 0.5107421875,
+     "pt_residual": 0.6819603445095526,
+     "residual_mi": 0.3662952744412715,
+     "visibility": 0.960167424119728
+    },
+    {
+     "crystallized": 0.45263671875,
+     "pt_residual": 0.6327368598697634,
+     "residual_mi": 0.38533211852947064,
+     "visibility": 0.268977895214532
+    },
+    {
+     "crystallized": 0.396484375,
+     "pt_residual": 0.6937080595677759,
+     "residual_mi": 0.36805824701459194,
+     "visibility": 0.982447158718861
+    },
+    {
+     "crystallized": 0.44775390625,
+     "pt_residual": 0.6824822361097007,
+     "residual_mi": 0.3594620458231446,
+     "visibility": 0.14439212775031204
+    },
+    {
+     "crystallized": 0.35009765625,
+     "pt_residual": 0.6726131988779053,
+     "residual_mi": 0.32774384230810677,
+     "visibility": 0.9763110428530803
+    },
+    {
+     "crystallized": 0.51611328125,
+     "pt_residual": 0.675796688026229,
+     "residual_mi": 0.30510603940311715,
+     "visibility": 0.9540307965800805
+    },
+    {
+     "crystallized": 0.61181640625,
+     "pt_residual": 0.7136047491390471,
+     "residual_mi": 0.25386496869445146,
+     "visibility": 0.9205916253855077
+    },
+    {
+     "crystallized": 0.48291015625,
+     "pt_residual": 0.6442404039898973,
+     "residual_mi": 0.3182708480517879,
+     "visibility": 0.5474802993362529
+    },
+    {
+     "crystallized": 0.43115234375,
+     "pt_residual": 0.7265389288366402,
+     "residual_mi": 0.34801024892571647,
+     "visibility": 0.5866494099862811
+    },
+    {
+     "crystallized": 0.48583984375,
+     "pt_residual": 0.670471789558163,
+     "residual_mi": 0.46295303471379584,
+     "visibility": 0.6423962199486791
+    },
+    {
+     "crystallized": 0.541015625,
+     "pt_residual": 0.7551617505521754,
+     "residual_mi": 0.31241716067955466,
+     "visibility": 0.8642309340255413
+    },
+    {
+     "crystallized": 0.52392578125,
+     "pt_residual": 0.772316686094269,
+     "residual_mi": 0.39224125093071627,
+     "visibility": 0.95517985837184
+    },
+    {
+     "crystallized": 0.5048828125,
+     "pt_residual": 0.7004160725187225,
+     "residual_mi": 0.31787341255682844,
+     "visibility": 0.9840104078827518
+    },
+    {
+     "crystallized": 0.41015625,
+     "pt_residual": 0.593653962414673,
+     "residual_mi": 0.3793783346057052,
+     "visibility": 0.7405007496593369
+    },
+    {
+     "crystallized": 0.5517578125,
+     "pt_residual": 0.6483062901920776,
+     "residual_mi": 0.35026895129469643,
+     "visibility": 0.95207867012057
+    },
+    {
+     "crystallized": 0.4375,
+     "pt_residual": 0.6920551068755897,
+     "residual_mi": 0.34413007636347115,
+     "visibility": 0.07566477951814166
+    },
+    {
+     "crystallized": 0.42822265625,
+     "pt_residual": 0.7840168303115382,
+     "residual_mi": 0.35396540684156536,
+     "visibility": 0.13318600623117408
+    },
+    {
+     "crystallized": 0.4287109375,
+     "pt_residual": 0.7453938064912518,
+     "residual_mi": 0.37360360685544713,
+     "visibility": 0.14644191924360925
+    },
+    {
+     "crystallized": 0.505859375,
+     "pt_residual": 0.6126829976709282,
+     "residual_mi": 0.351488016148134,
+     "visibility": 0.863838856939658
+    },
+    {
+     "crystallized": 0.45703125,
+     "pt_residual": 0.680491707183461,
+     "residual_mi": 0.38680177484032496,
+     "visibility": 0.05245369734786559
+    },
+    {
+     "crystallized": 0.5458984375,
+     "pt_residual": 0.6987347569026496,
+     "residual_mi": 0.30077565497273,
+     "visibility": 0.9819613021321051
+    },
+    {
+     "crystallized": 0.39013671875,
+     "pt_residual": 0.6834585274467555,
+     "residual_mi": 0.3707013139057915,
+     "visibility": 0.6420540476239908
+    },
+    {
+     "crystallized": 0.54638671875,
+     "pt_residual": 0.7153803995033845,
+     "residual_mi": 0.3928177268522519,
+     "visibility": 0.98885288288832
+    },
+    {
+     "crystallized": 0.51904296875,
+     "pt_residual": 0.6842621421892436,
+     "residual_mi": 0.347169193767985,
+     "visibility": 0.8835198301343234
+    },
+    {
+     "crystallized": 0.42822265625,
+     "pt_residual": 0.7320889258915654,
+     "residual_mi": 0.3524357612183517,
+     "visibility": 0.2037341288191959
+    },
+    {
+     "crystallized": 0.41552734375,
+     "pt_residual": 0.6271539408909265,
+     "residual_mi": 0.3920657202969276,
+     "visibility": 0.7553730793529543
+    },
+    {
+     "crystallized": 0.42138671875,
+     "pt_residual": 0.7185391870972822,
+     "residual_mi": 0.31394867650779634,
+     "visibility": 0.9142342905802344
+    },
+    {
+     "crystallized": 0.51708984375,
+     "pt_residual": 0.6324156622476245,
+     "residual_mi": 0.3661301665742706,
+     "visibility": 0.9888522251545271
+    },
+    {
+     "crystallized": 0.51025390625,
+     "pt_residual": 0.7347684618349473,
+     "residual_mi": 0.3896222111228149,
+     "visibility": 0.9910905358560803
+    },
+    {
+     "crystallized": 0.49169921875,
+     "pt_residual": 0.6280875440315692,
+     "residual_mi": 0.3348458582739186,
+     "visibility": 0.6518571397053095
+    },
+    {
+     "crystallized": 0.490234375,
+     "pt_residual": 0.6905796412879893,
+     "residual_mi": 0.30393940933505786,
+     "visibility": 0.9937206834657851
+    },
+    {
+     "crystallized": 0.35009765625,
+     "pt_residual": 0.6302334867260928,
+     "residual_mi": 0.3750999002038233,
+     "visibility": 0.9845258324358492
+    },
+    {
+     "crystallized": 0.54736328125,
+     "pt_residual": 0.5765850896561947,
+     "residual_mi": 0.3288470102651011,
+     "visibility": 0.9205147447315394
+    },
+    {
+     "crystallized": 0.4033203125,
+     "pt_residual": 0.6677083201575492,
+     "residual_mi": 0.3305516387096941,
+     "visibility": 0.9312375642521608
+    },
+    {
+     "crystallized": 0.412109375,
+     "pt_residual": 0.7122766459966339,
+     "residual_mi": 0.3513823661346207,
+     "visibility": 0.9148520379024584
+    },
+    {
+     "crystallized": 0.45947265625,
+     "pt_residual": 0.6352855716618988,
+     "residual_mi": 0.3631612076033686,
+     "visibility": 0.1172293948264499
+    },
+    {
+     "crystallized": 0.4453125,
+     "pt_residual": 0.6418793664764342,
+     "residual_mi": 0.3458788016633266,
+     "visibility": 0.9487822809769026
+    },
+    {
+     "crystallized": 0.46142578125,
+     "pt_residual": 0.6725539602552348,
+     "residual_mi": 0.38958677401403036,
+     "visibility": 0.467077863728234
+    },
+    {
+     "crystallized": 0.4560546875,
+     "pt_residual": 0.7332908698582858,
+     "residual_mi": 0.3299377447750717,
+     "visibility": 0.8570512990961158
+    },
+    {
+     "crystallized": 0.4638671875,
+     "pt_residual": 0.646949723876048,
+     "residual_mi": 0.39820791641310055,
+     "visibility": 0.16287624302625575
+    },
+    {
+     "crystallized": 0.39990234375,
+     "pt_residual": 0.6559929043002429,
+     "residual_mi": 0.3306774937216181,
+     "visibility": 0.9594301631784877
+    },
+    {
+     "crystallized": 0.4404296875,
+     "pt_residual": 0.6812980020219662,
+     "residual_mi": 0.40599977480252813,
+     "visibility": 0.21251285367427802
+    },
+    {
+     "crystallized": 0.57177734375,
+     "pt_residual": 0.808817038865701,
+     "residual_mi": 0.3793303228505,
+     "visibility": 0.959135525492981
+    },
+    {
+     "crystallized": 0.5654296875,
+     "pt_residual": 0.6952377585009915,
+     "residual_mi": 0.308783451551888,
+     "visibility": 0.7909117092879214
+    },
+    {
+     "crystallized": 0.4716796875,
+     "pt_residual": 0.741872930974927,
+     "residual_mi": 0.29159449536261234,
+     "visibility": 0.4841485752424162
+    },
+    {
+     "crystallized": 0.47021484375,
+     "pt_residual": 0.6504270696820771,
+     "residual_mi": 0.35723445177174257,
+     "visibility": 0.32778614980794246
+    },
+    {
+     "crystallized": 0.40283203125,
+     "pt_residual": 0.687415788142244,
+     "residual_mi": 0.34452768517275917,
+     "visibility": 0.6520807904466881
+    },
+    {
+     "crystallized": 0.478515625,
+     "pt_residual": 0.707233114135188,
+     "residual_mi": 0.3285318687574929,
+     "visibility": 0.8868997740312689
+    },
+    {
+     "crystallized": 0.462890625,
+     "pt_residual": 0.6868580846107373,
+     "residual_mi": 0.36569820950670007,
+     "visibility": 0.5383811096724099
+    },
+    {
+     "crystallized": 0.45947265625,
+     "pt_residual": 0.6349735031665322,
+     "residual_mi": 0.3299722433603159,
+     "visibility": 0.8704713803682511
+    },
+    {
+     "crystallized": 0.40478515625,
+     "pt_residual": 0.6433634384153228,
+     "residual_mi": 0.3623163859792959,
+     "visibility": 0.5752691400512576
+    },
+    {
+     "crystallized": 0.50927734375,
+     "pt_residual": 0.6758868269265947,
+     "residual_mi": 0.34047118641143076,
+     "visibility": 0.9761506752767279
+    },
+    {
+     "crystallized": 0.46435546875,
+     "pt_residual": 0.6952495631881319,
+     "residual_mi": 0.3377232433173509,
+     "visibility": 0.7413311873348749
+    },
+    {
+     "crystallized": 0.42626953125,
+     "pt_residual": 0.6228858427921504,
+     "residual_mi": 0.36858964689157486,
+     "visibility": 0.1853112431699786
+    },
+    {
+     "crystallized": 0.4599609375,
+     "pt_residual": 0.6851603992755027,
+     "residual_mi": 0.32779234596556517,
+     "visibility": 0.7230667822880077
+    }
+   ],
+   "gated": [
+    {
+     "crystallized": 0.88623046875,
+     "pt_residual": 0.34884828732779405,
+     "residual_mi": 0.12049985509286266,
+     "visibility": 0.9994124183469592
+    },
+    {
+     "crystallized": 0.8896484375,
+     "pt_residual": 0.3309252481779085,
+     "residual_mi": 0.11530847625819111,
+     "visibility": 0.9998748065643728
+    },
+    {
+     "crystallized": 0.9033203125,
+     "pt_residual": 0.2997728853163118,
+     "residual_mi": 0.13375913320589689,
+     "visibility": 0.9999680282778587
+    },
+    {
+     "crystallized": 0.89404296875,
+     "pt_residual": 0.3651028471095127,
+     "residual_mi": 0.12265556715984492,
+     "visibility": 0.9995745371660316
+    },
+    {
+     "crystallized": 0.9072265625,
+     "pt_residual": 0.2632175612968922,
+     "residual_mi": 0.14683272591179555,
+     "visibility": 0.9996041988627955
+    },
+    {
+     "crystallized": 0.88427734375,
+     "pt_residual": 0.397996215849842,
+     "residual_mi": 0.10191875486306977,
+     "visibility": 0.9996354912818204
+    },
+    {
+     "crystallized": 0.88037109375,
+     "pt_residual": 0.3634235246344586,
+     "residual_mi": 0.13879111002972447,
+     "visibility": 0.9997084873132901
+    },
+    {
+     "crystallized": 0.89697265625,
+     "pt_residual": 0.33955655184940253,
+     "residual_mi": 0.16035687579641525,
+     "visibility": 0.9998961507222768
+    },
+    {
+     "crystallized": 0.8896484375,
+     "pt_residual": 0.3308796268885282,
+     "residual_mi": 0.12455526134529597,
+     "visibility": 0.9997639446015429
+    },
+    {
+     "crystallized": 0.88427734375,
+     "pt_residual": 0.34407758324901483,
+     "residual_mi": 0.14495538915695097,
+     "visibility": 0.9998273447028662
+    },
+    {
+     "crystallized": 0.8916015625,
+     "pt_residual": 0.3375637480481811,
+     "residual_mi": 0.1219742559594701,
+     "visibility": 0.9998192569081418
+    },
+    {
+     "crystallized": 0.89697265625,
+     "pt_residual": 0.2975011718313561,
+     "residual_mi": 0.1449706039470571,
+     "visibility": 0.9995673292147541
+    },
+    {
+     "crystallized": 0.884765625,
+     "pt_residual": 0.3265659487746443,
+     "residual_mi": 0.1055729313488889,
+     "visibility": 0.9998315916263962
+    },
+    {
+     "crystallized": 0.89013671875,
+     "pt_residual": 0.3583646714995756,
+     "residual_mi": 0.15558825461065917,
+     "visibility": 0.9995589928422001
+    },
+    {
+     "crystallized": 0.8994140625,
+     "pt_residual": 0.34111880945546863,
+     "residual_mi": 0.1109906350526975,
+     "visibility": 0.9998971155432095
+    },
+    {
+     "crystallized": 0.87451171875,
+     "pt_residual": 0.34029305333609416,
+     "residual_mi": 0.12189871780957313,
+     "visibility": 0.9990379624416024
+    },
+    {
+     "crystallized": 0.90966796875,
+     "pt_residual": 0.3283798273370685,
+     "residual_mi": 0.12080318047846982,
+     "visibility": 0.9998445320096214
+    },
+    {
+     "crystallized": 0.89208984375,
+     "pt_residual": 0.32315378653435023,
+     "residual_mi": 0.14795796720803234,
+     "visibility": 0.9998689308970589
+    },
+    {
+     "crystallized": 0.8818359375,
+     "pt_residual": 0.3494538398923747,
+     "residual_mi": 0.12715164237390278,
+     "visibility": 0.9992213031744379
+    },
+    {
+     "crystallized": 0.8837890625,
+     "pt_residual": 0.30582524697337043,
+     "residual_mi": 0.14523201689362886,
+     "visibility": 0.9997644819390697
+    },
+    {
+     "crystallized": 0.88330078125,
+     "pt_residual": 0.34798854010390406,
+     "residual_mi": 0.11834375959147908,
+     "visibility": 0.9996743482644039
+    },
+    {
+     "crystallized": 0.87353515625,
+     "pt_residual": 0.3748615946250635,
+     "residual_mi": 0.1260490692466392,
+     "visibility": 0.9998299539302471
+    },
+    {
+     "crystallized": 0.89697265625,
+     "pt_residual": 0.3329644430453544,
+     "residual_mi": 0.12699004477077377,
+     "visibility": 0.9999789206407664
+    },
+    {
+     "crystallized": 0.89599609375,
+     "pt_residual": 0.3363258035299995,
+     "residual_mi": 0.1106640054618715,
+     "visibility": 0.9999628924398899
+    },
+    {
+     "crystallized": 0.9052734375,
+     "pt_residual": 0.3417838194819088,
+     "residual_mi": 0.11993057457499079,
+     "visibility": 0.9996668211889638
+    },
+    {
+     "crystallized": 0.87939453125,
+     "pt_residual": 0.34460972528017375,
+     "residual_mi": 0.15537424749528622,
+     "visibility": 0.9998969978752251
+    },
+    {
+     "crystallized": 0.8955078125,
+     "pt_residual": 0.3476298325725855,
+     "residual_mi": 0.13539775514062938,
+     "visibility": 0.9993941400797566
+    },
+    {
+     "crystallized": 0.8955078125,
+     "pt_residual": 0.34778841015071127,
+     "residual_mi": 0.12375519604092704,
+     "visibility": 0.9997279580146796
+    },
+    {
+     "crystallized": 0.89404296875,
+     "pt_residual": 0.34178923751247486,
+     "residual_mi": 0.12881479993529685,
+     "visibility": 0.9999173501225203
+    },
+    {
+     "crystallized": 0.896484375,
+     "pt_residual": 0.3191848796985798,
+     "residual_mi": 0.13472064873500325,
+     "visibility": 0.9998440273348254
+    },
+    {
+     "crystallized": 0.8984375,
+     "pt_residual": 0.32885574134423884,
+     "residual_mi": 0.13549812733552832,
+     "visibility": 0.9998167731096536
+    },
+    {
+     "crystallized": 0.89306640625,
+     "pt_residual": 0.3361155236875,
+     "residual_mi": 0.1315969612746611,
+     "visibility": 0.9990438787180564
+    },
+    {
+     "crystallized": 0.9013671875,
+     "pt_residual": 0.30348633245979945,
+     "residual_mi": 0.12533427914381795,
+     "visibility": 0.9993688455286751
+    },
+    {
+     "crystallized": 0.8671875,
+     "pt_residual": 0.3450370502987933,
+     "residual_mi": 0.12619573148985366,
+     "visibility": 0.9996070287361114
+    },
+    {
+     "crystallized": 0.90771484375,
+     "pt_residual": 0.3170777114058446,
+     "residual_mi": 0.11646873220218455,
+     "visibility": 0.9998589980780069
+    },
+    {
+     "crystallized": 0.88525390625,
+     "pt_residual": 0.37923125850348816,
+     "residual_mi": 0.15739802938288558,
+     "visibility": 0.9978568535610138
+    },
+    {
+     "crystallized": 0.89892578125,
+     "pt_residual": 0.34566367831715983,
+     "residual_mi": 0.14491768402350075,
+     "visibility": 0.9997415134364669
+    },
+    {
+     "crystallized": 0.888671875,
+     "pt_residual": 0.348552572783528,
+     "residual_mi": 0.12112835943091298,
+     "visibility": 0.9997653483036328
+    },
+    {
+     "crystallized": 0.8955078125,
+     "pt_residual": 0.342220629823069,
+     "residual_mi": 0.10331874333827244,
+     "visibility": 0.9995715852693464
+    },
+    {
+     "crystallized": 0.900390625,
+     "pt_residual": 0.36183221660083925,
+     "residual_mi": 0.12773502649761612,
+     "visibility": 0.9991324283751334
+    },
+    {
+     "crystallized": 0.8935546875,
+     "pt_residual": 0.342583404562716,
+     "residual_mi": 0.11427670915532374,
+     "visibility": 0.9988873667423893
+    },
+    {
+     "crystallized": 0.88330078125,
+     "pt_residual": 0.3731636569345336,
+     "residual_mi": 0.13214715750660552,
+     "visibility": 0.9997737093363267
+    },
+    {
+     "crystallized": 0.8955078125,
+     "pt_residual": 0.3488785721419261,
+     "residual_mi": 0.11479904945633997,
+     "visibility": 0.9994449734925857
+    },
+    {
+     "crystallized": 0.89208984375,
+     "pt_residual": 0.28841426277373344,
+     "residual_mi": 0.1720328363352982,
+     "visibility": 0.9997807259592763
+    },
+    {
+     "crystallized": 0.88525390625,
+     "pt_residual": 0.3476060429604562,
+     "residual_mi": 0.1431981319741673,
+     "visibility": 0.9994941759177527
+    },
+    {
+     "crystallized": 0.89697265625,
+     "pt_residual": 0.32706096197724194,
+     "residual_mi": 0.18590933344287378,
+     "visibility": 0.9998819563873531
+    },
+    {
+     "crystallized": 0.9033203125,
+     "pt_residual": 0.3351654744355534,
+     "residual_mi": 0.09050298886330953,
+     "visibility": 0.9994966588016663
+    },
+    {
+     "crystallized": 0.88671875,
+     "pt_residual": 0.3776515911276624,
+     "residual_mi": 0.1291245795488081,
+     "visibility": 0.999810971429376
+    },
+    {
+     "crystallized": 0.88671875,
+     "pt_residual": 0.3578996991013607,
+     "residual_mi": 0.1413652571252485,
+     "visibility": 0.9999554935062984
+    },
+    {
+     "crystallized": 0.88232421875,
+     "pt_residual": 0.32026146309125514,
+     "residual_mi": 0.16242713318762528,
+     "visibility": 0.9994042000709925
+    },
+    {
+     "crystallized": 0.9150390625,
+     "pt_residual": 0.3224045895096482,
+     "residual_mi": 0.10309807095034475,
+     "visibility": 0.9999421483811505
+    },
+    {
+     "crystallized": 0.8857421875,
+     "pt_residual": 0.3580074405981823,
+     "residual_mi": 0.15376563894494177,
+     "visibility": 0.9990337439164487
+    },
+    {
+     "crystallized": 0.89794921875,
+     "pt_residual": 0.3552940452572907,
+     "residual_mi": 0.14116388983907802,
+     "visibility": 0.9999337744343095
+    },
+    {
+     "crystallized": 0.88330078125,
+     "pt_residual": 0.342575222270477,
+     "residual_mi": 0.10413979579614879,
+     "visibility": 0.9989050181249987
+    },
+    {
+     "crystallized": 0.8828125,
+     "pt_residual": 0.347308443832367,
+     "residual_mi": 0.10644314875325628,
+     "visibility": 0.9998902151612616
+    },
+    {
+     "crystallized": 0.88330078125,
+     "pt_residual": 0.35930161673903194,
+     "residual_mi": 0.1416908697874204,
+     "visibility": 0.9999414116690271
+    },
+    {
+     "crystallized": 0.884765625,
+     "pt_residual": 0.3465322319563864,
+     "residual_mi": 0.10237500214088237,
+     "visibility": 0.9990957252894267
+    },
+    {
+     "crystallized": 0.89697265625,
+     "pt_residual": 0.3311038086121652,
+     "residual_mi": 0.1236886131363869,
+     "visibility": 0.9999426740469377
+    },
+    {
+     "crystallized": 0.88623046875,
+     "pt_residual": 0.3665260531040232,
+     "residual_mi": 0.11699521698670386,
+     "visibility": 0.9999158816015733
+    },
+    {
+     "crystallized": 0.8681640625,
+     "pt_residual": 0.3529936690131977,
+     "residual_mi": 0.15040114558467785,
+     "visibility": 0.9998993840084937
+    },
+    {
+     "crystallized": 0.9140625,
+     "pt_residual": 0.32726864480909007,
+     "residual_mi": 0.0914370189930316,
+     "visibility": 0.9999002120168562
+    },
+    {
+     "crystallized": 0.8828125,
+     "pt_residual": 0.35662721141154563,
+     "residual_mi": 0.13159946638823763,
+     "visibility": 0.9996799949835675
+    },
+    {
+     "crystallized": 0.89501953125,
+     "pt_residual": 0.3199758686144114,
+     "residual_mi": 0.1408013127949899,
+     "visibility": 0.9998466835471027
+    },
+    {
+     "crystallized": 0.8681640625,
+     "pt_residual": 0.35807107205830835,
+     "residual_mi": 0.1490237161165339,
+     "visibility": 0.9998296353979139
+    },
+    {
+     "crystallized": 0.89501953125,
+     "pt_residual": 0.342020192536438,
+     "residual_mi": 0.12192605737199806,
+     "visibility": 0.9997463349880195
+    },
+    {
+     "crystallized": 0.90185546875,
+     "pt_residual": 0.33235101188828703,
+     "residual_mi": 0.11091623475639152,
+     "visibility": 0.9999029983020856
+    },
+    {
+     "crystallized": 0.91796875,
+     "pt_residual": 0.30176045108874644,
+     "residual_mi": 0.13026948118829404,
+     "visibility": 0.9998944769812935
+    },
+    {
+     "crystallized": 0.8916015625,
+     "pt_residual": 0.34700317880127074,
+     "residual_mi": 0.13106849099199644,
+     "visibility": 0.9999956913977218
+    },
+    {
+     "crystallized": 0.88916015625,
+     "pt_residual": 0.3703883730907329,
+     "residual_mi": 0.11917938509125285,
+     "visibility": 0.9997322318944463
+    },
+    {
+     "crystallized": 0.90380859375,
+     "pt_residual": 0.2977547051856621,
+     "residual_mi": 0.12527619706373502,
+     "visibility": 0.9999206516925291
+    },
+    {
+     "crystallized": 0.87060546875,
+     "pt_residual": 0.3690422427053164,
+     "residual_mi": 0.13967296747682625,
+     "visibility": 0.9996231308951228
+    },
+    {
+     "crystallized": 0.89013671875,
+     "pt_residual": 0.35072071428795015,
+     "residual_mi": 0.15592347183145336,
+     "visibility": 0.9985241143277312
+    },
+    {
+     "crystallized": 0.88671875,
+     "pt_residual": 0.32491485847581,
+     "residual_mi": 0.12762693438220782,
+     "visibility": 0.9998666259087873
+    },
+    {
+     "crystallized": 0.8408203125,
+     "pt_residual": 0.456165657362323,
+     "residual_mi": 0.156773659975419,
+     "visibility": 0.9991706727417682
+    },
+    {
+     "crystallized": 0.89453125,
+     "pt_residual": 0.36058281820855675,
+     "residual_mi": 0.10029686517104285,
+     "visibility": 0.9994806445405802
+    },
+    {
+     "crystallized": 0.8779296875,
+     "pt_residual": 0.37500323197067176,
+     "residual_mi": 0.1530890386145084,
+     "visibility": 0.9996846594663126
+    },
+    {
+     "crystallized": 0.90478515625,
+     "pt_residual": 0.29313159472184885,
+     "residual_mi": 0.1215745965912094,
+     "visibility": 0.9999640235906561
+    },
+    {
+     "crystallized": 0.9267578125,
+     "pt_residual": 0.30542232307426154,
+     "residual_mi": 0.10926094527329723,
+     "visibility": 0.9999625199887435
+    },
+    {
+     "crystallized": 0.90771484375,
+     "pt_residual": 0.3491333812909227,
+     "residual_mi": 0.11789667447194756,
+     "visibility": 0.9995572919494095
+    },
+    {
+     "crystallized": 0.91259765625,
+     "pt_residual": 0.327838140497002,
+     "residual_mi": 0.0959164163590126,
+     "visibility": 0.9997099177858697
+    },
+    {
+     "crystallized": 0.8955078125,
+     "pt_residual": 0.35514033131038064,
+     "residual_mi": 0.10661874605472856,
+     "visibility": 0.9993746766036519
+    },
+    {
+     "crystallized": 0.87939453125,
+     "pt_residual": 0.36648250931194326,
+     "residual_mi": 0.14592421551880017,
+     "visibility": 0.9996565077659322
+    },
+    {
+     "crystallized": 0.89599609375,
+     "pt_residual": 0.339973534344484,
+     "residual_mi": 0.11685415162408624,
+     "visibility": 0.9987629492267166
+    },
+    {
+     "crystallized": 0.90087890625,
+     "pt_residual": 0.3122212003645077,
+     "residual_mi": 0.13997779695624143,
+     "visibility": 0.9997732502241776
+    },
+    {
+     "crystallized": 0.89794921875,
+     "pt_residual": 0.3724260549830719,
+     "residual_mi": 0.11254428897427438,
+     "visibility": 0.9996407262665492
+    },
+    {
+     "crystallized": 0.90625,
+     "pt_residual": 0.31012244683037166,
+     "residual_mi": 0.1319814860302821,
+     "visibility": 0.9998813816248172
+    },
+    {
+     "crystallized": 0.89306640625,
+     "pt_residual": 0.34488279663005256,
+     "residual_mi": 0.16275190595157035,
+     "visibility": 0.9999033662518648
+    },
+    {
+     "crystallized": 0.89013671875,
+     "pt_residual": 0.3493634249020151,
+     "residual_mi": 0.1473920133236211,
+     "visibility": 0.9993523483944304
+    },
+    {
+     "crystallized": 0.85546875,
+     "pt_residual": 0.3558518163931631,
+     "residual_mi": 0.16679705856093793,
+     "visibility": 0.9993728582734414
+    },
+    {
+     "crystallized": 0.90673828125,
+     "pt_residual": 0.30244252930053406,
+     "residual_mi": 0.12042786021258078,
+     "visibility": 0.9999719721633976
+    },
+    {
+     "crystallized": 0.86767578125,
+     "pt_residual": 0.4259874591943027,
+     "residual_mi": 0.15404825772663946,
+     "visibility": 0.9996187409994558
+    },
+    {
+     "crystallized": 0.88427734375,
+     "pt_residual": 0.3446618831938896,
+     "residual_mi": 0.1247677400484367,
+     "visibility": 0.9998043133195473
+    },
+    {
+     "crystallized": 0.86669921875,
+     "pt_residual": 0.3837044045993923,
+     "residual_mi": 0.14434202617634267,
+     "visibility": 0.9988318818394452
+    },
+    {
+     "crystallized": 0.90673828125,
+     "pt_residual": 0.3059518698960549,
+     "residual_mi": 0.11099449282909235,
+     "visibility": 0.9997963003174499
+    },
+    {
+     "crystallized": 0.9091796875,
+     "pt_residual": 0.34251095989904556,
+     "residual_mi": 0.1644076300877455,
+     "visibility": 0.9993722692158554
+    },
+    {
+     "crystallized": 0.912109375,
+     "pt_residual": 0.32810829394704966,
+     "residual_mi": 0.10104730173457588,
+     "visibility": 0.9999108348460995
+    }
+   ]
+  }
+ },
+ "H": {
+  "primary": {
+   "H1_gated_cryst": 0.8906504313151041,
+   "H2_pt_gated": 0.3419960645279286,
+   "H2_pt_open": 0.6913612350518602,
+   "H2_pt_uncoupled": 0.4841127294530363,
+   "H3_mi_gated_minus_uncoupled": -0.01614533587701043,
+   "H3_mi_paired_se": 0.0022591217495036495,
+   "H3_mi_gated": 0.12767030089362183,
+   "H3_mi_uncoupled": 0.14381563677063225,
+   "H3_mi_open": 0.3382515349910957,
+   "H3_mi_gated_minus_open": -0.2105812340974739,
+   "H4_V_gated": 0.9996572205948765,
+   "H4_V_open": 0.7653030295801727,
+   "H4_V_uncoupled": 0.9969236673888741,
+   "H5_chsh_S": {
+    "uncoupled": 2.0,
+    "open": 1.1666666666666667,
+    "gated": 1.9999999999999998
+   },
+   "H6_gated_minus_uncoupled_cryst": 0.12734476725260413,
+   "open_cryst": 0.4688618977864583,
+   "uncoupled_cryst": 0.7633056640625,
+   "S_wave_unscored": {
+    "uncoupled": 2.8052857888785443,
+    "open": 1.5135259396283176,
+    "gated": 2.825842487911886
+   }
+  },
+  "robustness": {
+   "H1_gated_cryst": 0.8917032877604166,
+   "H2_pt_gated": 0.34209123826860194,
+   "H2_pt_open": 0.6862107499611027,
+   "H2_pt_uncoupled": 0.4876979733965366,
+   "H3_mi_gated_minus_uncoupled": -0.015043368520079708,
+   "H3_mi_paired_se": 0.002191917998456448,
+   "H3_mi_gated": 0.1301182875087848,
+   "H3_mi_uncoupled": 0.1451616560288645,
+   "H3_mi_open": 0.35103837507033675,
+   "H3_mi_gated_minus_open": -0.22092008756155196,
+   "H4_V_gated": 0.9996331319317778,
+   "H4_V_open": 0.6977308586157903,
+   "H4_V_uncoupled": 0.9970138202376798,
+   "H5_chsh_S": {
+    "uncoupled": 2.0,
+    "open": 0.9722222222222222,
+    "gated": 2.0
+   },
+   "H6_gated_minus_uncoupled_cryst": 0.12848409016927076,
+   "open_cryst": 0.4679209391276042,
+   "uncoupled_cryst": 0.7632191975911459,
+   "S_wave_unscored": {
+    "uncoupled": 2.8059661725659364,
+    "open": 1.2514685527980154,
+    "gated": 2.825661038439089
+   }
+  }
+ },
+ "verdict": {
+  "H1_gated_cryst": true,
+  "H2_pt": false,
+  "H3_mi": false,
+  "H4_visibility": true,
+  "H5_chsh_ceiling": true,
+  "H6_portal_causality": true
+ },
+ "pass": "4/6",
+ "observer_diff": 0.0,
+ "paste_original_bars_reported_not_scored": {
+  "PT_1e-3": {
+   "primary": 0.3419960645279286,
+   "robustness": 0.34209123826860194
+  },
+  "S_wave_gt_2": {
+   "primary": {
+    "uncoupled": 2.8052857888785443,
+    "open": 1.5135259396283176,
+    "gated": 2.825842487911886
+   },
+   "robustness": {
+    "uncoupled": 2.8059661725659364,
+    "open": 1.2514685527980154,
+    "gated": 2.825661038439089
+   }
+  }
+ },
+ "note": "Classical toy only; FAILs kept. Paste S>2 and PT 1e-3 rejected in prereg_v0.4.0.md (cosine correlator is not CHSH; noise floor ~0.042). v0.3.0 FAILs H3/H8 remain, not re-scored."
+}

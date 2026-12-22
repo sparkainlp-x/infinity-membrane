@@ -163,3 +163,61 @@ def test_D_final_and_portal_flux_bounds():
                **{k: v for k, v in I.V03_CANONICAL.items()
                   if k != "portal_mode"})
     assert rn["portal_flux"] == 0.0
+
+
+def test_v04_chsh_ceiling_and_wave_flaw():
+    import checks_8_9 as C
+    rng = np.random.default_rng(0)
+    # aligned classical phases: paste S_wave exceeds 2 (flaw),
+    # proper CHSH never does
+    aligned = np.column_stack([np.zeros(500), np.zeros(500)])
+    assert C.wave_correlator_paste(aligned) > 2.0
+    assert C.chsh_proper(aligned) <= 2.0 + 1e-9
+    for _ in range(20):
+        pairs = rng.uniform(-np.pi, np.pi, size=(300, 2))
+        assert C.chsh_proper(pairs) <= 2.0 + 1e-9
+
+
+def test_v04_pt_residual_synthetic():
+    import checks_8_9 as C
+    rng = np.random.default_rng(1)
+    base = rng.standard_normal((4, 2, 16, 16))
+    base = 0.5 * (base + np.flip(base, axis=-1))   # mirror-symmetric
+    snaps = [base.copy() for _ in range(40)]
+    assert C.pt_residual(snaps) < 1e-9
+    noisy = [base + 0.03 * rng.standard_normal(base.shape)
+             for _ in range(40)]
+    # noise floor: sigma=0.03 alone puts residual >> 1e-3
+    assert C.pt_residual(noisy) > 0.01
+
+
+def test_v04_mi_and_visibility_synthetic():
+    import checks_8_9 as C
+    rng = np.random.default_rng(2)
+    a = rng.standard_normal(512)
+    assert C.mutual_info_binned(a, a) > 0.5
+    assert C.mutual_info_binned(a, rng.standard_normal(512)) < 0.1
+    assert abs(C.phase_visibility(np.zeros(4)) - 1.0) < 1e-12
+    assert C.phase_visibility(
+        np.array([0.0, np.pi / 2, np.pi, 3 * np.pi / 2])) < 1e-9
+
+
+def test_v04_seeds_disjoint_and_protocol():
+    import checks_8_9 as C
+    import run_v010
+    import run_v020
+    import run_v030
+    import run_v040
+    v04 = set(run_v040.SPLITS["primary"]) | set(
+        run_v040.SPLITS["robustness"])
+    old = (set(run_v010.SPLITS["primary"])
+           | set(run_v010.SPLITS["robustness"])
+           | set(run_v020.SPLITS["primary"])
+           | set(run_v020.SPLITS["robustness"])
+           | set(run_v030.SPLITS["primary"])
+           | set(run_v030.SPLITS["robustness"])
+           | set(range(990000, 990032)))
+    assert len(v04) == 192 and not (v04 & old)
+    assert C.V04_PROTOCOL["ellipse"] == "rotating"
+    assert C.V04_PROTOCOL["recreate"] is False
+    assert C.V04_PROTOCOL["portals"] == 0.30

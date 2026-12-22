@@ -141,6 +141,49 @@ FAIL from the null side. Portals are causal at canonical density
 −0.001 vs no-cull after 15 steps (bubbles regrow to cap), and
 cap 48 changes cryst by ~0.001 while generation rises to ~3.5.
 
+## Measured results — v0.4.0 Checks 8/9 adjudication, 4/6, FAILs kept
+
+Jean pasted a Checks 8/9 proposal (PT/time-ellipse invariance,
+cross-bubble mutual information, visibility, a "wave correlator"
+S > 2 pass criterion, three-arm uncoupled/open/gated matrix).
+Adjudicated in `prereg_v0.4.0.md`, frozen before any v0.4.0 arm
+ran; fresh paired seeds 4410000s/4420000s, n=96+96, three arms
+same seeds. Protocol: canonical dynamics, rotating ellipse,
+recreate off (fixed 4 bubbles), portals 0.30. Two paste bars were
+rejected with reasons and reported, not scored: **S > 2 is
+backwards** — its correlators are cosines of a phase difference,
+not dichotomic CHSH outcomes, and reach 2.83 for aligned
+classical phases here while proper CHSH stays ≤ 2 exactly; and
+**PT ≤ 1e-3 is below the σ=0.03 noise floor** (≈0.042). The model
+state is real; there is no complex ψ or holonomy. v0.3.0 FAILs
+(H3 inheritance, H8 scrambled null) remain, not re-scored.
+
+| Hypothesis | Primary | Robustness | Verdict |
+|---|---|---|---|
+| H1 gated cryst >= 0.85 | 0.891 | 0.892 | PASS |
+| H2 PT residual gated <= 0.10 and < open (0.691/0.686) | 0.342 | 0.342 | **FAIL** |
+| H3 MI gated − uncoupled >= +0.010 nats, > 3 paired SE | −0.016 | −0.015 | **FAIL** |
+| H4 visibility gated >= 0.707 and > open + 0.10 | 1.000 | 1.000 | PASS |
+| H5 proper CHSH S <= 2, all arms | gated 2.000, open 1.167, uncoupled 2.000 | gated 2.000, open 0.972, uncoupled 2.000 | PASS |
+| H6 gated − uncoupled cryst >= +0.030 | +0.127 | +0.128 | PASS |
+
+The FAILs are the findings. **No PT invariance:** mirror symmetry
+error is small (0.041) but the state moves a lot in half an
+ellipse period (PT residual 0.342 gated, still lowest vs
+uncoupled 0.484 / open 0.691) — temporal dynamics, not mirror
+asymmetry, break the invariance. **Residual MI does not show
+gated coupling:** gated 0.128/0.130 nats is *below* uncoupled
+0.144/0.145 (paired −0.016/−0.015, SE 0.002), and open drag —
+a common field — has the highest MI (0.338/0.351). Crystallization
+suppresses residual variance and the shared-noise/common-target
+correlation dominates the uncoupled null; portal causality shows
+in crystallization (+0.127 vs uncoupled, open collapses to
+0.469), not in residual MI. Visibility is ~1.0 even uncoupled
+(shared target aligns phase), so V alone proves no coupling.
+Paste-original values: S_wave gated 2.826, uncoupled 2.805 —
+above 2 with no entanglement anywhere; proper CHSH S = 2.000
+saturates the classical ceiling and never exceeds it.
+
 ## Play
 
 Open `infinity-game.html` — bubbles orbit on the time ellipse,
@@ -157,7 +200,8 @@ exactly as measured.
 python run_v010.py        # v0.1.0 frozen prereg, writes results
 python run_v020.py        # v0.2.0 frozen prereg, writes results
 python run_v030.py        # v0.3.0 audit adjudication, writes results
-python -m pytest -q       # 19 tests
+python run_v040.py        # v0.4.0 Checks 8/9 adjudication, writes results
+python -m pytest -q       # 23 tests
 ```
 
 AGPL-3.0-only. Jean-Francois Brisson (Spark AI NLP), 2026.
