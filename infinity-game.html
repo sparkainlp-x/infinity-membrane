@@ -1,0 +1,149 @@
+<!-- SPDX-License-Identifier: AGPL-3.0-only -->
+<!-- Copyright (c) 2026 Jean-Francois Brisson (Spark AI NLP) -->
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Infinity Membrane — classical toy</title>
+<style>
+body{background:#04061a;color:#eaf2ff;font-family:system-ui,sans-serif;margin:0;text-align:center}
+h1{margin:.4em 0 0;font-size:1.5rem;letter-spacing:.12em}
+.sub{color:#9db8e8;font-size:.85rem;margin:.2em 1em}
+canvas{max-width:96vw;height:auto}
+.ctl{display:flex;flex-wrap:wrap;gap:.8em;justify-content:center;margin:.6em;font-size:.85rem}
+label{display:flex;flex-direction:column;gap:.2em}
+button{background:#123;color:#eaf2ff;border:1px solid #4af;border-radius:8px;padding:.4em 1em;cursor:pointer}
+#stats{font-variant-numeric:tabular-nums;color:#ffd76a;min-height:1.2em}
+</style></head><body>
+<h1>∞ INFINITY MEMBRANE ∞</h1>
+<p class="sub">Duplicate membranes → bubble universes → wormhole portals →
+time ellipse (past·present·future) → symmetry calibration →
+self-knowing factor → self-recreation. Defaults = v0.2.0/v0.3.0 canonical
+(measured 0.897–0.899 crystallized; v0.2.0 prereg 8/8, v0.3.0 audit 7/9, FAILs kept): 2 membranes, fixed ellipse,
+30% gated portals, calib 3.0, cap 24 bubbles. Classical toy only —
+no claim about nature, wormholes, brains or consciousness.</p>
+<canvas id="c" width="920" height="620"></canvas>
+<div id="stats"></div>
+<div class="ctl">
+<label>Portals <select id="portal"><option>gated</option><option>open</option><option>none</option></select></label>
+<label>Time ellipse <select id="ellipse"><option>fixed</option><option>rotating</option><option>scrambled</option><option>present</option></select></label>
+<label>Portal density <input id="density" type="range" min="0" max="0.5" step="0.05" value="0.3"></label>
+<label>Symmetry calib <input id="calib" type="range" min="0" max="4" step="0.1" value="3"></label>
+<label>Self-knowing α <input id="alpha" type="range" min="0" max="3" step="0.1" value="1"></label>
+<label>Recreate <input id="recreate" type="checkbox" checked></label>
+<button id="reset">↻ New infinity</button>
+<button id="cull">✂ Cull best half (audit G6)</button>
+</div>
+<script>
+const N=16,M=2,BMAX=24,cv=document.getElementById('c'),ctx=cv.getContext('2d');
+let bubbles,tick,seed;
+function pattern(m){const h=[];for(let y=0;y<N;y++){h.push([]);for(let x=0;x<N;x++){
+ const ax=Math.abs(x-N/2+.5),r2=(x-N/2+.5)**2+(y-N/2+.5)**2;
+ h[y].push(m%4===0?(Math.abs(ax-N/4)>0?Math.sign(ax-N/4):1):
+  m%4===1?((Math.floor(ax/2)%2===0)?1:-1):
+  m%4===2?(r2<(N/3)**2?1:-1):((Math.floor(Math.sqrt(r2)/2)%2===0)?1:-1));}}return h;}
+function rnd(){seed=(seed*1103515245+12345)%2147483648;return seed/2147483648;}
+function makeBubble(gen,parent){
+ const b={gen,lastSpawn:-99,x:[],h:[],pin:[],mem:[],u:[],prev:[]};
+ for(let m=0;m<M;m++){let h=pattern(m);if(gen%2)h=h.slice().reverse();
+  b.h.push(h);const x=[],pin=[],mem=[],u=[],prev=[];
+  for(let y=0;y<N;y++){x.push([]);pin.push([]);mem.push([]);u.push([]);prev.push([]);
+   for(let i=0;i<N;i++){const v=parent?-parent.x[m][N-1-y][i]+(rnd()-.5)*.3:-0.85*h[y][i]+(rnd()-.5)*.2;
+    x[y].push(v);mem[y].push(v);prev[y].push(v);u[y].push(0);pin[y].push(rnd()<0.11);}}
+  b.x.push(x);b.pin.push(pin);b.mem.push(mem);b.u.push(u);b.prev.push(prev);}
+ return b;}
+function reset(){seed=(Math.random()*1e9)|0;tick=0;bubbles=[];
+ for(let i=0;i<4;i++)bubbles.push(makeBubble(i%2,null));}
+const mean=(a,m,y,x)=>0.25*(a[m][(y+1)%N][x]+a[m][(y+N-1)%N][x]+a[m][y][(x+1)%N]+a[m][y][(x+N-1)%N]);
+function step(){
+ const portal=document.getElementById('portal').value,
+  ell=document.getElementById('ellipse').value,
+  calib=+document.getElementById('calib').value,
+  density=+document.getElementById('density').value,
+  alpha=+document.getElementById('alpha').value;
+ let w=[0,0.9,0];
+ if(ell!=='present'){const ecc=(ell==='rotating'||ell==='scrambled')?0.8:0,phi=2*Math.PI*tick/20;
+  const raw=[0,1,2].map(k=>1+ecc*Math.cos(phi-k*2*Math.PI/3));
+  const s=raw.reduce((a,b)=>a+b);w=raw.map(v=>0.9*v/s);
+  if(ell==='scrambled'){for(let i=2;i>0;i--){const j=(rnd()*(i+1))|0;[w[i],w[j]]=[w[j],w[i]];}}}
+ const aligned=bubbles.map(b=>b.x.map((xm,m)=>xm.map((row,y)=>row.map((v,x)=>v*b.h[m][y][x]))));
+ bubbles.forEach((b,bi)=>{
+  let hit=0,car=0;
+  b.x.forEach((xm,m)=>xm.forEach((row,y)=>row.forEach((v,x)=>{
+   if(b.pin[m][y][x]){car++;if(Math.abs(v-b.h[m][y][x])<0.2)hit++;}})));
+  b.D=car?hit/car:0;const gain=1+alpha*b.D;
+  const nx=b.x.map((xm,m)=>xm.map((row,y)=>row.map((v,x)=>{
+   b.u[m][y][x]=mean(b.u,m,y,x);if(b.pin[m][y][x])b.u[m][y][x]=v;
+   let partner=0;
+   if(portal!=='none'&&bubbles.length>1&&(((x*7+y*13+m*29)%100)/100<density)){
+    let s=0;aligned.forEach((a,ai)=>{if(ai!==bi)s+=a[m][y][x];});
+    partner=s/(bubbles.length-1);if(portal==='gated')partner=Math.max(0,partner);}
+   const pf=1.5*partner*b.h[m][y][x]*gain;
+   const sym=0.5*(v+b.x[m][y][N-1-x]);
+   const field=1.8*mean(b.x,m,y,x)+(b.pin[m][y][x]?3*b.h[m][y][x]:0)
+    +3*0.11*b.u[m][y][x]*gain+1.5*pf
+    +w[0]*b.mem[m][y][x]+w[1]*v+w[2]*b.h[m][y][x]
+    +calib*(sym-v)-0.2*b.h[m][y][x]+2*(v-b.prev[m][y][x]);
+   return Math.tanh(field)+(rnd()-.5)*0.03;})));
+  b.prev=b.x;b.x=nx;
+  b.mem=b.mem.map((mm,m)=>mm.map((row,y)=>row.map((v,x)=>0.85*v+0.15*nx[m][y][x])));
+  let hit2=0,tot=0;b.x.forEach((xm,m)=>xm.forEach((row,y)=>row.forEach((v,x)=>{
+   tot++;if(Math.abs(v-b.h[m][y][x])<0.2)hit2++;})));
+  b.cryst=hit2/tot;});
+ if(document.getElementById('recreate').checked&&tick>4){
+  for(const b of [...bubbles]){
+   if(b.cryst>=0.60&&tick-b.lastSpawn>=6&&bubbles.length<BMAX){
+    bubbles.push(makeBubble(b.gen+1,b));b.lastSpawn=tick;
+    bubbles[bubbles.length-1].lastSpawn=tick;}}}
+ tick++;}
+function draw(){
+ ctx.fillStyle='#04061a';ctx.fillRect(0,0,920,620);
+ const cx=460,cy=310;
+ // time ellipse
+ const phi=2*Math.PI*tick/20;
+ ctx.strokeStyle='rgba(120,180,255,.35)';ctx.lineWidth=2;
+ ctx.beginPath();ctx.ellipse(cx,cy,400,255,0,0,7);ctx.stroke();
+ ['PAST','PRESENT','FUTURE'].forEach((s,k)=>{
+  const a=phi-k*2*Math.PI/3,ex=cx+400*Math.cos(a),ey=cy+255*Math.sin(a);
+  ctx.fillStyle=['#8ab6ff','#ffd76a','#ff9ad5'][k];
+  ctx.beginPath();ctx.arc(ex,ey,7,0,7);ctx.fill();
+  ctx.font='bold 13px system-ui';ctx.fillText(s,ex-24,ey-14);});
+ const pos=bubbles.map((b,i)=>{const a=i/bubbles.length*2*Math.PI+tick*0.002;
+  const R=bubbles.length<=4?150:215;
+  return[cx+R*Math.cos(a)*1.45,cy+R*Math.sin(a)*0.92];});
+ // wormhole portals
+ if(document.getElementById('portal').value!=='none'){
+  ctx.lineWidth=1.5;
+  for(let i=0;i<pos.length;i++)for(let j=i+1;j<pos.length;j++){
+   const g=ctx.createLinearGradient(...pos[i],...pos[j]);
+   g.addColorStop(0,'rgba(255,215,106,.5)');g.addColorStop(.5,'rgba(120,80,255,.15)');
+   g.addColorStop(1,'rgba(90,220,255,.5)');ctx.strokeStyle=g;
+   ctx.beginPath();ctx.moveTo(...pos[i]);
+   ctx.quadraticCurveTo(cx,cy,...pos[j]);ctx.stroke();}}
+ bubbles.forEach((b,i)=>{
+  const[bx,by]=pos[i],rad=bubbles.length>12?46:58;
+  const glow=ctx.createRadialGradient(bx,by,4,bx,by,rad+16);
+  glow.addColorStop(0,`rgba(255,215,106,${0.25+0.55*(b.cryst||0)})`);
+  glow.addColorStop(1,'rgba(80,40,255,0)');ctx.fillStyle=glow;
+  ctx.beginPath();ctx.arc(bx,by,rad+16,0,7);ctx.fill();
+  ctx.strokeStyle='#7fd4ff';ctx.lineWidth=1.5;
+  ctx.beginPath();ctx.arc(bx,by,rad,0,7);ctx.stroke();
+  // membranes as tiles (2 in v0.2.0 canonical)
+  for(let m=0;m<M;m++){const ox=bx+(m%2?2:-34),oy=by+(M===2?-16:(m<2?-34:2)),s=2;
+   for(let y=0;y<N;y++)for(let x=0;x<N;x++){const v=b.x[m][y][x];
+    ctx.fillStyle=v>0?`rgba(255,${180+((v*60)|0)},80,${Math.abs(v)})`
+                     :`rgba(70,140,255,${Math.abs(v)})`;
+    ctx.fillRect(ox+x*s,oy+y*s,s,s);}}
+  ctx.fillStyle='#eaf2ff';ctx.font='bold 11px system-ui';
+  ctx.fillText('gen '+b.gen+' · '+Math.round((b.cryst||0)*100)+'%',bx-26,by+rad+15);});
+ const meanCryst=bubbles.reduce((a,b)=>a+(b.cryst||0),0)/bubbles.length;
+ const maxGen=Math.max(...bubbles.map(b=>b.gen));
+ document.getElementById('stats').textContent=
+  `step ${tick} · bubbles ${bubbles.length}/${BMAX} · max generation ${maxGen} · crystallized ${(meanCryst*100).toFixed(1)}% · self-knowing D ${(bubbles.reduce((a,b)=>a+(b.D||0),0)/bubbles.length).toFixed(2)}`;
+}
+reset();
+document.getElementById('reset').onclick=reset;
+document.getElementById('cull').onclick=()=>{
+ bubbles.sort((a,b)=>(b.cryst||0)-(a.cryst||0));
+ bubbles=bubbles.slice(Math.floor(bubbles.length/2));draw();};
+setInterval(()=>{step();draw();},120);
+</script></body></html>

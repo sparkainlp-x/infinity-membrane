@@ -1,0 +1,163 @@
+<!-- SPDX-License-Identifier: AGPL-3.0-only -->
+<!-- Copyright (c) 2026 Jean-Francois Brisson (Spark AI NLP) -->
+
+# ∞ Infinity Membrane
+
+**Duplicate membranes → bubble universes → wormhole portals →
+time ellipse → symmetry calibration → self-knowing factor →
+self-recreation.** Jean's concept (2026-12-22), modelled literally
+as a classical toy simulation, built on the SETIE core equation.
+
+> **Honest limits.** Classical toy ONLY. No claim about nature,
+> real universes, wormholes, spacetime, gravity, quantum
+> mechanics, brains, consciousness, or living systems.
+> "Bubble universe" = a group of arrays. "Wormhole portal" = a
+> coupling mask between groups. "Self-knowing" = a carrier
+> statistic. "Future" = the target pattern h. "Infinity" = a
+> recursion rule with an honest cap (24 bubbles canonical).
+
+## The concept, mechanism by mechanism
+
+1. **Duplication** — each bubble holds M=4 membranes (16×16),
+   transformed duplicates (flip variants) of mirror-symmetric
+   target patterns: bands, stripes, disc, rings.
+2. **Bubble universes** — 4 initial bubbles, each a group of
+   membranes evolving under the SETIE-form update:
+   `x(t+1)=tanh(beta·mean(x)+G·f·u−4·c_res·h+portal+ellipse+calib+inertia)+eta`,
+   carriers (f=0.11) emit only their own state into the broadcast.
+3. **Wormhole portals** — 10% of sites couple bubbles at the same
+   membrane/site; gated portals pass only aligned help
+   (`max(partner,0)`), open portals pass drag too.
+4. **Time ellipse** — past (exponential memory), present (x) and
+   future (target h) weights sit 120° apart on a rotating ellipse
+   (period 20, ecc 0.8, total weight 0.9).
+5. **Symmetry calibration** — field pulls x toward its
+   mirror-symmetric component; targets are mirror-symmetric by
+   construction, so calibration and target agree.
+6. **Self-knowing determinative factor** — D = fraction of a
+   bubble's carriers crystallized on target; broadcast and portal
+   gain scale by (1+α·D), α=1. Knowing determines strength.
+7. **Self-recreation** — a bubble crystallized ≥0.60 spawns a
+   child bubble: transformed duplicate + mutation noise,
+   generation+1, recursively, until the cap of 12. One bubble
+   alone recreates the whole infinity (mean generation 3.0).
+
+## Measured results — v0.1.0 prereg, 8/10 PASS, FAILs kept
+
+Frozen bars in `prereg_v0.1.0.md`, fresh seeds n=96+96, pilot
+seeds excluded. Full table in `results_v0.1.0.md`.
+
+| Hypothesis | Primary | Robustness | Verdict |
+|---|---|---|---|
+| H1 gated portals − none | +0.0387 | +0.0375 | PASS |
+| H2 gated − open portals | +0.0496 | +0.0487 | PASS |
+| H3 ellipse − present-only | +0.0667 | +0.0660 | PASS |
+| H4 rotating − fixed ellipse | −0.0030 | −0.0037 | **FAIL** |
+| H5 symmetry error reduction | −41.2% | −41.1% | PASS |
+| H6 self-knowing α (f=0.05) | +0.0138 | +0.0136 | PASS |
+| H7 recreation cap rate / mean gen | 100% / 1.77 | 100% / 1.77 | PASS |
+| H8 membranes 8 − 2 | −0.0207 | −0.0217 | **FAIL** |
+| H9 one bubble mean generation | 3.0 | 3.0 | PASS |
+| H10 observer diff | 0.0 exact | — | PASS |
+
+Canonical crystallized ≈ 0.780. The two FAILs are the honest
+findings: **rotation itself adds nothing** (the ellipse win is
+allocating weight to past+future, fixed thirds do as well), and
+**more duplicate membranes per bubble do not help** (M=2 beats
+M=8; repeated patterns dilute). Infinity grows by spawning new
+bubbles, not by stuffing more copies into one.
+
+Exploratory pilot sweeps (not scored): portal density 0.30 →
+0.846; calib 3.0 → symmetry error 0.048, cryst 0.798; cap 24 →
+mean generation 2.59; scarce carriers f=0.05 is where the
+self-knowing factor earns most. Those pilot lessons were then
+tested, not assumed, in v0.2.0:
+
+## Measured results — v0.2.0 prereg, 8/8 PASS
+
+Frozen bars in `prereg_v0.2.0.md`, written before any v0.2.0 arm
+ran; fresh paired seeds n=96+96 (2410000s/2420000s), disjoint
+from v0.1.0 and pilot seeds. Full table in `results_v0.2.0.md`.
+v0.2.0 candidate canonical: membranes=2, fixed ellipse, portals
+0.30 gated, calib 3.0, cap 24. Canonical crystallized
+**0.899/0.898** (primary/robustness) vs v0.1.0 canonical
+0.781/0.780 on the same fresh seeds.
+
+| Hypothesis | Primary | Robustness | Verdict |
+|---|---|---|---|
+| H1 v0.2 − v0.1 cryst (bar +0.030) | +0.1183 | +0.1174 | PASS |
+| H2 portals 0.30 − 0.10 gated (bar +0.020) | +0.0702 | +0.0701 | PASS |
+| H3 gated − open at 0.30 (bar +0.020) | +0.5210 | +0.5238 | PASS |
+| H4 fixed − rotating (bar −0.005) | +0.0056 | +0.0055 | PASS |
+| H5 membranes 2 − 4 (bar +0.005) | +0.0240 | +0.0218 | PASS |
+| H6 calib 3.0 sym reduction vs 0.6 (bar 35%) | −51.2%, cryst +0.0289 | −51.7%, cryst +0.0286 | PASS |
+| H7 cap24 − cap12 mean generation (bar +0.50) | +0.708 | +0.750 | PASS |
+| H8 observer diff | 0.0 exact | — | PASS |
+
+Every pilot lesson confirmed on fresh seeds, and gating matters
+far more at high density: open portals at 0.30 collapse to
+cryst 0.378 and spawn nothing (drag triples), while gated reach
+0.899 and fill all 24 bubbles. Fixed ellipse again beats rotating
+(+0.0056), confirming the v0.1.0 H4 FAIL lesson. The v0.1.0 FAILs
+(H4 rotation, H8 duplication) stay in the record above.
+
+## Measured results — v0.3.0 audit adjudication, 7/9, FAILs kept
+
+Jean uploaded an external audit HTML proposing gates G1–G8. It was
+adjudicated line by line in `prereg_v0.3.0.md` (frozen before any
+v0.3.0 arm ran; fresh paired seeds 3410000s/3420000s, n=96+96).
+The HTML engine is a different binary model (8×8 L/R lattices, no
+SETIE equation/carriers/target, D with alpha baked into the metric)
+and its scrambled null is confounded (scrambled also raised noise
+and cut calibration), so its controls were ported *matched* into
+this Python model and its ungrounded thresholds (portal 0.25,
+calib 0.15, null 0.20) are reported in `results_v0.3.0.md`, not
+scored. Canonical dynamics unchanged (bit-identical to v0.2.0 on a
+stored seed).
+
+| Hypothesis | Primary | Robustness | Verdict |
+|---|---|---|---|
+| H1 canon cryst >= 0.85 | 0.897 | 0.897 | PASS |
+| H2 D_final >= 0.80 (saturated, pinned carriers) | 0.999 | 0.999 | PASS |
+| H3 inheritance delta > 0 | −0.159 | −0.160 | **FAIL** |
+| H4 canon − portal_none >= +0.030 | +0.117 | +0.116 | PASS |
+| H5 canon − calib0.5, sym reduction | +0.030, −54% | +0.030, −54% | PASS |
+| H6 cull best half, recovery 15 steps >= 0.80 | 0.896 | 0.895 | PASS |
+| H7 \|cap24 − cap48\| <= 0.06 | 0.001 | 0.002 | PASS |
+| H8 rotating − scrambled matched null >= +0.003 | −0.005 | −0.006 | **FAIL** |
+| H9 observer diff | 0.0 exact | — | PASS |
+
+The two FAILs are the findings. **Inheritance is lossy at birth:**
+a mutated duplicate is born −0.16 crystallized below its parent
+(mutation noise 0.15 pushes sites across the 0.20 hit threshold);
+recovery to ~0.90 happens by re-crystallization, not by improving
+inheritance. **Ellipse identity does not matter:** randomly
+permuting past/present/future weights each step (0.897) matches
+fixed thirds (0.897) and beats coherent rotation (0.892) — the
+ellipse win is allocating weight across past+present+future, not
+which anchor gets which weight, confirming the v0.1.0 rotation
+FAIL from the null side. Portals are causal at canonical density
+(gated 0.897 vs none 0.780), culling the best half costs only
+−0.001 vs no-cull after 15 steps (bubbles regrow to cap), and
+cap 48 changes cryst by ~0.001 while generation rises to ~3.5.
+
+## Play
+
+Open `infinity-game.html` — bubbles orbit on the time ellipse,
+wormhole lines connect them, children spawn live. Defaults are
+the v0.2.0 canonical (2 membranes, fixed ellipse, 30% gated
+portals, calib 3.0, cap 24). Sliders for portal mode/density /
+ellipse / calibration / α / recreation: break each mechanism —
+try open portals at 30% — and watch crystallization fall,
+exactly as measured.
+
+## Run
+
+```
+python run_v010.py        # v0.1.0 frozen prereg, writes results
+python run_v020.py        # v0.2.0 frozen prereg, writes results
+python run_v030.py        # v0.3.0 audit adjudication, writes results
+python -m pytest -q       # 19 tests
+```
+
+AGPL-3.0-only. Jean-Francois Brisson (Spark AI NLP), 2026.
