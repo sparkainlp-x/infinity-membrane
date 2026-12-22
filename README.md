@@ -239,9 +239,12 @@ config example + schema + validator: `examples/` +
 0.9, not 1.0; escalation threshold 0.60; pending story packs
 = draft only, no public performance).
 Support/investor one-pager: `SUPPORT.md` (no invented traction/
-funding; terms in writing, no up-front fee). Matrix / AI
-Community Centre proposal: https://zenodo.org/records/23644437
-(proposal/design, not results).
+funding; terms in writing, no up-front fee). Methods and
+limits: [`METHODS_LIMITS.md`](METHODS_LIMITS.md) — inputs,
+units, preregistered thresholds, and what this cannot prove.
+Matrix / AI Community Centre proposal:
+https://zenodo.org/records/25546972 (v1.3, proposal/design,
+not results).
 
 ## Play
 
