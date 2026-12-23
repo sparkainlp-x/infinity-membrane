@@ -123,7 +123,7 @@ about brains, universes, or quantum mechanics.
 
 Avatar software licence; holographic frame + monthly content;
 AI Community Centre (Matrix proposal,
-https://zenodo.org/records/23644437 — proposal/design, not
+https://zenodo.org/records/25546972 — proposal/design, not
 results); audit/replication sprint on the measured core;
 conference & education. No traction, funding, partnership, or
 endorsement claimed. Terms in writing before any payment; no

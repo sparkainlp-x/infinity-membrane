@@ -1,0 +1,15 @@
+# SPDX-License-Identifier: AGPL-3.0-only
+# Copyright (c) 2026 Jean-Francois Brisson (Spark AI NLP)
+# Infinity Membrane environment lock -- exact versions measured
+# 2026-12-22 in the verification environment (see REPRODUCIBILITY.md).
+# Interpreter (not expressible in a requirements file):
+#   CPython 3.11.10
+# Runtime dependency is numpy only; the rest is the pytest test stack.
+# Transitive pins are the exact versions present alongside pytest 9.2.0
+# in that environment, so a fresh venv resolves to the same set.
+iniconfig==2.3.1
+numpy==2.4.6
+packaging==26.3
+pluggy==1.7.0
+Pygments==2.21.0
+pytest==9.2.0

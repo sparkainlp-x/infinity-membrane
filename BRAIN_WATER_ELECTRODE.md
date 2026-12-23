@@ -2,8 +2,8 @@
 <!-- Copyright (c) 2026 Jean-Francois Brisson (Spark AI NLP) -->
 # Brain–Water–Electrode Membrane — concept (classical toy, passive only)
 
-Jean's concept, 2026-12-22: connect a human brain with water around
-electrodes, through the infinity membrane. Modelled here ONLY as a
+Jean's concept, 2026-12-22: a synthetic source field, a simulated conductive layer, and a
+simulated electrode array (Jean's brain-water-electrode metaphor). Modelled here ONLY as a
 classical toy simulation. **No claim about brains, EEG, consciousness,
 medicine, healing, or living systems. No stimulation. Not a device
 design and not instructions to build or wear anything.**
@@ -28,14 +28,10 @@ design and not instructions to build or wear anything.**
 - EEG scalp signals are microvolts; impedance imbalance converts
   common-mode mains into differential noise. Differential/reference
   design matters as much as the medium.
-- Safety summaries (teaching level, verify standard edition):
-  IEC 60601-1 patient auxiliary current, normal condition,
-  100 uA AC types B/BF, 10 uA CF, 10 uA DC; single fault 500/50 uA.
-  EEG applied parts are typically Type BF.
-- Stimulation (tDCS literature, NOT this concept): 1-2 mA,
-  25-35 cm2 saline sponge electrodes, tap water not recommended,
-  burns reported with drying/uneven contact. This is why the toy
-  validator rejects any stimulation config outright.
+- Safety: no current/voltage is applied in this lane, ever.
+  Stimulation literature exists and is explicitly out of scope;
+  no parameters are reproduced here. Validator rejects any
+  stimulation config outright.
 - Any real human work = credentialed researchers, ethics approval,
   certified equipment, data-use agreements. None exists here.
 

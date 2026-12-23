@@ -105,10 +105,12 @@ def validate_safety(cfg):
     """Literature summary gate. Passive only for this concept."""
     if cfg.get("stimulation_current_ma", 0) > 0:
         return False, "stimulation not allowed in this concept"
-    if cfg.get("patient_aux_dc_ua", 0) > 10:
-        return False, "DC patient auxiliary above 10 uA summary limit"
-    if cfg.get("patient_aux_ac_ua", 0) > 100:
-        return False, "AC patient auxiliary above 100 uA BF summary limit"
+    # Passive only: ANY applied/patient-auxiliary current rejected.
+    for k in ("patient_aux_dc_ua", "patient_aux_ac_ua",
+              "applied_current_ua", "injected_current_ua"):
+        v = cfg.get(k, 0)
+        if not isinstance(v,(int,float)) or v != v or v > 0:
+            return False, f"{k}: passive only, applied current rejected"
     if cfg.get("medium") == "tap" and cfg.get("stimulation_current_ma", 0) > 0:
         return False, "tap water contact for stimulation: burn risk"
     return True, "passive sensing config within summary limits"

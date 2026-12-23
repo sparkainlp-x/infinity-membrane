@@ -9,20 +9,28 @@ https://github.com/sparkainlp-x/infinity-membrane
 
 ## What it is — two layers
 
-1. **Pure scientific core.** Infinite holographic membrane frame
+> Honest limits: classical toy simulation only; no claim about
+> nature, brains, consciousness, quantum mechanics, or living
+> systems. Metaphors (bubble universes, wormholes, self-knowing)
+> name software mechanisms only. No human-contact pathway is
+> offered, sold, or roadmapped. Zero external observations exist.
+
+1. **Pure scientific core.** Capped holographic-metaphor membrane frame (classical toy; no optical holography modelled here)
    with crystallization: duplicate membranes → bubble universes →
    gated wormhole portals → past–present–future time ellipse →
    symmetry calibration → self-knowing factor → self-recreation.
-   Extensible, ultra-performant (compute linear in bubble cap),
+   Extensible; measured compute linear in bubble cap on 16x16 arrays,
    ready to receive any software idea as a preregistered plugin.
 2. **Avatar creation software on top.** Universal Avatar Frame:
    input idea/context/culture/commerce/language → guided arrow →
-   empathetic performing avatar. Bubble membranes are persona/
-   memory states, crystallization is measured confidence, gated
+   scripted performing avatar ("empathetic" = behaviour rules +
+   approved scripts, not felt emotion). Bubble membranes are persona/
+   memory states, crystallization is an internal alignment score
+   (NOT calibrated against correctness or user outcomes), gated
    portals pass only aligned help. Working prototype:
    `avatar-frame.html`. Linked concept: AI Community Centre /
    Spark AI Matrix proposal,
-   https://zenodo.org/records/23644437 (proposal/design, not
+   https://zenodo.org/records/25546972 (proposal/design, not
    results) — a governed community home for holographic
    characters created by the community itself.
 
@@ -61,9 +69,22 @@ persons with disabilities (Matrix proposal terms).
 No traction, signed clients, funding, partnership, or
 endorsement is claimed. The avatar is a governed software
 character: "empathetic" = behaviour rules + approved scripts +
-confidence gating; "autonomous" = approved performance loop,
+alignment-score gating (uncalibrated); "autonomous" = approved performance loop,
 human owns content/culture/decision. The science is a classical
 toy simulation; it proves properties of the model, not of
 nature. **Terms in writing before any payment. No up-front fee
 to intermediaries. No personal guarantee.** Jean approves every
 send, signature, and public claim personally.
+
+## Privacy / deployment gate
+
+No pilot collects personal data by default. Face/voice likeness
+requires written consent with revocation; audit ledger records
+approver + version + expiry only, retained per written pilot
+terms; minors excluded unless a host institution's safeguards
+and applicable law (PIPEDA in Canada; Law 25 in Quebec; GDPR/
+EU AI Act in EU) are named in writing before deployment.
+Spawned avatar variants are drafts: they cannot perform until a
+human approves the exact content. Public disclosure text:
+"You are interacting with a scripted software character
+approved by [host]. It is not a person."

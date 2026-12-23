@@ -5,7 +5,7 @@
 
 ## Layer 1: scientific core (`infinity.py`, `checks_*.py`)
 
-Pure, extensible, ultra-performant holographic membrane frame
+Pure, extensible, holographic-metaphor membrane frame
 with crystallization. No avatar, commerce, or UI concepts inside
 the core. Classical toy only; measured, preregistered, FAILs kept.
 
@@ -61,7 +61,7 @@ the recursion rule; the cap is honest and priced in compute.
 
 `avatar-frame.html` + `UNIVERSAL_AVATAR_FRAME.md`. Consumes
 Layer 1 concepts only through a config surface: bubble
-membranes = persona/memory states, crystallization = confidence,
+membranes = persona/memory states, crystallization = internal alignment score (uncalibrated),
 gated portals = aligned-help coupling, ellipse = past/present/
 future weighting, self-recreation = variant states. Empathy
 gates, cultural authority, human approval, audit ledger live in
@@ -71,5 +71,5 @@ clean and the product stays governed.
 ## Support / investor surface
 
 `SUPPORT.md` one-pager: what is measured, what is prototype,
-what is proposal (Matrix Zenodo 23644437), commercial paths,
+what is proposal (Matrix Zenodo 25546972), commercial paths,
 honest limits, terms-in-writing / no-up-front-fee rule.

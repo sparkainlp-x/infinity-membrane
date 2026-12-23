@@ -16,6 +16,52 @@ as a classical toy simulation, built on the SETIE core equation.
 > statistic. "Future" = the target pattern h. "Infinity" = a
 > recursion rule with an honest cap (24 bubbles canonical).
 
+## How to read this README — metaphor vs falsifiable
+
+Every evocative name in this repo is a **metaphor label** for a
+plain mechanism in code. The science content is only the
+**falsifiable** column: a preregistered bar, fresh seeds, and a
+result that could have come out the other way — several did, and
+those FAILs stay in the record below. If a sentence cannot be
+restated without the metaphor, it is not a claim of this repo.
+
+| Metaphor label | What the code actually does | Falsifiable statement (how it could fail) |
+|---|---|---|
+| Bubble universe | A group of 16×16 arrays ("membranes") updated by one equation | Gated coupling raises crystallized fraction vs no coupling by a frozen bar (v0.1 H1, v0.3 H4) — could have been ≤ 0 |
+| Wormhole portal | A coupling mask: 10–30% of sites copy a partner bubble's value; "gated" keeps only aligned help (`max(partner,0)`) | Gated beats open portals (v0.1 H2, v0.2 H3); open portals at 0.30 collapse — drag is measurable, not assumed |
+| Time ellipse / future | Weights on past (exponential memory), present (x), target pattern h, summing to 0.9 | Allocating weight to past+future beats present-only (v0.1 H3); **rotation itself failed** (v0.1 H4, v0.3 H8 scrambled null) |
+| Self-knowing factor D | Fraction of a bubble's carrier sites crystallized on target; gains scale by (1+α·D) | α > 0 helps when carriers are scarce, f=0.05 (v0.1 H6) — could have been neutral or harmful |
+| Infinity / self-recreation | A bubble ≥ 0.60 crystallized spawns a mutated duplicate, recursively, to a stated cap (12/24/48/96) | One bubble reaches cap with mean generation ≥ bar (v0.1 H9, v0.5 H10); generation depth is cap-limited (v0.5 H8 FAIL kept) |
+| Crystallization | Fraction of sites within a hit threshold of the target pattern | Every hypothesis above is scored on this number against frozen bars, primary + robustness seed sets |
+| CERN collision (v0.6–v0.7) | Two crystallized array groups overlap; damage = crystallized-fraction drop in the overlap footprint | Gated impulse = zero damage, open = energy-scaled damage, repaired in 15 steps (v0.6.2 8/9, H3 FAIL kept); no fatigue / no alignment requirement (v0.7 H6/H7 FAILs kept) |
+| Brain-water-electrode (v0.8) | Synthetic source pattern → simulated conductive layer → simulated electrode array → reconstruction correlation | Saline beats dry/tap, 16 electrodes beat 4 (7/10, FAILs kept); seawater shunt **not** shown |
+| Crystal symmetry (v0.9) | Symmetry projection (C2/C3/C4/C6) applied to the simulated electrode ring | Projection helps a symmetric source and destroys an asymmetric one (8/10); C3 ring loses to random (H5 FAIL kept) |
+| Voltage chain (v1.0) | Passive-sensing arithmetic: µV scaling, impedance divider, Johnson/amplifier noise, CMRR, clipping, ADC quantization | 50 µV beats 10 µV, gain×offset clips, CMRR mismatch collapses correlation (7/10, FAILs kept); nothing is applied to a person |
+| Binaural beat (v1.1) | Left/right synthetic carriers fc∓δ/2, envelope beat, Kuramoto phase-locking statistic (PLV) | Beat recovered exactly 4–40 Hz, mono null, PLV peaks near δ=10 Hz (9/10, H8 FAIL kept); no entrainment claim |
+| Holographic symbols | One registry of glyphs duplicated as linked cards across modules, with a duplication validator | Validator separates intentional sharing from accidental duplication (tests in `test_holographic_symbols.py`) |
+| Universal avatar (Layer 2) | Config schema + validator + HTML prototype: idea/context → avatar configuration, empathy/cultural-authority gates | Validator accepts/rejects configs against stated rules (ellipse weights sum 0.9, escalation threshold 0.60); story packs pending = draft only, no performance claim |
+
+## Synthetic vs physical — separation table
+
+Everything measured in this repo is **synthetic**: numbers
+produced by the code above on stated seeds. Nothing here is a
+physical measurement. The right-hand column names what a
+physical claim would require — none of it has been done, and no
+result below should be read as evidence for it.
+
+| Domain | Synthetic (in this repo, measured) | Physical (NOT measured; would require) | Status |
+|---|---|---|---|
+| Membranes / bubbles | Array dynamics, crystallized fraction, spawn generations | Any real membrane, universe, or spacetime behaviour | Toy only; no physical analogue claimed |
+| Portals | Coupling-mask gain/drag between array groups | Wormholes, nonlocal coupling, faster-than-light anything | Metaphor only |
+| Time ellipse | Weight allocation across memory/state/target | Time travel, precognition, physical time structure | Metaphor only; rotation FAIL kept |
+| Collision | Overlap-footprint damage and repair steps | Particle collisions, cross-sections, detector data (real centrality is inferred via Glauber modelling — no toy analogue) | Geometry vocabulary only |
+| Brain-water-electrode | Reconstruction correlation through a simulated conductive layer | EEG on a person, electrode hardware, saline/seawater bench tests | Passive simulation only; no stimulation, no medical claim |
+| Crystal symmetry | Projection gain/loss on simulated ring geometry | Quartz/crystal devices, healing or energy effects | Geometry only; claim validator rejects healing/energy configs |
+| Voltage chain | Noise/clipping/quantization arithmetic at µV scale | Bench measurement with real amplifiers, electrodes, ADCs | Arithmetic only; no voltage/current applied to a human |
+| Binaural | Beat recovery and PLV of synthetic oscillators | Human listening studies, EEG entrainment measurement | Signal toy only; demo volume capped, no flash |
+| Avatar / culture | Config validation, gate rules, prototype UI | Community deployment, cultural-authority review, user outcomes | Draft; story packs pending, human-gated |
+| Observer | Shadow-read difference exactly 0.0; writes raise | Any claim about consciousness or observation in nature | Software invariant only |
+
 ## The concept, mechanism by mechanism
 
 1. **Duplication** — each bubble holds M=4 membranes (16×16),
@@ -259,17 +305,19 @@ exactly as measured.
 ## Run
 
 ```
-python run_v010.py        # v0.1.0 frozen prereg, writes results
-python run_v020.py        # v0.2.0 frozen prereg, writes results
-python run_v030.py        # v0.3.0 audit adjudication, writes results
-python run_v040.py        # v0.4.0 Checks 8/9 adjudication, writes results
-python run_v050.py        # v0.5.0 repair + scaling, writes results
-python -m pytest -q       # 35 tests (28 core + 7 avatar config)
+python3 run_v010.py       # v0.1.0 frozen prereg, writes results
+python3 run_v020.py       # v0.2.0 frozen prereg, writes results
+python3 run_v030.py       # v0.3.0 audit adjudication, writes results
+python3 run_v040.py       # v0.4.0 Checks 8/9 adjudication, writes results
+python3 run_v050.py       # v0.5.0 repair + scaling, writes results
+python3 run_v062.py       # v0.6.2 collision immediate endpoint
+python3 run_v070.py       # v0.7.0 collision deep sweep
+python3 run_v080.py       # v0.8.0 brain-water-electrode (toy, passive)
+python3 run_v090.py       # v0.9.0 crystal symmetry (toy, geometry)
+python3 run_v100.py       # v1.0.0 voltage chain (toy, passive)
+python3 run_v110.py       # v1.1.0 binaural frequency (toy signal)
+python3 -m pytest -q      # 85 tests
 ```
-
-## Licence
-
-AGPL-3.0-only. Copyright (c) 2026 Jean-Francois Brisson (Spark AI NLP). See LICENSE.
 
 ## Measured results — v0.6.x membrane collision (CERN metaphor only)
 
@@ -283,6 +331,23 @@ kept** — gated collision zero damage (cryst_post 1.000), open
 −0.150 in overlap footprint only, energy-scaled, fully repaired
 in 15 steps; off-axis does not protect (−0.012). Game:
 `collision-game.html`.
+
+## Measured results — v0.7.0 collision deep sweep (CERN metaphor only)
+
+Energy/impact/dose/recovery sweep plus observer calibrator,
+fresh seeds 7710000s/7720000s n=96+96. **9/12 PASS both sets,
+H6/H7/H12 FAILs kept**: damage threshold between energy 0.5–1,
+saturating ≈0.188; near-miss impact (b12) protects, off-axis
+b4 is worse (confirming the v0.6.2 FAIL); gated dose robust at
+zero damage; recovery half-life 1–2 steps. FAILs: no fatigue
+over 5 repeats (full repair between), independent partner
+still zero damage under gating (alignment not required), and
+the scattering proxy saturates at 0.500 for gated and open
+alike — proxy invalid, to be replaced. Observer shadow diff
+0.0 exact. Full table `results_v0.7.0.md`. Analogy limit:
+real centrality/impact parameter is inferred via Glauber
+modelling, not directly measured; overlap geometry,
+Npart/Ncoll and cross-section/luminosity have no toy analogue.
 
 ## Measured results — v0.8.0 brain-water-electrode membrane (toy, passive only)
 
@@ -342,3 +407,37 @@ Same glyph, same meaning. Validator separates intentional sharing
 from accidental duplication (duplicate glyph/id/alias, repeated or
 broken links). Index: `HOLOGRAPHIC_SYMBOLS.md`, visual page
 `holographic-symbols.html`, tests `test_holographic_symbols.py`.
+
+## Zenodo abstract — draft, on hold
+
+`ZENODO_ABSTRACT_DRAFT.md` holds a draft title/abstract/keywords
+for a possible future Zenodo deposit of this repo. **Hold: not
+uploaded, no DOI minted or claimed for this repo.** The Matrix /
+AI Community Centre proposal linked above
+(https://zenodo.org/records/25546972) is a separate record and
+is not a deposit of this code or these results.
+
+## Measured results — v1.2.0 confounding controls (toy, passive only)
+
+Synthetic time-series confound model for the brain-water /
+voltage / crystal / binaural chain: mains hum 50/60 converted
+by impedance mismatch and CMRR, polarization offset+settling,
+leakage (bias current x impedance; insulation resistance),
+drift, reference noise/drift and mixed-metal galvanic offset,
+ground loop, sampling aliasing of mains and binaural carrier,
+electrode material sets. Controls: correct vs wrong notch,
+AC coupling + settling discard, average re-reference,
+balancing, shielding, anti-alias before sampling, matched
+reference, sham. **17/17 both fresh seed sets**: wrong notch
+leaves 100% hum, post-alias notch is a no-op, stainless DC
+clip .60 vs Ag/AgCl 0, mixed reference clips 100%, sham floor
+controlled 1.2 uV vs uncontrolled 19 uV, HP cost on true
+0.2 Hz signal 87% loss. Residual: stainless settling-tail
+broadband 353-368 uV despite narrowband rescue. Parameters
+are illustrative synthetic orders, not measurements; no
+brain/EEG/medical/stimulation claim. Catalogue:
+`CONTROLS.md`, results: `results_v1.2.0.md`.
+
+## Licence
+
+AGPL-3.0-only. Copyright (c) 2026 Jean-Francois Brisson (Spark AI NLP). See LICENSE.

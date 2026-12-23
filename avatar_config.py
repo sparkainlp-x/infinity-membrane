@@ -233,9 +233,22 @@ def validate_avatar_config(cfg):
         errors.append(f"audit_ledger.required_fields missing "
                       f"{sorted(missing)}")
 
+    # Outside-box hard gate: warnings cannot stop performance, so
+    # readiness requires gated portal, threshold >= forming floor,
+    # accessibility all true, sane caps, canonical ellipse total.
+    ready = bool(packs_ready and portal.get("mode") == "gated"
+        and _is_num(thr) and thr >= CRYST_FORMING
+        and all(acc.get(k) is True for k in
+                ("captions","plain_language","large_text","audio_option"))
+        and isinstance(cap,int) and cap <= 96
+        and isinstance(mpb,int) and mpb <= 8
+        and abs(total - ELLIPSE_TOTAL_CANONICAL) <= 1e-9
+        and not any(k in cfg for k in
+                    ("stimulation","medical_advice",
+                     "public_without_approval")))
     valid = not errors
     return {"valid": valid,
-            "performance_ready": bool(valid and packs_ready),
+            "performance_ready": bool(valid and ready),
             "errors": errors, "warnings": warnings,
             "derived": derived}
 
