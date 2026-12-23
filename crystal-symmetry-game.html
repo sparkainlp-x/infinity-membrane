@@ -1,0 +1,42 @@
+<!-- SPDX-License-Identifier: AGPL-3.0-only -->
+<!-- Copyright (c) 2026 Jean-Francois Brisson (Spark AI NLP) -->
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<title>Crystal symmetry around electrode — toy v0.9</title>
+<style>body{background:#05070f;color:#dfe8ff;font-family:system-ui;text-align:center}
+canvas{background:#0a1020;border:1px solid #2a3a66;border-radius:12px}
+button{margin:4px;padding:8px 14px;border-radius:8px}</style></head><body>
+<h2>💎 Crystal symmetry around brain–water electrode (toy)</h2>
+<p>Geometry only. No healing / energy / brain claim. Symmetry helps
+only when the pattern shares it (v0.9: 8/10, FAILs kept).</p>
+<canvas id="c" width="520" height="520"></canvas><br>
+<button onclick="draw(6)">C6 hexagonal</button>
+<button onclick="draw(3)">C3 trigonal (quartz-like)</button>
+<button onclick="draw(4)">C4 tetragonal</button>
+<button onclick="draw(2)">C2</button>
+<p id="t"></p>
+<script>
+const ctx=document.getElementById('c').getContext('2d');
+function draw(n){ctx.clearRect(0,0,520,520);const cx=260,cy=260;
+ // crystal shell polygon
+ ctx.strokeStyle='#7fd4ff';ctx.lineWidth=3;ctx.beginPath();
+ for(let k=0;k<=n;k++){const a=2*Math.PI*k/n-Math.PI/2;
+  const x=cx+230*Math.cos(a),y=cy+230*Math.sin(a);
+  k?ctx.lineTo(x,y):ctx.moveTo(x,y);}ctx.stroke();
+ // water disc
+ ctx.fillStyle='rgba(40,110,200,.25)';ctx.beginPath();
+ ctx.arc(cx,cy,190,0,7);ctx.fill();
+ // electrode orbits
+ for(const r of[80,150])for(let k=0;k<n;k++){
+  const a=2*Math.PI*k/n-Math.PI/2;
+  ctx.fillStyle='#ffd76a';ctx.beginPath();
+  ctx.arc(cx+r*Math.cos(a),cy+r*Math.sin(a),11,0,7);ctx.fill();
+  ctx.strokeStyle='rgba(255,215,106,.35)';ctx.beginPath();
+  ctx.moveTo(cx,cy);ctx.lineTo(cx+r*Math.cos(a),cy+r*Math.sin(a));ctx.stroke();}
+ ctx.fillStyle='#fff';ctx.beginPath();ctx.arc(cx,cy,9,0,7);ctx.fill();
+ document.getElementById('t').textContent=
+  'C'+n+' shell, orbit-averaged electrodes. '+
+  (n===6?'Hexagonal sampling measured best (corr .755/.761).':
+   n===3?'Trigonal ring lost to random layout — coverage beats symmetry (H5 FAIL).':
+   'Projection order measured C6 ≥ C3 ≥ C2 on symmetric source.');}
+draw(6);
+</script></body></html>

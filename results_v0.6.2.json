@@ -1,0 +1,294 @@
+{
+ "primary": {
+  "arms": {
+   "gated": {
+    "cryst": 1.0,
+    "cryst_post": 1.0,
+    "cryst_post_overlap": 1.0,
+    "cryst_post_outside": 1.0,
+    "deposited": 1.1898235779418587,
+    "sym_err": 0.03382317970714042,
+    "scattering": 0.5,
+    "observer_steps": 0.0
+   },
+   "open": {
+    "cryst": 1.0,
+    "cryst_post": 0.8496297200520834,
+    "cryst_post_overlap": 0.6562965029761906,
+    "cryst_post_outside": 1.0,
+    "deposited": 2.083059098351153,
+    "sym_err": 0.03382317970714042,
+    "scattering": 0.5,
+    "observer_steps": 0.0
+   },
+   "none": {
+    "cryst": 1.0,
+    "cryst_post": 1.0,
+    "cryst_post_overlap": 1.0,
+    "cryst_post_outside": 1.0,
+    "deposited": 0.0,
+    "sym_err": 0.03382317970714042,
+    "scattering": 0.5,
+    "observer_steps": 0.0
+   },
+   "open_b4": {
+    "cryst": 1.0,
+    "cryst_post": 0.8371988932291666,
+    "cryst_post_overlap": 0.5832291666666667,
+    "cryst_post_outside": 1.0,
+    "deposited": 2.083424992917165,
+    "sym_err": 0.03382317970714042,
+    "scattering": 0.5,
+    "observer_steps": 0.0
+   },
+   "open_b8": {
+    "cryst": 1.0,
+    "cryst_post": 0.924346923828125,
+    "cryst_post_overlap": 0.6541573660714285,
+    "cryst_post_outside": 1.0,
+    "deposited": 2.082515348028289,
+    "sym_err": 0.03382317970714042,
+    "scattering": 0.5,
+    "observer_steps": 0.0
+   },
+   "open_E05": {
+    "cryst": 1.0,
+    "cryst_post": 0.9858907063802084,
+    "cryst_post_overlap": 0.9677501860119048,
+    "cryst_post_outside": 1.0,
+    "deposited": 0.23145101092790585,
+    "sym_err": 0.03382317970714042,
+    "scattering": 0.5,
+    "observer_steps": 0.0
+   },
+   "open_E30": {
+    "cryst": 1.0,
+    "cryst_post": 0.8129374186197916,
+    "cryst_post_overlap": 0.5724283854166665,
+    "cryst_post_outside": 1.0,
+    "deposited": 8.332236393404612,
+    "sym_err": 0.03382317970714042,
+    "scattering": 0.5,
+    "observer_steps": 0.0
+   },
+   "gated_E05": {
+    "cryst": 1.0,
+    "cryst_post": 1.0,
+    "cryst_post_overlap": 1.0,
+    "cryst_post_outside": 1.0,
+    "deposited": 0.13220261977131764,
+    "sym_err": 0.03382317970714042,
+    "scattering": 0.5,
+    "observer_steps": 0.0
+   },
+   "gated_E30": {
+    "cryst": 1.0,
+    "cryst_post": 1.0,
+    "cryst_post_overlap": 1.0,
+    "cryst_post_outside": 1.0,
+    "deposited": 4.759294311767435,
+    "sym_err": 0.03382317970714042,
+    "scattering": 0.5,
+    "observer_steps": 0.0
+   },
+   "project": {
+    "cryst": 1.0,
+    "cryst_post": 1.0,
+    "cryst_post_overlap": 1.0,
+    "cryst_post_outside": 1.0,
+    "deposited": 1.189249378691087,
+    "sym_err": 0.0,
+    "scattering": 0.5,
+    "observer_steps": 0.0
+   },
+   "observer": {
+    "cryst": 1.0,
+    "cryst_post": 1.0,
+    "cryst_post_overlap": 1.0,
+    "cryst_post_outside": 1.0,
+    "deposited": 1.1898235779418587,
+    "sym_err": 0.03382317970714042,
+    "scattering": 0.5,
+    "observer_steps": 26.0
+   }
+  },
+  "hypotheses": {
+   "H1": 0.15037027994791663,
+   "H2": 0.0,
+   "H3": -0.01243082682291674,
+   "H4": [
+    0.13220261977131764,
+    1.1898235779418587,
+    4.759294311767435
+   ],
+   "H5": -0.17295328776041674,
+   "H6": 1.0,
+   "H7": 0.3437034970238094,
+   "H8": 0.15037027994791663,
+   "H9": 0.0
+  },
+  "verdicts": {
+   "H1": true,
+   "H2": true,
+   "H3": false,
+   "H4": true,
+   "H5": true,
+   "H6": true,
+   "H7": true,
+   "H8": true,
+   "H9": true
+  }
+ },
+ "robustness": {
+  "arms": {
+   "gated": {
+    "cryst": 1.0,
+    "cryst_post": 1.0,
+    "cryst_post_overlap": 1.0,
+    "cryst_post_outside": 1.0,
+    "deposited": 1.1894640507326855,
+    "sym_err": 0.03382685032533487,
+    "scattering": 0.5,
+    "observer_steps": 0.0
+   },
+   "open": {
+    "cryst": 1.0,
+    "cryst_post": 0.8497314453125,
+    "cryst_post_overlap": 0.6565290178571429,
+    "cryst_post_outside": 1.0,
+    "deposited": 2.082705789489491,
+    "sym_err": 0.03382685032533487,
+    "scattering": 0.5,
+    "observer_steps": 0.0
+   },
+   "none": {
+    "cryst": 1.0,
+    "cryst_post": 1.0,
+    "cryst_post_overlap": 1.0,
+    "cryst_post_outside": 1.0,
+    "deposited": 0.0,
+    "sym_err": 0.03382685032533487,
+    "scattering": 0.5,
+    "observer_steps": 0.0
+   },
+   "open_b4": {
+    "cryst": 1.0,
+    "cryst_post": 0.8374532063802084,
+    "cryst_post_overlap": 0.5838802083333333,
+    "cryst_post_outside": 1.0,
+    "deposited": 2.083810549165986,
+    "sym_err": 0.03382685032533487,
+    "scattering": 0.5,
+    "observer_steps": 0.0
+   },
+   "open_b8": {
+    "cryst": 1.0,
+    "cryst_post": 0.9248860677083334,
+    "cryst_post_overlap": 0.6566220238095238,
+    "cryst_post_outside": 1.0,
+    "deposited": 2.083304497942045,
+    "sym_err": 0.03382685032533487,
+    "scattering": 0.5,
+    "observer_steps": 0.0
+   },
+   "open_E05": {
+    "cryst": 1.0,
+    "cryst_post": 0.9861348470052084,
+    "cryst_post_overlap": 0.9683082217261904,
+    "cryst_post_outside": 1.0,
+    "deposited": 0.2314117543877212,
+    "sym_err": 0.03382685032533487,
+    "scattering": 0.5,
+    "observer_steps": 0.0
+   },
+   "open_E30": {
+    "cryst": 1.0,
+    "cryst_post": 0.8129374186197916,
+    "cryst_post_overlap": 0.5724283854166666,
+    "cryst_post_outside": 1.0,
+    "deposited": 8.330823157957964,
+    "sym_err": 0.03382685032533487,
+    "scattering": 0.5,
+    "observer_steps": 0.0
+   },
+   "gated_E05": {
+    "cryst": 1.0,
+    "cryst_post": 1.0,
+    "cryst_post_overlap": 1.0,
+    "cryst_post_outside": 1.0,
+    "deposited": 0.13216267230363174,
+    "sym_err": 0.03382685032533487,
+    "scattering": 0.5,
+    "observer_steps": 0.0
+   },
+   "gated_E30": {
+    "cryst": 1.0,
+    "cryst_post": 1.0,
+    "cryst_post_overlap": 1.0,
+    "cryst_post_outside": 1.0,
+    "deposited": 4.757856202930742,
+    "sym_err": 0.03382685032533487,
+    "scattering": 0.5,
+    "observer_steps": 0.0
+   },
+   "project": {
+    "cryst": 1.0,
+    "cryst_post": 1.0,
+    "cryst_post_overlap": 1.0,
+    "cryst_post_outside": 1.0,
+    "deposited": 1.1888760892327674,
+    "sym_err": 0.0,
+    "scattering": 0.5,
+    "observer_steps": 0.0
+   },
+   "observer": {
+    "cryst": 1.0,
+    "cryst_post": 1.0,
+    "cryst_post_overlap": 1.0,
+    "cryst_post_outside": 1.0,
+    "deposited": 1.1894640507326855,
+    "sym_err": 0.03382685032533487,
+    "scattering": 0.5,
+    "observer_steps": 26.0
+   }
+  },
+  "hypotheses": {
+   "H1": 0.1502685546875,
+   "H2": 0.0,
+   "H3": -0.01227823893229163,
+   "H4": [
+    0.13216267230363174,
+    1.1894640507326855,
+    4.757856202930742
+   ],
+   "H5": -0.17319742838541674,
+   "H6": 1.0,
+   "H7": 0.3434709821428571,
+   "H8": 0.1502685546875,
+   "H9": 0.0
+  },
+  "verdicts": {
+   "H1": true,
+   "H2": true,
+   "H3": false,
+   "H4": true,
+   "H5": true,
+   "H6": true,
+   "H7": true,
+   "H8": true,
+   "H9": true
+  }
+ },
+ "both_pass": {
+  "H1": true,
+  "H2": true,
+  "H3": false,
+  "H4": true,
+  "H5": true,
+  "H6": true,
+  "H7": true,
+  "H8": true,
+  "H9": true
+ },
+ "score": "8/9"
+}

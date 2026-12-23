@@ -1,0 +1,250 @@
+{
+ "primary": {
+  "arms": {
+   "gated": {
+    "cryst": 1.0,
+    "cryst_post": 1.0,
+    "deposited": 1.1904625372943036,
+    "sym_err": 0.03376539215919842,
+    "scattering": 0.5,
+    "observer_steps": 0.0
+   },
+   "open": {
+    "cryst": 1.0,
+    "cryst_post": 0.848663330078125,
+    "deposited": 2.0829830658262343,
+    "sym_err": 0.03376539215919842,
+    "scattering": 0.5,
+    "observer_steps": 0.0
+   },
+   "none": {
+    "cryst": 1.0,
+    "cryst_post": 1.0,
+    "deposited": 0.0,
+    "sym_err": 0.03376539215919842,
+    "scattering": 0.5,
+    "observer_steps": 0.0
+   },
+   "gated_b4": {
+    "cryst": 1.0,
+    "cryst_post": 1.0,
+    "deposited": 1.0003784502612478,
+    "sym_err": 0.03376539215919842,
+    "scattering": 0.5,
+    "observer_steps": 0.0
+   },
+   "gated_b8": {
+    "cryst": 1.0,
+    "cryst_post": 1.0,
+    "deposited": 1.1911568827838688,
+    "sym_err": 0.03376539215919842,
+    "scattering": 0.5,
+    "observer_steps": 0.0
+   },
+   "open_E05": {
+    "cryst": 1.0,
+    "cryst_post": 0.9854227701822916,
+    "deposited": 0.23144256286958156,
+    "sym_err": 0.03376539215919842,
+    "scattering": 0.5,
+    "observer_steps": 0.0
+   },
+   "open_E30": {
+    "cryst": 1.0,
+    "cryst_post": 0.8129069010416666,
+    "deposited": 8.331932263304937,
+    "sym_err": 0.03376539215919842,
+    "scattering": 0.5,
+    "observer_steps": 0.0
+   },
+   "gated_E05": {
+    "cryst": 1.0,
+    "cryst_post": 1.0,
+    "deposited": 0.13227361525492262,
+    "sym_err": 0.03376539215919842,
+    "scattering": 0.5,
+    "observer_steps": 0.0
+   },
+   "gated_E30": {
+    "cryst": 1.0,
+    "cryst_post": 1.0,
+    "deposited": 4.7618501491772145,
+    "sym_err": 0.03376539215919842,
+    "scattering": 0.5,
+    "observer_steps": 0.0
+   },
+   "project": {
+    "cryst": 1.0,
+    "cryst_post": 1.0,
+    "deposited": 1.1898835326776773,
+    "sym_err": 0.0,
+    "scattering": 0.5,
+    "observer_steps": 0.0
+   },
+   "observer": {
+    "cryst": 1.0,
+    "cryst_post": 1.0,
+    "deposited": 1.1904625372943036,
+    "sym_err": 0.03376539215919842,
+    "scattering": 0.5,
+    "observer_steps": 26.0
+   }
+  },
+  "hypotheses": {
+   "H1": 0.0,
+   "H2": 0.0,
+   "H3": 0.0,
+   "H4": [
+    0.13227361525492262,
+    1.1904625372943036,
+    4.7618501491772145
+   ],
+   "H5": 0.0,
+   "H6": 1.0,
+   "H7": 0.0,
+   "H8": 0.0,
+   "H9": 0.0
+  },
+  "verdicts": {
+   "H1": false,
+   "H2": true,
+   "H3": false,
+   "H4": true,
+   "H5": false,
+   "H6": true,
+   "H7": false,
+   "H8": false,
+   "H9": true
+  }
+ },
+ "robustness": {
+  "arms": {
+   "gated": {
+    "cryst": 1.0,
+    "cryst_post": 1.0,
+    "deposited": 1.1897968677683184,
+    "sym_err": 0.03390737863382226,
+    "scattering": 0.5,
+    "observer_steps": 0.0
+   },
+   "open": {
+    "cryst": 1.0,
+    "cryst_post": 0.8485209147135416,
+    "deposited": 2.0825262532924573,
+    "sym_err": 0.03390737863382226,
+    "scattering": 0.5,
+    "observer_steps": 0.0
+   },
+   "none": {
+    "cryst": 1.0,
+    "cryst_post": 1.0,
+    "deposited": 0.0,
+    "sym_err": 0.03390737863382226,
+    "scattering": 0.5,
+    "observer_steps": 0.0
+   },
+   "gated_b4": {
+    "cryst": 1.0,
+    "cryst_post": 1.0,
+    "deposited": 0.9993998644172359,
+    "sym_err": 0.03390737863382226,
+    "scattering": 0.5,
+    "observer_steps": 0.0
+   },
+   "gated_b8": {
+    "cryst": 1.0,
+    "cryst_post": 1.0,
+    "deposited": 1.1898553576783553,
+    "sym_err": 0.03390737863382226,
+    "scattering": 0.5,
+    "observer_steps": 0.0
+   },
+   "open_E05": {
+    "cryst": 1.0,
+    "cryst_post": 0.9862060546875,
+    "deposited": 0.2313918059213841,
+    "sym_err": 0.03390737863382226,
+    "scattering": 0.5,
+    "observer_steps": 0.0
+   },
+   "open_E30": {
+    "cryst": 1.0,
+    "cryst_post": 0.8129069010416666,
+    "deposited": 8.33010501316983,
+    "sym_err": 0.03390737863382226,
+    "scattering": 0.5,
+    "observer_steps": 0.0
+   },
+   "gated_E05": {
+    "cryst": 1.0,
+    "cryst_post": 1.0,
+    "deposited": 0.13219965197425762,
+    "sym_err": 0.03390737863382226,
+    "scattering": 0.5,
+    "observer_steps": 0.0
+   },
+   "gated_E30": {
+    "cryst": 1.0,
+    "cryst_post": 1.0,
+    "deposited": 4.759187471073274,
+    "sym_err": 0.03390737863382226,
+    "scattering": 0.5,
+    "observer_steps": 0.0
+   },
+   "project": {
+    "cryst": 1.0,
+    "cryst_post": 1.0,
+    "deposited": 1.1892182331525762,
+    "sym_err": 0.0,
+    "scattering": 0.5,
+    "observer_steps": 0.0
+   },
+   "observer": {
+    "cryst": 1.0,
+    "cryst_post": 1.0,
+    "deposited": 1.1897968677683184,
+    "sym_err": 0.03390737863382226,
+    "scattering": 0.5,
+    "observer_steps": 26.0
+   }
+  },
+  "hypotheses": {
+   "H1": 0.0,
+   "H2": 0.0,
+   "H3": 0.0,
+   "H4": [
+    0.13219965197425762,
+    1.1897968677683184,
+    4.759187471073274
+   ],
+   "H5": 0.0,
+   "H6": 1.0,
+   "H7": 0.0,
+   "H8": 0.0,
+   "H9": 0.0
+  },
+  "verdicts": {
+   "H1": false,
+   "H2": true,
+   "H3": false,
+   "H4": true,
+   "H5": false,
+   "H6": true,
+   "H7": false,
+   "H8": false,
+   "H9": true
+  }
+ },
+ "both_pass": {
+  "H1": false,
+  "H2": true,
+  "H3": false,
+  "H4": true,
+  "H5": false,
+  "H6": true,
+  "H7": false,
+  "H8": false,
+  "H9": true
+ },
+ "score": "4/9"
+}

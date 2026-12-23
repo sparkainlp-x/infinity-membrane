@@ -1,0 +1,45 @@
+<!-- SPDX-License-Identifier: AGPL-3.0-only -->
+<!-- Copyright (c) 2026 Jean-Francois Brisson (Spark AI NLP) -->
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<title>Brain-Water-Electrode Membrane — classical toy</title>
+<style>body{background:#04121f;color:#dff3ff;font-family:system-ui;text-align:center}
+canvas{background:#000;border:1px solid #2af;border-radius:12px}</style></head>
+<body><h1>🧠💧 Brain–Water–Electrode Membrane</h1>
+<p>Classical toy only. Passive sensing metaphor. No brain/medical claim.</p>
+<label>Medium <select id="m"><option>dry</option><option>tap</option>
+<option selected>saline</option><option>seawater</option><option>gated</option>
+<option>open</option></select></label>
+<label>Electrodes <input id="k" type="range" min="2" max="8" value="4"></label>
+<button onclick="draw()">Run</button><p id="out"></p>
+<canvas id="c" width="640" height="320"></canvas>
+<script>
+function draw(){const N=32,c=document.getElementById('c').getContext('2d');
+let s=[];for(let y=0;y<N;y++){s[y]=[];for(let x=0;x<N;x++)
+s[y][x]=Math.sin(x/5)+Math.cos(y/4)+Math.exp(-((x-16)**2+(y-16)**2)/40);}
+const med=document.getElementById('m').value;
+const blur={dry:0,tap:1,saline:3,seawater:6,gated:1,open:5}[med];
+const noise={dry:.55,tap:1.13,saline:.23,seawater:.13,gated:.23,open:.23}[med];
+let f=s.map(r=>r.slice());
+for(let i=0;i<blur;i++){let g=f.map(r=>r.slice());
+for(let y=1;y<N-1;y++)for(let x=1;x<N-1;x++)
+g[y][x]=.5*f[y][x]+.125*(f[y-1][x]+f[y+1][x]+f[y][x-1]+f[y][x+1]);f=g;}
+const side=+document.getElementById('k').value,pos=[];
+for(let i=0;i<side;i++)for(let j=0;j<side;j++)
+pos.push([4+i*(24/(side-1||1)),4+j*(24/(side-1||1))]);
+function paint(off,grid){for(let y=0;y<N;y++)for(let x=0;x<N;x++){
+let v=Math.max(-2,Math.min(2,grid[y][x]))/2;
+c.fillStyle=v>0?`rgb(${v*255},${180*v},255)`:`rgb(0,${-v*120},${-v*255})`;
+c.fillRect(off+x*10,y*10,10,10);}}
+paint(0,s);
+let rec=[];for(let y=0;y<N;y++){rec[y]=[];for(let x=0;x<N;x++){
+let num=0,den=0;for(const[py,px]of pos){let w=1/((y-py)**2+(x-px)**2+4);
+num+=w*(f[Math.round(py)][Math.round(px)]+(Math.random()-.5)*noise);den+=w;}
+rec[y][x]=num/den;}}
+paint(320,rec);
+c.fillStyle='#fff';for(const[py,px]of pos){c.beginPath();
+c.arc(320+px*10,py*10,4,0,7);c.fill();}
+document.getElementById('out').textContent=
+`Left: source membrane · Right: reconstruction via ${med} water, ${side*side} electrodes (noise sd ${noise})`;
+}
+draw();
+</script></body></html>

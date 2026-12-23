@@ -1,0 +1,39 @@
+<!-- SPDX-License-Identifier: AGPL-3.0-only -->
+<!-- Copyright (c) 2026 Jean-Francois Brisson (Spark AI NLP) -->
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<title>Binaural beat membrane — toy</title>
+<style>body{background:#0b1020;color:#e8ecff;font-family:sans-serif;text-align:center;padding:2em}
+button{font-size:1.1em;padding:.6em 1.4em;margin:.5em}canvas{background:#111a33;border-radius:12px}</style></head>
+<body><h1>Binaural beat membrane (toy)</h1>
+<p>Left 195 Hz + right 205 Hz = 10 Hz envelope beat. Headphones.
+Volume capped. Classical toy only — no brain entrainment or medical claim.</p>
+<canvas id="c" width="360" height="360"></canvas><br>
+<label>Beat Hz <input id="d" type="range" min="1" max="40" value="10"></label>
+<span id="dv">10</span><br>
+<button id="go">Start sound</button><button id="stop">Stop</button>
+<p id="msg">Static visual, no flashing. Stop anytime.</p>
+<script>
+let ctx,nodes=[];
+const cv=document.getElementById('c'),g=cv.getContext('2d');
+function draw(ph){g.clearRect(0,0,360,360);g.strokeStyle='#7fd4ff';
+ for(let ring=0;ring<2;ring++)for(let i=0;i<6;i++){let a=i*Math.PI/3+ph*(ring?0.5:1);
+  let r=ring?140:80,x=180+r*Math.cos(a),y=180+r*Math.sin(a);
+  g.beginPath();g.arc(x,y,14,0,7);g.stroke();}}
+draw(0);
+document.getElementById('d').oninput=e=>document.getElementById('dv').textContent=e.target.value;
+document.getElementById('go').onclick=()=>{
+ stopAll();ctx=new (window.AudioContext||window.webkitAudioContext)();
+ let d=+document.getElementById('d').value;
+ [[200-d/2,-1],[200+d/2,1]].forEach(([f,pan])=>{
+  let o=ctx.createOscillator(),gn=ctx.createGain(),p=ctx.createStereoPanner();
+  o.frequency.value=f;gn.gain.value=0.04;p.pan.value=pan; // capped ~-28 dBFS each
+  o.connect(gn).connect(p).connect(ctx.destination);o.start();nodes.push(o);});
+ let t0=performance.now();
+ (function anim(){if(!ctx)return;draw((performance.now()-t0)/1000*2*Math.PI*d/10);
+  requestAnimationFrame(anim);})();
+ document.getElementById('msg').textContent='Playing '+d+' Hz beat, capped volume.';};
+function stopAll(){nodes.forEach(o=>{try{o.stop()}catch(e){}});nodes=[];
+ if(ctx){ctx.close();ctx=null;}}
+document.getElementById('stop').onclick=()=>{stopAll();
+ document.getElementById('msg').textContent='Stopped.';draw(0);};
+</script></body></html>

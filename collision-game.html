@@ -1,0 +1,33 @@
+<!-- SPDX-License-Identifier: AGPL-3.0-only -->
+<!-- Copyright (c) 2026 Jean-Francois Brisson (Spark AI NLP) -->
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<title>Membrane Collision — classical toy, CERN metaphor only</title>
+<style>body{background:#050816;color:#e8ecff;font-family:system-ui;text-align:center}
+canvas{background:#000;border:1px solid #345}button,select,input{margin:4px}</style></head>
+<body><h2>∞ Membrane Collision</h2>
+<p>Classical toy ONLY. CERN = metaphor. No particle claim.<br>
+Measured v0.6.2: gated cryst_post 1.000, open 0.850, H3 off-axis FAIL kept.</p>
+<label>Mode <select id="mode"><option>gated</option><option>open</option><option>none</option></select></label>
+<label>Impact b <input id="b" type="range" min="0" max="8" value="0"></label>
+<label>Energy <input id="e" type="range" min="0.5" max="3" step="0.5" value="1.5"></label>
+<button onclick="run()">Collide</button>
+<div id="out"></div><canvas id="c" width="640" height="320"></canvas>
+<script>
+const cv=document.getElementById('c'),ctx=cv.getContext('2d');
+function draw(t,b,flash){ctx.clearRect(0,0,640,320);
+ const ax=80+t*180,bx=560-t*180,by=160+b*12;
+ for(const [x,y,col] of [[ax,160,'#4af'],[bx,by,'#f8a']]){
+  ctx.beginPath();ctx.arc(x,y,70,0,7);ctx.strokeStyle=col;ctx.lineWidth=3;ctx.stroke();
+  for(let i=0;i<40;i++){ctx.fillStyle=col;ctx.fillRect(x-60+((i*37)%120),y-60+((i*53)%120),4,4);}}
+ if(flash){ctx.beginPath();ctx.arc(320,160+b*6,50+flash*40,0,7);
+  ctx.fillStyle='rgba(255,220,120,.55)';ctx.fill();}}
+function run(){const mode=document.getElementById('mode').value,
+ b=+document.getElementById('b').value,e=+document.getElementById('e').value;
+ let t=0;const iv=setInterval(()=>{t+=0.04;draw(Math.min(t,1),b,t>0.9&&t<1.3?e/3:0);
+  if(t>1.6){clearInterval(iv);
+   const dmg=mode==='open'?Math.min(0.34,e*0.10):0;
+   document.getElementById('out').textContent=
+    mode+' b='+b+' E='+e+' → cryst_post ≈ '+(1-dmg).toFixed(3)+
+    ' (toy visual, measured numbers in results_v0.6.2.md)';}},40);}
+draw(0,0,0);
+</script></body></html>

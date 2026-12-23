@@ -1,0 +1,138 @@
+{
+ "A": {
+  "arms": {
+   "dry": {
+    "corr": 0.5133855213027362,
+    "snr_db": 1.4829946420260847,
+    "noise_sd": 0.5499999999999999
+   },
+   "tap": {
+    "corr": 0.45387687456179515,
+    "snr_db": 0.9622285861024767,
+    "noise_sd": 1.1338934190276817
+   },
+   "saline": {
+    "corr": 0.7274520528076412,
+    "snr_db": 2.1575110905257,
+    "noise_sd": 0.2335496832484569
+   },
+   "seawater": {
+    "corr": 0.7332987851344158,
+    "snr_db": 1.4305202570539761,
+    "noise_sd": 0.13349824784699546
+   },
+   "gated": {
+    "corr": 0.7279540075236617,
+    "snr_db": 2.203222738917266,
+    "noise_sd": 0.2335496832484569
+   },
+   "open": {
+    "corr": 0.7266162070173934,
+    "snr_db": 2.127030895756881,
+    "noise_sd": 0.2335496832484569
+   }
+  },
+  "k4": {
+   "corr": 0.23800335091205493,
+   "snr_db": 0.32613904217941175,
+   "noise_sd": 0.2335496832484569
+  },
+  "thick": {
+   "corr": 0.6587371541083433,
+   "snr_db": 1.2146296362176707,
+   "noise_sd": 0.2335496832484569
+  },
+  "dried": {
+   "corr": 0.5507874963181585,
+   "snr_db": 1.5742951389560738,
+   "noise_sd": 0.7006490497453707
+  },
+  "differential": {
+   "corr": 0.7274520528076412,
+   "snr_db": 2.1575110905257,
+   "noise_sd": 0.2335496832484569
+  },
+  "H": {
+   "H1_saline_gt_dry": true,
+   "H2_saline_gt_tap": true,
+   "H3_seawater_shunt": false,
+   "H4_gated_gt_open": false,
+   "H5_more_electrodes": true,
+   "H6_thick_worse": true,
+   "H7_drying_worse": true,
+   "H8_differential_snr": false,
+   "H9_observer": true,
+   "H10_safety_validator": true
+  },
+  "pass": 7,
+  "total": 10
+ },
+ "B": {
+  "arms": {
+   "dry": {
+    "corr": 0.5110603555166296,
+    "snr_db": 1.478494198755098,
+    "noise_sd": 0.5499999999999999
+   },
+   "tap": {
+    "corr": 0.4415678535016802,
+    "snr_db": 0.822350108605208,
+    "noise_sd": 1.1338934190276817
+   },
+   "saline": {
+    "corr": 0.7037738362307685,
+    "snr_db": 2.02824653608157,
+    "noise_sd": 0.2335496832484569
+   },
+   "seawater": {
+    "corr": 0.7088237177953834,
+    "snr_db": 1.3430346321533548,
+    "noise_sd": 0.13349824784699546
+   },
+   "gated": {
+    "corr": 0.7049794453277901,
+    "snr_db": 2.0767755050334875,
+    "noise_sd": 0.2335496832484569
+   },
+   "open": {
+    "corr": 0.7024719349331509,
+    "snr_db": 1.9961990017873612,
+    "noise_sd": 0.2335496832484569
+   }
+  },
+  "k4": {
+   "corr": 0.20898014086867822,
+   "snr_db": 0.25891155767163526,
+   "noise_sd": 0.2335496832484569
+  },
+  "thick": {
+   "corr": 0.6258958309279957,
+   "snr_db": 1.1309132545212834,
+   "noise_sd": 0.2335496832484569
+  },
+  "dried": {
+   "corr": 0.5293940627364538,
+   "snr_db": 1.4632032852867933,
+   "noise_sd": 0.7006490497453707
+  },
+  "differential": {
+   "corr": 0.7037738362307685,
+   "snr_db": 2.02824653608157,
+   "noise_sd": 0.2335496832484569
+  },
+  "H": {
+   "H1_saline_gt_dry": true,
+   "H2_saline_gt_tap": true,
+   "H3_seawater_shunt": false,
+   "H4_gated_gt_open": false,
+   "H5_more_electrodes": true,
+   "H6_thick_worse": true,
+   "H7_drying_worse": true,
+   "H8_differential_snr": false,
+   "H9_observer": true,
+   "H10_safety_validator": true
+  },
+  "pass": 7,
+  "total": 10
+ }
+}

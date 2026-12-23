@@ -1,0 +1,78 @@
+{
+ "A": {
+  "beat": {
+   "4": 4.0,
+   "10": 10.0,
+   "20": 20.0,
+   "40": 40.0
+  },
+  "mono_power": 0.023995481786260684,
+  "beat10_power": 0.5123598075801854,
+  "carrier100": 10.0,
+  "carrier400": 10.0,
+  "plv_coupled10": 0.8092147103144195,
+  "plv_uncoupled10": 0.3515654779394546,
+  "plv_delta4": 0.15596573033458935,
+  "plv_delta40": 0.029698085094772637,
+  "ring_sym_10uv": 0.5478576114343253,
+  "ring_sym_50uv": 0.5588467924338759,
+  "ring_sym_proj": 0.572090897640687,
+  "ring_asym": 0.6847481900585017,
+  "ring_asym_proj": 0.27798262082172764
+ },
+ "B": {
+  "beat": {
+   "4": 4.0,
+   "10": 10.0,
+   "20": 20.0,
+   "40": 40.0
+  },
+  "mono_power": 0.026922441324442256,
+  "beat10_power": 0.5122780508627741,
+  "carrier100": 10.0,
+  "carrier400": 10.0,
+  "plv_coupled10": 0.7956481693772043,
+  "plv_uncoupled10": 0.313293872698533,
+  "plv_delta4": 0.16413689745959295,
+  "plv_delta40": 0.029160043951606235,
+  "ring_sym_10uv": 0.5727118108160786,
+  "ring_sym_50uv": 0.585816841053062,
+  "ring_sym_proj": 0.5933620732799333,
+  "ring_asym": 0.6945183416495219,
+  "ring_asym_proj": 0.29290179971927227
+ },
+ "observer_diff": 0.0,
+ "observer_write": "write_raises",
+ "validator": {
+  "accept": true,
+  "entrainment": false,
+  "volume": false,
+  "flash": false,
+  "stimulation": false
+ },
+ "scores": {
+  "A": {
+   "H1": true,
+   "H2": true,
+   "H3": true,
+   "H4": true,
+   "H5": true,
+   "H6": true,
+   "H7": true,
+   "H8": false
+  },
+  "B": {
+   "H1": true,
+   "H2": true,
+   "H3": true,
+   "H4": true,
+   "H5": true,
+   "H6": true,
+   "H7": true,
+   "H8": false
+  },
+  "H9": true,
+  "H10": true
+ },
+ "passed_both": 9
+}

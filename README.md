@@ -270,3 +270,75 @@ python -m pytest -q       # 35 tests (28 core + 7 avatar config)
 ## Licence
 
 AGPL-3.0-only. Copyright (c) 2026 Jean-Francois Brisson (Spark AI NLP). See LICENSE.
+
+## Measured results — v0.6.x membrane collision (CERN metaphor only)
+
+Two crystallized bubble membranes collide: impact parameter,
+energy proxy, gated/open/none portal impulse, scattering damage
+footprint, recovery, symmetry, observer. Classical toy ONLY, no
+particle claim. v0.6.0 6/9 and v0.6.1 4/9 FAILs kept (weak
+pre-phase, saturated final endpoint — both disclosed in
+`results_v0.6.2.md`). v0.6.2 immediate endpoint: **8/9, H3 FAIL
+kept** — gated collision zero damage (cryst_post 1.000), open
+−0.150 in overlap footprint only, energy-scaled, fully repaired
+in 15 steps; off-axis does not protect (−0.012). Game:
+`collision-game.html`.
+
+## Measured results — v0.8.0 brain-water-electrode membrane (toy, passive only)
+
+Synthetic source pattern -> water layer (dry/tap/saline/seawater,
+gated vs open membrane) -> electrode array -> reconstruction.
+Classical toy ONLY, no brain/EEG/medical claim, no stimulation.
+**7/10 both seed sets, FAILs kept**: saline corr .727/.704 beats
+dry .513/.511 and tap .454/.442; 16 electrodes beat 4; thick
+water and drying hurt; observer 0.0; safety validator rejects
+stimulation configs. FAILs: seawater shunt not shown, gated
+approx open at broad spatial scale, differential-SNR metric flaw
+disclosed. Concept: `BRAIN_WATER_ELECTRODE.md`, game:
+`brain-water-game.html`, results: `results_v0.8.0.md`.
+
+## Measured results — v0.9.0 crystal symmetry (toy, geometry only)
+Crystal shell (C2/C3 trigonal quartz-like/C4/C6) around the
+brain-water electrode ring: symmetry projection, hex vs square
+layout, anisotropic shell, chirality, gated, observer.
+**8/10 both seed sets, FAILs kept**: projection helps symmetric
+source, destroys asymmetric; hex >= square; C3 ring loses to
+random (H5 FAIL); alignment null (H6 FAIL); chirality null;
+observer 0.0; claim validator rejects healing/energy configs.
+No healing/energy/brain claim. `results_v0.9.0.md`,
+`crystal-symmetry-game.html`.
+
+## Measured results — v1.0.0 voltage chain (toy, passive only)
+Passive sensing voltage added to the crystal brain-water
+electrode: source uV scaling, impedance divider, Johnson +
+amplifier noise floor, CMRR mismatch conversion, gain/DC-offset
+clipping, ADC bits/quantization, C6 projection in microvolts.
+No voltage/current applied to a human, no stimulation, no
+brain/medical claim. **7/10 both seed sets, FAILs kept**:
+50 uV beats 10 uV, 1 mV = 100 uV ceiling, 16-bit = 24-bit
+plateau, gain 1000 x 100 mV offset clips 100%, CMRR 60 dB at
+Vcm 1 V collapses corr to .02, projection helps symmetric /
+destroys asymmetric. FAILs: divider, electrode-impedance, and
+12-bit bars do not bite at 50 uV / gain 100 — chain too robust
+there. `results_v1.0.0.md`, `voltage-game.html`.
+
+## Measured results — v1.1.0 binaural frequency (toy audio/signal)
+Left/right carriers fc-/+delta/2, envelope beat, Kuramoto
+membrane phase-locking, C6 ring passive microvolt sensing.
+No brain entrainment/medical/stimulation claim; demo volume
+capped, no flash. **9/10 both seed sets, H8 FAIL kept**: beat
+recovered exact 4-40 Hz, mono null, carrier invariant, PLV
+.81/.80 at delta=10 vs .16 at 4 Hz and .03 at 40 Hz (Arnold
+tongue), symmetry prior destroys asymmetric. FAIL: projection
+benefit on symmetric source +.013/+.008, below +.02 bar at
+50 uV. `results_v1.1.0.md`, `binaural-game.html`.
+
+## Holographic symbols index — duplicate symbols, linked
+
+One canonical registry (`holographic_symbols.py`); each symbol is
+duplicated as a linked card in every module where it carries meaning
+(collision, brain-water, crystal, voltage, binaural, avatar, core).
+Same glyph, same meaning. Validator separates intentional sharing
+from accidental duplication (duplicate glyph/id/alias, repeated or
+broken links). Index: `HOLOGRAPHIC_SYMBOLS.md`, visual page
+`holographic-symbols.html`, tests `test_holographic_symbols.py`.

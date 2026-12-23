@@ -1,0 +1,51 @@
+<!-- SPDX-License-Identifier: AGPL-3.0-only -->
+<!-- Copyright (c) 2026 Jean-Francois Brisson (Spark AI NLP) -->
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Voltage — crystal brain-water electrode (toy)</title>
+<style>body{background:#04121f;color:#dff3ff;font-family:sans-serif;
+margin:2em}label{display:block;margin:.6em 0}output{color:#7fe3ff}
+.bar{height:14px;background:#123a52;margin:2px 0}.fill{height:100%;
+background:#37c8f0}</style></head><body>
+<h1>Voltage chain — passive sensing toy</h1>
+<p>Classical toy only. No voltage applied to a human, no
+stimulation, no brain/medical claim. Measured v1.0.0: 7/10,
+FAILs kept (divider / impedance / 12-bit bars too strong at
+50 uV). Bottlenecks: offset clipping, CMRR mismatch, wrong
+symmetry prior.</p>
+<label>Source uV RMS <input id="src" type="range" min="1" max="200"
+value="50"> <output id="srcv"></output></label>
+<label>Gain <input id="gain" type="range" min="1" max="1000"
+value="100"> <output id="gainv"></output></label>
+<label>ADC bits <input id="bits" type="range" min="8" max="24"
+value="24"> <output id="bitsv"></output></label>
+<label>DC offset mV <input id="off" type="range" min="0" max="300"
+value="0"> <output id="offv"></output></label>
+<label>CMRR dB <input id="cmrr" type="range" min="40" max="120"
+value="110"> <output id="cmrrv"></output></label>
+<div id="out"></div>
+<script>
+const $=id=>document.getElementById(id);
+function upd(){
+ const src=+$('src').value,gain=+$('gain').value,bits=+$('bits').value,
+ off=+$('off').value,cmrr=+$('cmrr').value;
+ $('srcv').textContent=src+' uV';$('gainv').textContent=gain;
+ $('bitsv').textContent=bits;$('offv').textContent=off+' mV';
+ $('cmrrv').textContent=cmrr+' dB';
+ const lsb=9/(gain*2**bits)*1e6, quant=lsb/Math.sqrt(12);
+ const floor=Math.hypot(1.0,0.093,quant);
+ const cm=1e6/10**(cmrr/20);
+ const demand=gain*(src*1e-6+off*1e-3), clip=demand>=4.5;
+ const snr=20*Math.log10(src/Math.hypot(floor,cm));
+ $('out').innerHTML=
+  '<p>Electrode signal ~'+src+' uV RMS</p>'+
+  '<p>Analog+quantization noise floor '+floor.toFixed(3)+' uV rms'+
+  ' (LSB '+lsb.toFixed(3)+' uV)</p>'+
+  '<p>Common-mode converted (Vcm 1 V): '+cm.toFixed(2)+' uV</p>'+
+  '<p>SNR vs floor+CM: '+snr.toFixed(1)+' dB</p>'+
+  '<p>Output demand '+demand.toFixed(2)+' V / rail 4.5 V — '+
+  (clip?'<b>CLIPPING: offset x gain kills the chain</b>':'no clip')+
+  '</p>';
+}
+document.querySelectorAll('input').forEach(e=>e.oninput=upd);upd();
+</script></body></html>
