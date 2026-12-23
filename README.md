@@ -16,6 +16,48 @@ as a classical toy simulation, built on the SETIE core equation.
 > statistic. "Future" = the target pattern h. "Infinity" = a
 > recursion rule with an honest cap (24 bubbles canonical).
 
+## For a 5-year-old, then for a reviewer
+
+Soap bubbles. Each bubble is a little world. Bubbles talk
+through tiny doors. Good doors open, bad doors stay closed.
+That picture is exact — here is its translation:
+
+| 5-year-old words | Formal spec (`FORMAL_SPEC.md`) | Invariant / test |
+|---|---|---|
+| Bubble 🫧 | Group of 16×16 arrays, one update equation | Crystallized fraction vs frozen bar (v0.1 H1) |
+| Good door opens 🚪✅ | `gate(s, eps)`: `s > eps` → aligned, passes `s` | `test_gate_aligned_misaligned_borderline` |
+| Bad door stays closed 🚫 | `s < -eps` → misaligned, passes `0` | Legacy `eps=0` = `max(s, 0)` |
+| Not sure door 🤔 | `|s| <= eps` → **borderline**, passes `0`, named, never guessed | `test_gate_threshold_adjacent_is_borderline_not_leak` |
+| Broken doorbell 🔕 | Invalid input (NaN, ∞, wrong type) → named rejection, passes `0` | `test_gate_fuzz_deterministic_named_buckets` |
+| Watcher who never touches 👀 | Read-only observer, return ignored, errors isolated | Diff exactly `0.0`, even if observer throws/floods (`test_adversarial.py`) |
+| Notebook of mistakes ✗📒 | Append-only hash-chained negative log, no delete API | Tamper/reorder/delete detected (`verify_log.py`) |
+
+**Reproduce in one command (offline, under a minute):**
+
+```
+git clone https://github.com/sparkainlp-x/infinity-membrane
+cd infinity-membrane && python3 reproduce.py
+```
+
+That checks environment, verifies the negative-log hash chain
+and `MANIFEST.sha256`, then runs the full test suite.
+`python3 verify_log.py --gate-demo` walks the log alone.
+
+### What this system refuses to do
+
+- No claim about nature, universes, wormholes, spacetime,
+  gravity, quantum mechanics, brains, consciousness, healing,
+  entrainment, or stimulation. Metaphors are labels only.
+- The gate is a **deterministic rule**, not statistical
+  alignment, moral judgement, or AI safety certification.
+  Borderline is named and passed as `0`, never guessed.
+- Passing synthetic tests validates **nothing** physical,
+  medical, cultural, or commercial. Zero external observations.
+- No DOI is claimed for this repo. The Zenodo Matrix record
+  (25546972) is a separate proposal, not this code.
+- Negative results are never deleted or rewritten; a
+  correction is a new entry that supersedes, old FAIL stays.
+
 ## How to read this README — metaphor vs falsifiable
 
 Every evocative name in this repo is a **metaphor label** for a
@@ -338,7 +380,8 @@ python3 run_v080.py       # v0.8.0 brain-water-electrode (toy, passive)
 python3 run_v090.py       # v0.9.0 crystal symmetry (toy, geometry)
 python3 run_v100.py       # v1.0.0 voltage chain (toy, passive)
 python3 run_v110.py       # v1.1.0 binaural frequency (toy signal)
-python3 -m pytest -q      # 85 tests
+python3 reproduce.py       # one command: log+manifest+108 tests
+python3 -m pytest -q      # 108 tests
 ```
 
 ## Measured results — v0.6.x membrane collision (CERN metaphor only)

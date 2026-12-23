@@ -149,6 +149,7 @@ def run(seed, bubbles=4, membranes=4, steps=STEPS, f=0.11, G=3.0,
     traj, sym_traj, d_traj = [], [], []
     spawn_deltas = []
     culled = 0
+    observer_errors = 0
     pre_cull_cryst = post_cull_cryst = None
     portal_flux = 0.0
     mean_fn = hex_mean if geometry == "hex" else cross_mean
@@ -226,7 +227,10 @@ def run(seed, bubbles=4, membranes=4, steps=STEPS, f=0.11, G=3.0,
         memory = 0.85 * memory + 0.15 * x         # past buffer
         if observer and observer_hook is not None:
             view = x[active].copy(); view.flags.writeable = False
-            observer_hook(t, view)
+            try:
+                observer_hook(t, view)  # return ignored, no feedback
+            except Exception:
+                observer_errors += 1    # isolated; dynamics unchanged
         cryst_b = np.mean(np.abs(x - h) < 0.20, axis=(1, 2, 3))
         traj.append(float(cryst_b[active].mean()))
         sym_traj.append(float(np.mean(
@@ -271,6 +275,7 @@ def run(seed, bubbles=4, membranes=4, steps=STEPS, f=0.11, G=3.0,
                               if spawn_deltas else 0.0),
         "spawn_deltas": spawn_deltas,
         "culled": culled,
+        "observer_errors": observer_errors,
         "pre_cull_cryst": pre_cull_cryst,
         "post_cull_cryst": post_cull_cryst,
         "portal_flux": portal_flux,

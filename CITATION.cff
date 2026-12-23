@@ -1,0 +1,26 @@
+# SPDX-License-Identifier: AGPL-3.0-only
+# Copyright (c) 2026 Jean-Francois Brisson (Spark AI NLP)
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below. No DOI has been minted for this repository yet; do not cite the separate Matrix proposal record as this code."
+title: "Infinity Membrane: a preregistered classical toy simulation of gated coupling, symmetry calibration, and recursive spawning between array groups"
+type: software
+authors:
+  - family-names: "Brisson"
+    given-names: "Jean-Francois"
+    affiliation: "Spark AI NLP"
+version: "1.3.0-prep"
+date-released: "2026-12-23"
+license: AGPL-3.0-only
+repository-code: "https://github.com/sparkainlp-x/infinity-membrane"
+abstract: "Classical toy simulation only. Gated coupling, symmetry calibration, recursive spawning, formal gate/observer/negative-log contract, adversarial fault-injection tests, FAILs kept. No claim about nature, brains, consciousness, or living systems."
+keywords:
+  - classical toy simulation
+  - preregistration
+  - gated coupling
+  - negative results
+  - reproducibility
+references:
+  - type: generic
+    title: "Spark AI Matrix (separate proposal/design record, not this code or its results)"
+    doi: "10.5281/zenodo.25546972"
+    url: "https://zenodo.org/records/25546972"
