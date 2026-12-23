@@ -62,6 +62,28 @@ result below should be read as evidence for it.
 | Avatar / culture | Config validation, gate rules, prototype UI | Community deployment, cultural-authority review, user outcomes | Draft; story packs pending, human-gated |
 | Observer | Shadow-read difference exactly 0.0; writes raise | Any claim about consciousness or observation in nature | Software invariant only |
 
+## Formal contract — gate, observer, negative log
+
+🫧 + 🚪 + 💙, specified in `FORMAL_SPEC.md`, implemented in
+`formal_spec.py`, tested in `test_formal_spec.py`:
+
+- **Aligned, exactly:** per site `s = mean over other active
+  bubbles of (x_j * h_j)`. `s > eps` aligned (passes `s`),
+  `s < -eps` misaligned (passes `0`), `|s| <= eps`
+  **borderline** (passes `0`, named, never guessed). Legacy
+  gate is `eps=0`, i.e. `max(s, 0)`. Invalid input (NaN, ∞,
+  wrong type, negative eps) is rejected by name, passes `0`.
+- **Observer, no feedback:** read-only copy, return ignored,
+  no RNG, dynamics never branch on observer state; diff
+  exactly `0.0`. `ObserverChannel.emit()` never blocks — a
+  full queue drops telemetry (counted), sink errors are
+  isolated — so logging/timing/backpressure cannot feed back.
+- **Negative log, append-only:** structured JSONL entries
+  (metric, bar, observed, seeds, commit, failure mode),
+  SHA-256 hash-chained, schema in `negative_log.schema.json`.
+  No update/delete API; a correction is a new entry pointing
+  `supersedes` at the old FAIL, which stays readable.
+
 ## The concept, mechanism by mechanism
 
 1. **Duplication** — each bubble holds M=4 membranes (16×16),
