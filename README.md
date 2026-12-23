@@ -380,8 +380,10 @@ python3 run_v080.py       # v0.8.0 brain-water-electrode (toy, passive)
 python3 run_v090.py       # v0.9.0 crystal symmetry (toy, geometry)
 python3 run_v100.py       # v1.0.0 voltage chain (toy, passive)
 python3 run_v110.py       # v1.1.0 binaural frequency (toy signal)
-python3 reproduce.py       # one command: log+manifest+108 tests
-python3 -m pytest -q      # 108 tests
+python3 run_v130.py       # v1.3.0 inheritance repair (CIs+Holm)
+python3 run_v140.py       # v1.4.0 sequential flash auto-crystallization
+python3 reproduce.py       # one command: log+manifest+121 tests
+python3 -m pytest -q      # 121 tests
 ```
 
 ## Measured results — v0.6.x membrane collision (CERN metaphor only)
@@ -503,6 +505,155 @@ are illustrative synthetic orders, not measurements; no
 brain/EEG/medical/stimulation claim. Catalogue:
 `CONTROLS.md`, results: `results_v1.2.0.md`.
 
+## Measured results — v1.3.0 inheritance repair, 6/11, FAILs kept
+
+Frozen prereg `prereg_v1.3.0.md` before implementation, no pilot,
+fresh paired seeds 13110000+i / 13120000+i n=96+96, paired
+bootstrap CIs + sign-flip p-values + Holm across H1-H10
+(`paired_stats.py`). The v0.3.0 birth deficit (-0.159) is cut to
+-0.077 by consensus + symmetry + fixed tanh sharpening (H1 PASS,
+CI [+0.081, +0.083]) but not to the near-lossless bar -0.05
+(H2 FAIL). Raw consensus improves child MSE (+0.023 → -0.118)
+yet worsens thresholded inheritance (-0.237, H3 FAIL):
+averaging shrinks amplitude across the crystallized threshold;
+saturation restoration is the active ingredient (H5 PASS).
+Symmetry alone ~0.000 (H4 FAIL); mutation 0.05 nearly lossless
+(-0.007, H6 PASS); diversity cost -0.0048, real but below the
+-0.01 bar (H8 FAIL); pin inheritance ~0.000 (H10 FAIL); observer
+diff 0.0. Consensus uses target signs the dynamics already use —
+repair inside a target-known toy, not target-free heredity.
+Ranked next experiments: `NEXT_EXPERIMENTS_RANKED.md`; external
+withheld-seed protocol (design only):
+`WITHHELD_SEED_REPLICATION.md`. Full table `results_v1.3.0.md`.
+
+## Measured results — v1.4.0 sequential flash auto-crystallization, 9/11, FAILs kept
+
+Frozen prereg `prereg_v1.4.0.md` before implementation, no pilot,
+fresh paired seeds 15110000+i / 15120000+i n=96+96, CIs + Holm
+H1-H10. Jean's outside-box fix for the v1.3.0 6/11 (which stays
+6/11, FAILs unchanged): spawn becomes sequential gated repair
+"flashes" (internal software cycles, never visual flashing),
+partial projection lambda=0.35 toward a gated consensus+symmetry+
+sharpened reference, auto-stopping when child crystallized reaches
+parent-0.02, max 6 flashes, charged for flashes/novelty/diversity.
+Release delta +0.044/+0.045 (raw pre-flash -0.079/-0.077) passes
+the unmoved near-lossless bar -0.05 (H1 PASS), success 0.982 in
+~1.06 flashes, novelty retention 73% (H4 PASS), diversity loss
+-0.0056 inside guardrail (H7 PASS), auto-stop buys +0.067 novelty
+over fixed-6 (H10 PASS). Attribution FAILs kept: gated vs open
++0.0004 (H8 FAIL, gate decorative at spawn) and sham
+self-sharpening beats gated flash by +0.006 (H9 FAIL) — sequential
+saturation restoration is the active ingredient, not gated help.
+Unscored no-sharpen flash is gentlest (delta -0.028, novelty 94%).
+Target-known toy; zero external observations. Full table
+`results_v1.4.0.md`.
+
+## Measured results — v1.5.0 crystallization synchronization, spooky symmetry correction, observer + calibration, 8/13, FAILs kept
+
+Frozen prereg `prereg_v1.5.0.md` before implementation, no pilot,
+fresh paired seeds 16110000+i / 16120000+i n=96+96, CIs + Holm
+H1-H10, exact H11-H13. Jean's direction after v1.4.0 (9/11,
+unchanged): gentle no-sharpen flash becomes primary spawn, plus
+dynamics-level crystallization-synchronization coupling
+(kappa=0.10, gated consensus) and partial symmetry correction
+(s=0.5), under observer + calibrator discipline. Primary holds
+gentle frontier: delta -0.018 (bar -0.05 PASS), novelty 0.138
+(92% retention), success 0.82, +0.027 novelty over sharpened
+flash (H9 PASS); symmetry error halved 0.039 -> 0.017 (H6 PASS).
+Synchronization FAILs as frozen: dispersion worse +0.0017
+(H4 — symcorr worsens dispersion, sync-only improves it), lag
+-0.13 vs -0.5 bar (H5), phase spread -0.0047 vs -0.005 bar
+(H7, visibility saturated 0.9998), sync gate decorative
+-0.0001 (H8), diversity -0.035 breaches -0.02 guardrail
+(H10, homogenization). "Spooky" metaphor only: proper CHSH
+S = 2.000 every arm/split, classical ceiling saturated, wave
+correlator 2.826 unscored, never entanglement evidence.
+Observer diff 0.0 exact; calibrator (`calibrator.py`) accepts
+frozen bars, rejects moved bar / acceptance claim / nonzero
+observer diff by name. Target-known toy; zero external
+observations. Full table `results_v1.5.0.md`.
+
+## Measured results — v1.6.0 inefficient-bubble suppression + relink best, 8/12, FAILs kept
+
+Frozen prereg `prereg_v1.6.0.md` before implementation, no pilot,
+fresh paired seeds 17110000+i / 17120000+i n=96+96, CIs + Holm
+H1-H10, exact H11-H12. Jean's direction: bubbles not efficient +
+suppression to relink best. Bottom quartile by crystallized
+suppressed at t=12/24/36 (15.3/15.6 per run, slots refill by
+self-recreation), portal partners weighted eff^8 toward best
+bubbles, sham-rotated weights for attribution, mass/diversity/
+novelty guardrails frozen against selection gaming. Headline
+FAILs: survivor mean falls -0.0024/-0.0027 vs gentle (H1 —
+refill children immature at final), floor falls -0.014 (H3),
+diversity -0.046 breaches guardrail worse than v1.5.0 sync
+(H4, homogenization), relink assignment decorative vs sham
+(H7). Passes: mass -0.06 (H2), novelty 0.124 (H5), delta -0.011
+(H6), efficiency ratio +0.0027 partly denominator (H9),
+population recovers to 24 (H10), observer 0.0 (H11), calibrator
+(H12). Gate H8 PASS +0.46 disclosed as open-arm initial-condition
+collapse (final 0.44, no spawns), not fine filtering. Local
+only, not pushed. Full table `results_v1.6.0.md`.
+
+## Measured results — v1.7.0 wormhole-inside observer + calibration + scheduled suppression, 9/13, FAILs kept
+
+Frozen prereg `prereg_v1.7.0.md` + plan
+`SUPPRESSION_SCHEDULE_PLAN.md` before implementation, fresh
+paired seeds 18110000+i / 18120000+i n=96+96, CIs + Holm
+H1-H10, exact H11-H13; one-seed smoke disclosed in results.
+Jean's direction: wormhole inside for observer and
+calibration, plan for schedule suppression. Schedule:
+suppression events t=12/24 only (16-step maturation, v1.6.0's
+late t=36 event removed), frac 0.125, age protection
+min_age=12. Schedule repairs v1.6.0 damage: mass +0.044/+0.047
+(H2 PASS, was -0.06), diversity -0.013 inside unmoved -0.02
+guardrail (H4 PASS, was -0.046), novelty 0.133, delta -0.019,
+population recovers. Headline bars still miss, FAILs kept:
+mean +0.0018/+0.0020 vs +0.002 bar (H1), floor +0.004 vs
++0.01 (H3), efficiency +0.00097 in split A vs +0.001 (H9).
+Attribution: earlier last event is the floor mechanism
+(primary-late +0.0115/+0.0080, H8 PASS); age protection
+decorative at this frac (H7 FAIL, young-protected 0.4/run).
+Wormhole-inside observer samples portal sites only,
+read-only: bit-identical across all 192 seeds, diff 0.0
+under throwing/mutating hooks (H11); interior portal cryst
+0.900, coverage 0.268 (H13). Schedule calibration validator
+accepts frozen schedule, rejects moved time / removed age
+protection / late last event / observer diff / acceptance
+claim by name (H12); observer never triggers suppression —
+audit only. Local only, not pushed. Full table
+`results_v1.7.0.md`.
+
+## Measured results — v1.8.0 interval (phonetic) binaural sync, 8/13, FAILs kept
+
+Frozen prereg `prereg_v1.8.0.md` before implementation, no pilot,
+fresh paired seeds 19110000+i / 19120000+i n=96+96, CIs + Holm
+H1-H10, exact H11-H13. Jean's direction: make interval phonetic
+binaural to fix — rotation number / frequency ratio / music
+interval (3:2), fixing v1.5.0's diversity breach and decorative
+gate. Mechanism: bubbles in 4 interval classes (unison 1:1 do,
+fourth 4:3 fa, fifth 3:2 sol, octave 2:1 do'), sync toward
+class consensus only (kappa=0.10), borderline gate eps=0.30
+(consensus <= eps passes 0, named), symmetry correction 0.5.
+Gate fixed at this site: gated - open crystallized
++0.0035/+0.0036 (H6 PASS, bar +0.002 unmoved), gate pass
+fraction 0.878, observer diff 0.0 (H11). Diversity improved vs
+global sync +0.0109/+0.0098 (H4 FAIL, split B just under +0.01)
+with crystallized higher than global (H10 PASS), but vs legacy
+still -0.025/-0.027, breaching unmoved -0.02 guardrail (H3
+FAIL). Dispersion worsens (H5 FAIL), phase below bar (H9 FAIL);
+unscored interval_only (no symmetry correction) best final +
+dispersion — corrections still fight. Sham attribution FAIL by
+design flaw: rotated class assignment is the same partition
+collection, bit-identical to primary (H7 exact 0.0, disclosed;
+interval naming vs mere locality untested). Interval/binaural
+exact (H12): fifth 701.955 cents, carriers 100/150 Hz beat
+50 Hz, unison beat 0, rotation locking 1.500 coupled vs 1.850
+uncoupled — arithmetic only, no hearing/entrainment claim.
+Calibrator H13 PASS. 5 FAILs appended to negative log (29
+entries, chain verified). Local only, not pushed. Full table
+`results_v1.8.0.md`.
+
 ## Licence
 
 AGPL-3.0-only. Copyright (c) 2026 Jean-Francois Brisson (Spark AI NLP). See LICENSE.
+
