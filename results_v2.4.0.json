@@ -1,0 +1,138 @@
+{
+  "version": "2.4.0",
+  "prereg": "prereg_v2.4.0.md",
+  "seeds": "19710000+i, 19720000+i, i=0..63 (n=128 paired)",
+  "honest_limits": "Classical toy only; 'superposition' is a metaphor for a linear sum of classical fields, no quantum mechanics; same-target membrane copies make superposition averaging informative by construction; corrector uses no h, damage uses h as adversary; prior 13 FAILs untouched; no nature claim.",
+  "means_by_mode": {
+    "cascade": {
+      "kept_ring": 0.24559923845097043,
+      "lost_ring": 0.04298754931352598,
+      "cryst_ring": 0.1494140625,
+      "kept_interior": 0.9224907322136882,
+      "damage_ring": 0.8505859375,
+      "lost_damaged_ring": 0.09981179490989864,
+      "kept_damaged_ring": 0.19268945039290641
+    },
+    "sham": {
+      "kept_ring": 0.1906912768255642,
+      "lost_ring": 0.09671244223979186,
+      "cryst_ring": 0.12638346354166669,
+      "kept_interior": 0.9224907322136882,
+      "damage_ring": 0.8736165364583334,
+      "lost_damaged_ring": 0.09981179490989864,
+      "kept_damaged_ring": 0.19268945039290641
+    },
+    "single": {
+      "kept_ring": 0.2508541811602618,
+      "lost_ring": 0.06462259931305228,
+      "cryst_ring": 0.1464572482638889,
+      "kept_interior": 0.9224907322136882,
+      "damage_ring": 0.8535427517361112,
+      "lost_damaged_ring": 0.09981179490989864,
+      "kept_damaged_ring": 0.19268945039290641
+    },
+    "square": {
+      "kept_ring": 0.2375159910673404,
+      "lost_ring": 0.05025799740134043,
+      "cryst_ring": 0.14857313368055555,
+      "kept_interior": 0.9224907322136882,
+      "damage_ring": 0.8514268663194444,
+      "lost_damaged_ring": 0.09981179490989864,
+      "kept_damaged_ring": 0.19268945039290641
+    },
+    "overstrong": {
+      "kept_ring": 0.8692542285143099,
+      "lost_ring": 0.015617912814547087,
+      "cryst_ring": 0.871120876736111,
+      "kept_interior": 0.9224907322136882,
+      "damage_ring": 0.1288791232638889,
+      "lost_damaged_ring": 0.09981179490989864,
+      "kept_damaged_ring": 0.19268945039290641
+    },
+    "open": {
+      "kept_ring": 0.47923717706002805,
+      "lost_ring": 0.022772990277370703,
+      "cryst_ring": 0.4008246527777778,
+      "kept_interior": 0.9224907322136882,
+      "damage_ring": 0.5991753472222222,
+      "lost_damaged_ring": 0.09981179490989864,
+      "kept_damaged_ring": 0.19268945039290641
+    },
+    "no_correction": {
+      "kept_ring": 0.19268945039290641,
+      "lost_ring": 0.09981179490989864,
+      "cryst_ring": 0.1430121527777778,
+      "kept_interior": 0.9224907322136882,
+      "damage_ring": 0.8569878472222222,
+      "lost_damaged_ring": 0.09981179490989864,
+      "kept_damaged_ring": 0.19268945039290641
+    }
+  },
+  "observer_diff": 0.0,
+  "checks": [
+    {
+      "id": "H1 cascade kept >= no_correction + 0.05",
+      "pass": true,
+      "value": 0.05290978805806401
+    },
+    {
+      "id": "H2 cascade lost <= no_correction - 0.02",
+      "pass": true,
+      "value": 0.056824245596372655
+    },
+    {
+      "id": "H3 cascade damage <= no_correction - 0.05",
+      "pass": false,
+      "value": 0.00640190972222221
+    },
+    {
+      "id": "H4 sham kept <= cascade - 0.02",
+      "pass": true,
+      "value": 0.05490796162540623
+    },
+    {
+      "id": "H5 single kept <= cascade - 0.01",
+      "pass": false,
+      "value": -0.005254942709291388
+    },
+    {
+      "id": "H6 overstrong kept <= cascade - 0.01",
+      "pass": false,
+      "value": -0.6236549900633395
+    },
+    {
+      "id": "H7 open kept <= cascade - 0.01",
+      "pass": false,
+      "value": -0.23363793860905763
+    },
+    {
+      "id": "H8 square kept <= cascade + 0.01",
+      "pass": true,
+      "value": 0.008083247383630032
+    },
+    {
+      "id": "H9 damaged ring lost >= 0.05",
+      "pass": true,
+      "value": 0.09981179490989864
+    },
+    {
+      "id": "H10 observer diff == 0.0",
+      "pass": true,
+      "value": 0.0
+    },
+    {
+      "id": "H11 geometry ring>=24, ring+interior<256",
+      "pass": true,
+      "value": {
+        "ring": 72,
+        "interior": 60
+      }
+    },
+    {
+      "id": "H12 cascade interior kept == no_correction interior",
+      "pass": true,
+      "value": 0.0
+    }
+  ],
+  "score": "8/12"
+}

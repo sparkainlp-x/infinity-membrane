@@ -1,0 +1,189 @@
+{
+  "version": "2.5.0",
+  "prereg": "prereg_v2.5.0.md",
+  "seeds": "19810000+i, 19820000+i, i=0..63 (n=128 paired)",
+  "honest_limits": "Classical toy only; 'spring propulsion' is a metaphor for sequential segment deposit, no mechanics/quantum/nature claim; calibration zone undamaged by construction makes alignment estimable; corrector and estimator use no h, damage uses h as adversary; prior FAILs untouched.",
+  "means_by_mode": {
+    "adaptive": {
+      "kept_path": 0.48562068643658524,
+      "lost_path": 0.0473695558351772,
+      "cryst_path": 0.43437499999999996,
+      "kept_outside": 0.9230136056959659,
+      "damage_path": 0.565625,
+      "lost_damaged_path": 0.10065215940725801,
+      "kept_damaged_path": 0.19355730958646564,
+      "alignment": 0.98828125,
+      "gain_adaptive": 3.386149946848551
+    },
+    "gated_fixed": {
+      "kept_path": 0.20389016726311204,
+      "lost_path": 0.08322355810000222,
+      "cryst_path": 0.144287109375,
+      "kept_outside": 0.9230136056959659,
+      "damage_path": 0.855712890625,
+      "lost_damaged_path": 0.10065215940725801,
+      "kept_damaged_path": 0.19355730958646564,
+      "alignment": 0.98828125,
+      "gain_adaptive": 3.386149946848551
+    },
+    "open": {
+      "kept_path": 0.2996616835735092,
+      "lost_path": 0.05678588785033718,
+      "cryst_path": 0.22113037109375,
+      "kept_outside": 0.9230136056959659,
+      "damage_path": 0.77886962890625,
+      "lost_damaged_path": 0.10065215940725801,
+      "kept_damaged_path": 0.19355730958646564,
+      "alignment": 0.98828125,
+      "gain_adaptive": 3.386149946848551
+    },
+    "overstrong": {
+      "kept_path": 0.49255938475999006,
+      "lost_path": 0.04755838311624887,
+      "cryst_path": 0.44194335937499996,
+      "kept_outside": 0.9230136056959659,
+      "damage_path": 0.558056640625,
+      "lost_damaged_path": 0.10065215940725801,
+      "kept_damaged_path": 0.19355730958646564,
+      "alignment": 0.98828125,
+      "gain_adaptive": 3.386149946848551
+    },
+    "sham": {
+      "kept_path": 0.2978948618571469,
+      "lost_path": 0.2213287686996463,
+      "cryst_path": 0.25645751953125,
+      "kept_outside": 0.9230136056959659,
+      "damage_path": 0.74354248046875,
+      "lost_damaged_path": 0.10065215940725801,
+      "kept_damaged_path": 0.19355730958646564,
+      "alignment": 0.98828125,
+      "gain_adaptive": 3.386149946848551
+    },
+    "adaptive_misaligned": {
+      "kept_path": 0.19102999841400406,
+      "lost_path": 0.11346593922629752,
+      "cryst_path": 0.1365478515625,
+      "kept_outside": 0.9230136056959659,
+      "damage_path": 0.8634521484375,
+      "lost_damaged_path": 0.10065215940725801,
+      "kept_damaged_path": 0.19355730958646564,
+      "alignment": 0.49055989583333326,
+      "gain_adaptive": 0.5907989395989313
+    },
+    "overstrong_misaligned": {
+      "kept_path": 0.23691445622284363,
+      "lost_path": 0.22794029433409307,
+      "cryst_path": 0.190966796875,
+      "kept_outside": 0.9230136056959659,
+      "damage_path": 0.809033203125,
+      "lost_damaged_path": 0.10065215940725801,
+      "kept_damaged_path": 0.19355730958646564,
+      "alignment": 0.49055989583333326,
+      "gain_adaptive": 0.5907989395989313
+    },
+    "no_correction": {
+      "kept_path": 0.19355730958646564,
+      "lost_path": 0.10065215940725801,
+      "cryst_path": 0.1429931640625,
+      "kept_outside": 0.9230136056959659,
+      "damage_path": 0.8570068359375,
+      "lost_damaged_path": 0.10065215940725801,
+      "kept_damaged_path": 0.19355730958646564,
+      "alignment": 0.98828125,
+      "gain_adaptive": 3.386149946848551
+    }
+  },
+  "observer_diff": 0.0,
+  "checks": [
+    {
+      "id": "H1 adaptive kept >= no_correction + 0.05",
+      "pass": true,
+      "value": 0.2920633768501196
+    },
+    {
+      "id": "H2 adaptive lost <= no_correction - 0.02",
+      "pass": true,
+      "value": 0.05328260357208081
+    },
+    {
+      "id": "H3 adaptive damage <= no_correction - 0.05",
+      "pass": true,
+      "value": 0.2913818359375
+    },
+    {
+      "id": "H4 sham kept <= adaptive - 0.02",
+      "pass": true,
+      "value": 0.18772582457943832
+    },
+    {
+      "id": "H5 adaptive kept >= gated_fixed + 0.05",
+      "pass": true,
+      "value": 0.2817305191734732
+    },
+    {
+      "id": "H6 adaptive kept >= open + 0.05",
+      "pass": true,
+      "value": 0.18595900286307604
+    },
+    {
+      "id": "H7 adaptive kept >= overstrong - 0.05",
+      "pass": true,
+      "value": -0.006938698323404824
+    },
+    {
+      "id": "H8 adaptive_misaligned kept >= overstrong_misaligned + 0.02",
+      "pass": false,
+      "value": -0.04588445780883957
+    },
+    {
+      "id": "H9 alignment aligned - misaligned >= 0.20",
+      "pass": true,
+      "value": 0.49772135416666674
+    },
+    {
+      "id": "H10 observer diff == 0.0",
+      "pass": true,
+      "value": 0.0
+    },
+    {
+      "id": "H11 geometry 23 springs, path 160, outside 96, sizes +-1",
+      "pass": true,
+      "value": {
+        "springs": 23,
+        "path": 160,
+        "outside": 96,
+        "sizes": [
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          6
+        ]
+      }
+    },
+    {
+      "id": "H12 adaptive outside kept == no_correction outside",
+      "pass": true,
+      "value": 0.0
+    }
+  ],
+  "score": "11/12"
+}

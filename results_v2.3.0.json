@@ -1,0 +1,129 @@
+{
+  "version": "2.3.0",
+  "prereg": "prereg_v2.3.0.md",
+  "seeds": "19610000+i, 19620000+i, i=0..63 (n=128 paired)",
+  "honest_limits": "Classical toy only; 'quantum' is a metaphor label, no quantum mechanics simulated; serpentine = sine-curve mask, hollow = shell-only deposit, corrector uses own neighbours not h; damage uses h as adversary; kept/lost dimensionless; no nature claim.",
+  "means_by_mode": {
+    "self_corrector": {
+      "kept_shell": 0.655727895581184,
+      "lost_shell": 0.0013670550265192352,
+      "cryst_shell": 0.6772017045454545,
+      "kept_core": 0.923270821740702,
+      "damage_shell": 0.32279829545454547,
+      "lost_damaged_shell": 0.09991849983339739,
+      "kept_damaged_shell": 0.1287237774577244
+    },
+    "sham": {
+      "kept_shell": 0.30096957050634127,
+      "lost_shell": 0.29810871998451005,
+      "cryst_shell": 0.27729936079545453,
+      "kept_core": 0.923270821740702,
+      "damage_shell": 0.7227006392045454,
+      "lost_damaged_shell": 0.09991849983339739,
+      "kept_damaged_shell": 0.1287237774577244
+    },
+    "strength_gated": {
+      "kept_shell": 0.29081568125487267,
+      "lost_shell": 0.01187682934305877,
+      "cryst_shell": 0.28852982954545453,
+      "kept_core": 0.923270821740702,
+      "damage_shell": 0.7114701704545454,
+      "lost_damaged_shell": 0.09991849983339739,
+      "kept_damaged_shell": 0.1287237774577244
+    },
+    "uniform_need": {
+      "kept_shell": 0.6408871047664741,
+      "lost_shell": 0.005156400319715505,
+      "cryst_shell": 0.6107066761363635,
+      "kept_core": 0.923270821740702,
+      "damage_shell": 0.38929332386363635,
+      "lost_damaged_shell": 0.09991849983339739,
+      "kept_damaged_shell": 0.1287237774577244
+    },
+    "filled_core": {
+      "kept_shell": 0.655538263843405,
+      "lost_shell": 0.0014457394582605481,
+      "cryst_shell": 0.6775124289772727,
+      "kept_core": 0.9372967402951768,
+      "damage_shell": 0.3224875710227273,
+      "lost_damaged_shell": 0.09991849983339739,
+      "kept_damaged_shell": 0.1287237774577244
+    },
+    "no_correction": {
+      "kept_shell": 0.1287237774577244,
+      "lost_shell": 0.09991849983339739,
+      "cryst_shell": 0.12255859375,
+      "kept_core": 0.923270821740702,
+      "damage_shell": 0.87744140625,
+      "lost_damaged_shell": 0.09991849983339739,
+      "kept_damaged_shell": 0.1287237774577244
+    }
+  },
+  "observer_diff": 0.0,
+  "checks": [
+    {
+      "id": "H1 self kept_shell >= no_correction + 0.05",
+      "pass": true,
+      "value": 0.5270041181234597
+    },
+    {
+      "id": "H2 self lost_shell <= no_correction - 0.02",
+      "pass": true,
+      "value": 0.09855144480687815
+    },
+    {
+      "id": "H3 self damage_shell <= no_correction - 0.05",
+      "pass": true,
+      "value": 0.5546431107954546
+    },
+    {
+      "id": "H4 sham kept_shell <= self - 0.02",
+      "pass": true,
+      "value": 0.3547583250748428
+    },
+    {
+      "id": "H5 strength_gated kept_shell <= self - 0.02",
+      "pass": true,
+      "value": 0.3649122143263114
+    },
+    {
+      "id": "H6 uniform_need kept_shell <= self - 0.01",
+      "pass": true,
+      "value": 0.014840790814709903
+    },
+    {
+      "id": "H7 self kept_shell >= filled_core - 0.01",
+      "pass": true,
+      "value": 0.0001896317377790835
+    },
+    {
+      "id": "H8 damaged shell lost >= 0.05 (sign flip)",
+      "pass": true,
+      "value": 0.09991849983339739
+    },
+    {
+      "id": "H9 observer diff == 0.0",
+      "pass": true,
+      "value": 0.0
+    },
+    {
+      "id": "H10 geometry 0 < core < shell, shell+core < 256",
+      "pass": true,
+      "value": {
+        "shell": 44,
+        "core": 37
+      }
+    },
+    {
+      "id": "H11 self cryst_shell >= no_correction + 0.05",
+      "pass": true,
+      "value": 0.5546431107954545
+    },
+    {
+      "id": "H12 sham damage_shell >= self + 0.05",
+      "pass": true,
+      "value": 0.39990234374999994
+    }
+  ],
+  "score": "12/12"
+}

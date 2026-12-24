@@ -1,0 +1,183 @@
+{
+  "version": "2.6.0",
+  "prereg": "prereg_v2.6.0.md",
+  "analysis": "GATE_LAW_ANALYSIS_v2.6.md",
+  "seeds": "19910000+i, 19920000+i, i=0..63 (n=128 paired)",
+  "honest_limits": "Classical toy only; gate law certified inside this toy at most; calibration zone undamaged by construction makes alignment estimable; corrector and estimator use no h, damage uses h as adversary; prior FAILs untouched; zero external observations.",
+  "means_by_mode": {
+    "law_aligned": {
+      "kept_path": 0.489481653303588,
+      "lost_path": 0.04615295547491079,
+      "net_path": 0.44332869782867723,
+      "cryst_path": 0.438916015625,
+      "kept_outside": 0.9227464386781232,
+      "damage_path": 0.561083984375,
+      "lost_damaged_path": 0.09958999142360461,
+      "alignment": 0.9873860677083333,
+      "gain": 3.411702473958333
+    },
+    "v25_aligned": {
+      "kept_path": 0.48734009494255437,
+      "lost_path": 0.0461248439456476,
+      "net_path": 0.4412152509969067,
+      "cryst_path": 0.43656005859375,
+      "kept_outside": 0.9227464386781232,
+      "damage_path": 0.56343994140625,
+      "lost_damaged_path": 0.09958999142360461,
+      "alignment": 0.9873860677083333,
+      "gain": 3.377545385890537
+    },
+    "law_misaligned": {
+      "kept_path": 0.1934105084455475,
+      "lost_path": 0.09973320865494861,
+      "net_path": 0.09367729979059888,
+      "cryst_path": 0.1441650390625,
+      "kept_outside": 0.9227464386781232,
+      "damage_path": 0.8558349609375,
+      "lost_damaged_path": 0.09958999142360461,
+      "alignment": 0.4886881510416667,
+      "gain": 0.010823567708333308
+    },
+    "v25_misaligned": {
+      "kept_path": 0.19214297424292676,
+      "lost_path": 0.11114098292355655,
+      "net_path": 0.08100199131937018,
+      "cryst_path": 0.13724365234375,
+      "kept_outside": 0.9227464386781232,
+      "damage_path": 0.86275634765625,
+      "lost_damaged_path": 0.09958999142360461,
+      "alignment": 0.4886881510416667,
+      "gain": 0.5861564344829984
+    },
+    "overstrong_misaligned": {
+      "kept_path": 0.2419899976368245,
+      "lost_path": 0.2210685967887165,
+      "net_path": 0.02092140084810801,
+      "cryst_path": 0.19541015625,
+      "kept_outside": 0.9227464386781232,
+      "damage_path": 0.8045898437500001,
+      "lost_damaged_path": 0.09958999142360461,
+      "alignment": 0.4886881510416667,
+      "gain": 3.5
+    },
+    "law_blend50": {
+      "kept_path": 0.25979915115574037,
+      "lost_path": 0.09522493744105415,
+      "net_path": 0.16457421371468622,
+      "cryst_path": 0.19390869140625,
+      "kept_outside": 0.9227464386781232,
+      "damage_path": 0.80609130859375,
+      "lost_damaged_path": 0.09958999142360461,
+      "alignment": 0.73779296875,
+      "gain": 1.66455078125
+    },
+    "v25_blend50": {
+      "kept_path": 0.2534606603496907,
+      "lost_path": 0.09382829543834798,
+      "net_path": 0.15963236491134275,
+      "cryst_path": 0.18719482421875,
+      "kept_outside": 0.9227464386781232,
+      "damage_path": 0.81280517578125,
+      "lost_damaged_path": 0.09958999142360461,
+      "alignment": 0.73779296875,
+      "gain": 1.5261387825012207
+    },
+    "overstrong_blend50": {
+      "kept_path": 0.33255429967096445,
+      "lost_path": 0.12424223924272738,
+      "net_path": 0.20831206042823708,
+      "cryst_path": 0.27691650390625,
+      "kept_outside": 0.9227464386781232,
+      "damage_path": 0.72308349609375,
+      "lost_damaged_path": 0.09958999142360461,
+      "alignment": 0.73779296875,
+      "gain": 3.5
+    },
+    "sham_law": {
+      "kept_path": 0.29934843201351596,
+      "lost_path": 0.22233144355683626,
+      "net_path": 0.07701698845667967,
+      "cryst_path": 0.25858154296875,
+      "kept_outside": 0.9227464386781232,
+      "damage_path": 0.7414184570312499,
+      "lost_damaged_path": 0.09958999142360461,
+      "alignment": 0.9873860677083333,
+      "gain": 3.411702473958333
+    },
+    "no_correction": {
+      "kept_path": 0.19352147662627814,
+      "lost_path": 0.09958999142360461,
+      "net_path": 0.0939314852026735,
+      "cryst_path": 0.1441650390625,
+      "kept_outside": 0.9227464386781232,
+      "damage_path": 0.8558349609375,
+      "lost_damaged_path": 0.09958999142360461,
+      "alignment": 0.9873860677083333,
+      "gain": 0.0
+    }
+  },
+  "observer_diff": 0.0,
+  "checks": [
+    {
+      "id": "H1 law_aligned kept >= v25_aligned - 0.02",
+      "pass": true,
+      "value": 0.0021415583610336353
+    },
+    {
+      "id": "H2 law_aligned kept >= no_correction + 0.05",
+      "pass": true,
+      "value": 0.2959601766773099
+    },
+    {
+      "id": "H3 law_misaligned lost <= overstrong_misaligned - 0.05",
+      "pass": true,
+      "value": 0.12133538813376787
+    },
+    {
+      "id": "H4 law_misaligned lost <= v25_misaligned - 0.02",
+      "pass": false,
+      "value": 0.011407774268607937
+    },
+    {
+      "id": "H5 law_misaligned kept >= no_correction - 0.02",
+      "pass": true,
+      "value": -0.00011096818073064174
+    },
+    {
+      "id": "H6 law_misaligned net >= overstrong_misaligned + 0.02",
+      "pass": true,
+      "value": 0.07275589894249088
+    },
+    {
+      "id": "H7 law_misaligned net >= v25_misaligned + 0.01",
+      "pass": true,
+      "value": 0.012675308471228705
+    },
+    {
+      "id": "H8 law gain aligned - misaligned >= 2.0",
+      "pass": true,
+      "value": 3.4008789062499996
+    },
+    {
+      "id": "H9 law_blend50 net >= overstrong_blend50 - 0.02",
+      "pass": false,
+      "value": -0.043737846713550854
+    },
+    {
+      "id": "H10 sham_law kept <= law_aligned - 0.02",
+      "pass": true,
+      "value": 0.19013322129007204
+    },
+    {
+      "id": "H11 observer diff == 0.0",
+      "pass": true,
+      "value": 0.0
+    },
+    {
+      "id": "H12 geometry + outside untouched exact",
+      "pass": true,
+      "value": 0.0
+    }
+  ],
+  "score": "10/12"
+}

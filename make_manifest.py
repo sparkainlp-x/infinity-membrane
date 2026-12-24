@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: AGPL-3.0-only
 # Copyright (c) 2026 Jean-Francois Brisson (Spark AI NLP)
-"""Regenerate MANIFEST.sha256 for release v1.3.0-prep (offline).
+"""Regenerate MANIFEST.sha256 for release v2.7.0 (offline).
 
 Lists every tracked-content file except caches and the manifest
 itself. Run after any edit, before tagging a release.
@@ -15,7 +15,7 @@ SKIP_FILES = {"MANIFEST.sha256"}
 
 def main():
     lines = ["# Infinity Membrane SHA-256 manifest",
-             "# version: 1.3.0-prep (release tag is Jean's step)",
+             "# version: 2.7.0 (release tag is Jean's step)",
              "# regenerate: python3 make_manifest.py"]
     for p in sorted(ROOT.rglob("*")):
         if not p.is_file() or p.name in SKIP_FILES:

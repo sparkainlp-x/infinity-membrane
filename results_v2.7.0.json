@@ -1,0 +1,182 @@
+{
+  "version": "2.7.0",
+  "prereg": "prereg_v2.7.0.md",
+  "seeds": "20010000+i, 20020000+i, i=0..63 (n=128 paired)",
+  "honest_limits": "Classical toy only; prior FAILs untouched; zero external observations.",
+  "means_by_mode": {
+    "sqrt_aligned": {
+      "kept_path": 0.4855352465026847,
+      "lost_path": 0.04722342651153154,
+      "net_path": 0.4383118199911531,
+      "cryst_path": 0.43289794921875,
+      "kept_outside": 0.9229691816829786,
+      "damage_path": 0.5671020507812501,
+      "alignment": 0.9898274739583334,
+      "gain": 3.46004075800906
+    },
+    "sqrt_misaligned": {
+      "kept_path": 0.19140594234265576,
+      "lost_path": 0.09970149195342036,
+      "net_path": 0.09170445038923541,
+      "cryst_path": 0.14100341796875002,
+      "kept_outside": 0.9229691816829786,
+      "damage_path": 0.85899658203125,
+      "alignment": 0.4894205729166667,
+      "gain": 0.0
+    },
+    "sqrt_blend50": {
+      "kept_path": 0.2786487613803524,
+      "lost_path": 0.10569773377859443,
+      "net_path": 0.17295102760175796,
+      "cryst_path": 0.21771240234375,
+      "kept_outside": 0.9229691816829786,
+      "damage_path": 0.78228759765625,
+      "alignment": 0.7364095052083333,
+      "gain": 2.2518984494304934
+    },
+    "pure_sqrt_misaligned": {
+      "kept_path": 0.19149815490592825,
+      "lost_path": 0.1009078748385303,
+      "net_path": 0.09059028006739797,
+      "cryst_path": 0.14049072265625,
+      "kept_outside": 0.9229691816829786,
+      "damage_path": 0.85950927734375,
+      "alignment": 0.4894205729166667,
+      "gain": 0.07257604979841549
+    },
+    "pure_sqrt_blend50": {
+      "kept_path": 0.28459825530497884,
+      "lost_path": 0.10827024805301416,
+      "net_path": 0.17632800725196468,
+      "cryst_path": 0.2246337890625,
+      "kept_outside": 0.9229691816829786,
+      "damage_path": 0.7753662109374999,
+      "alignment": 0.7364095052083333,
+      "gain": 2.40615989405217
+    },
+    "linear_blend50": {
+      "kept_path": 0.2540080263041947,
+      "lost_path": 0.09725398973472568,
+      "net_path": 0.15675403656946907,
+      "cryst_path": 0.189453125,
+      "kept_outside": 0.9229691816829786,
+      "damage_path": 0.810546875,
+      "alignment": 0.7364095052083333,
+      "gain": 1.6548665364583333
+    },
+    "linear_misaligned": {
+      "kept_path": 0.19134305564300902,
+      "lost_path": 0.09981017213142784,
+      "net_path": 0.09153288351158116,
+      "cryst_path": 0.1409912109375,
+      "kept_outside": 0.9229691816829786,
+      "damage_path": 0.8590087890625,
+      "alignment": 0.4894205729166667,
+      "gain": 0.012532552083333318
+    },
+    "overstrong_blend50": {
+      "kept_path": 0.3232512941518661,
+      "lost_path": 0.12882753552176873,
+      "net_path": 0.19442375863009737,
+      "cryst_path": 0.26817626953125007,
+      "kept_outside": 0.9229691816829786,
+      "damage_path": 0.73182373046875,
+      "alignment": 0.7364095052083333,
+      "gain": 3.5
+    },
+    "overstrong_misaligned": {
+      "kept_path": 0.23693265195702,
+      "lost_path": 0.22679609259127115,
+      "net_path": 0.010136559365748877,
+      "cryst_path": 0.19078369140625,
+      "kept_outside": 0.9229691816829786,
+      "damage_path": 0.80921630859375,
+      "alignment": 0.4894205729166667,
+      "gain": 3.5
+    },
+    "sham_sqrt": {
+      "kept_path": 0.2963476994052496,
+      "lost_path": 0.22279428434227383,
+      "net_path": 0.07355341506297575,
+      "cryst_path": 0.25516357421874997,
+      "kept_outside": 0.9229691816829786,
+      "damage_path": 0.7448364257812499,
+      "alignment": 0.9898274739583334,
+      "gain": 3.46004075800906
+    },
+    "no_correction": {
+      "kept_path": 0.19140594234265576,
+      "lost_path": 0.09970149195342036,
+      "net_path": 0.09170445038923541,
+      "cryst_path": 0.14100341796875002,
+      "kept_outside": 0.9229691816829786,
+      "damage_path": 0.85899658203125,
+      "alignment": 0.9898274739583334,
+      "gain": 0.0
+    }
+  },
+  "observer_diff": 0.0,
+  "checks": [
+    {
+      "id": "H1 sqrt_aligned kept >= no + 0.05",
+      "pass": true,
+      "value": 0.2941293041600289
+    },
+    {
+      "id": "H2 sqrt_blend net >= linear_blend + 0.01",
+      "pass": true,
+      "value": 0.016196991032288888
+    },
+    {
+      "id": "H3 sqrt_blend net >= overstrong_blend - 0.04",
+      "pass": true,
+      "value": -0.02147273102833941
+    },
+    {
+      "id": "H4 sqrt_blend lost <= overstrong_blend - 0.01",
+      "pass": true,
+      "value": 0.023129801743174305
+    },
+    {
+      "id": "H5 sqrt_mis lost <= no lost + 0.01",
+      "pass": true,
+      "value": 0.0
+    },
+    {
+      "id": "H6 sqrt_mis lost <= pure_sqrt_mis - 0.005",
+      "pass": false,
+      "value": 0.0012063828851099356
+    },
+    {
+      "id": "H7 sqrt_mis net >= overstrong_mis + 0.02",
+      "pass": true,
+      "value": 0.08156789102348654
+    },
+    {
+      "id": "H8 sqrt_mis kept >= no - 0.02",
+      "pass": true,
+      "value": 0.0
+    },
+    {
+      "id": "H9 pure_sqrt_blend net >= linear_blend + 0.01",
+      "pass": true,
+      "value": 0.01957397068249561
+    },
+    {
+      "id": "H10 sham kept <= sqrt_aligned - 0.02",
+      "pass": true,
+      "value": 0.18918754709743513
+    },
+    {
+      "id": "H11 observer diff == 0.0",
+      "pass": true,
+      "value": 0.0
+    },
+    {
+      "id": "H12 geometry + outside exact",
+      "pass": true,
+      "value": 0.0
+    }
+  ],
+  "score": "11/12"
+}

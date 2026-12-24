@@ -1,0 +1,141 @@
+{
+  "version": "2.0.0",
+  "prereg": "prereg_v2.0.0.md",
+  "seeds": "19310000+i, 19320000+i, i=0..63 (n=128 paired)",
+  "honest_limits": "Classical toy only; crystal = 6-sector symmetric simulated packet, geometry only; kept/lost = dimensionless proxies; no nature claim. Gated H1 near-tautological by construction (disclosed in prereg).",
+  "means_by_mode_E1.0": {
+    "gated": {
+      "damage_zone": 0.0,
+      "cryst_impact": 1.0,
+      "cryst_final": 1.0,
+      "offered": 1.8900000000000003,
+      "deposited": 0.9150000000000005,
+      "filtered": 0.9749999999999998,
+      "kept_impact": 0.9840250779969575,
+      "lost_impact": 0.0,
+      "kept_final": 0.9267644801481232,
+      "lost_final": 0.0
+    },
+    "open": {
+      "damage_zone": 0.2742513020833333,
+      "cryst_impact": 0.8972015380859375,
+      "cryst_final": 1.0,
+      "offered": 1.8900000000000003,
+      "deposited": 0.9150000000000005,
+      "filtered": 0.9749999999999998,
+      "kept_impact": 0.726242208939553,
+      "lost_impact": 0.04528836839334593,
+      "kept_final": 0.9267644801481232,
+      "lost_final": 0.0
+    },
+    "none": {
+      "damage_zone": 0.0,
+      "cryst_impact": 1.0,
+      "cryst_final": 1.0,
+      "offered": 1.8900000000000003,
+      "deposited": 0.9150000000000005,
+      "filtered": 0.9749999999999998,
+      "kept_impact": 0.9236155248999927,
+      "lost_impact": 0.0,
+      "kept_final": 0.9267644801481232,
+      "lost_final": 0.0
+    },
+    "sham": {
+      "damage_zone": 0.15673828125,
+      "cryst_impact": 0.93927001953125,
+      "cryst_final": 1.0,
+      "offered": 1.8900000000000003,
+      "deposited": 0.9150000000000005,
+      "filtered": 0.9749999999999998,
+      "kept_impact": 0.8300778840699468,
+      "lost_impact": 0.00469249984746249,
+      "kept_final": 0.9267644801481232,
+      "lost_final": 0.0
+    }
+  },
+  "gated_deposited_by_E": [
+    0.22875000000000012,
+    0.9150000000000005,
+    3.660000000000002
+  ],
+  "open_damage_by_E_0.5_2.0": [
+    0.1494140625,
+    0.419189453125
+  ],
+  "observer_diff": 0.0,
+  "max_accounting_residual_gated": 1.1102230246251565e-16,
+  "checks": [
+    {
+      "id": "H1 gated damage <= 0.01",
+      "pass": true,
+      "value": 0.0
+    },
+    {
+      "id": "H2 open damage >= gated + 0.05",
+      "pass": true,
+      "value": 0.2742513020833333
+    },
+    {
+      "id": "H3 gated kept_impact >= open + 0.02",
+      "pass": true,
+      "value": 0.25778286905740444
+    },
+    {
+      "id": "H4 gated lost_impact <= open - 0.02",
+      "pass": true,
+      "value": 0.04528836839334593
+    },
+    {
+      "id": "H5 none damage <= 0.01",
+      "pass": true,
+      "value": 0.0
+    },
+    {
+      "id": "H6 sham damage >= gated + 0.02",
+      "pass": true,
+      "value": 0.15673828125
+    },
+    {
+      "id": "H7 gated deposited increasing in E",
+      "pass": true,
+      "value": [
+        0.22875000000000012,
+        0.9150000000000005,
+        3.660000000000002
+      ]
+    },
+    {
+      "id": "H8 open damage E=2 >= E=0.5 + 0.02",
+      "pass": true,
+      "value": 0.269775390625
+    },
+    {
+      "id": "H9 observer diff == 0.0",
+      "pass": true,
+      "value": 0.0
+    },
+    {
+      "id": "H10 accounting residual < 1e-9",
+      "pass": true,
+      "value": 1.1102230246251565e-16
+    },
+    {
+      "id": "H11 open recovery >= +0.02",
+      "pass": true,
+      "value": 0.1027984619140625
+    },
+    {
+      "id": "H12 traversal/geometry sanity",
+      "pass": true,
+      "value": {
+        "centre_x_min": 1.0,
+        "centre_x_max": 14.0,
+        "centre_min_dist": 0.0,
+        "packet_sites_min": 12,
+        "loop_sites": 64,
+        "zone_sites": 24
+      }
+    }
+  ],
+  "score": "12/12"
+}

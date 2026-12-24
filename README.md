@@ -382,8 +382,21 @@ python3 run_v100.py       # v1.0.0 voltage chain (toy, passive)
 python3 run_v110.py       # v1.1.0 binaural frequency (toy signal)
 python3 run_v130.py       # v1.3.0 inheritance repair (CIs+Holm)
 python3 run_v140.py       # v1.4.0 sequential flash auto-crystallization
-python3 reproduce.py       # one command: log+manifest+121 tests
-python3 -m pytest -q      # 121 tests
+python3 run_v150.py       # v1.5.0 sync/symmetry/calibration
+python3 run_v160.py       # v1.6.0 suppression + relink
+python3 run_v170.py       # v1.7.0 wormhole observer + schedule
+python3 run_v180.py       # v1.8.0 interval binaural 3:2
+python3 run_v190.py       # v1.9.0 energy collision infinity loop
+python3 run_v200.py       # v2.0.0 pulled crystal collision
+python3 run_v210.py       # v2.1.0 symmetry imprint 3-way
+python3 run_v220.py       # v2.2.0 flash + wormhole synergy
+python3 run_v230.py       # v2.3.0 serpentine hollow corrector
+python3 run_v240.py       # v2.4.0 hexagon cascade superposition drive
+python3 run_v250.py       # v2.5.0 23 serpentine springs propulsion
+python3 run_v260.py       # v2.6.0 gate law analytic
+python3 run_v270.py       # v2.7.0 deadband sqrt gate
+python3 reproduce.py       # one command: log+manifest+216 tests
+python3 -m pytest -q      # 216 tests
 ```
 
 ## Measured results — v0.6.x membrane collision (CERN metaphor only)
@@ -652,6 +665,29 @@ uncoupled — arithmetic only, no hearing/entrainment claim.
 Calibrator H13 PASS. 5 FAILs appended to negative log (29
 entries, chain verified). Local only, not pushed. Full table
 `results_v1.8.0.md`.
+
+## Measured results — v1.9.0 to v2.7.0, FAILs kept
+
+Classical toy only. v1.9.0 energy loop 9/12 (gated damage 0, open
+0.6705, sham flaw kept). v2.0.0 pulled crystal 12/12 (gated kept
+0.9840, damage 0, sign-sham fixed). v2.1.0 symmetry imprint 3-way
+10/12 (accuracy 0.8381, strong correction H1/H3 FAILs kept).
+v2.2.0 flash+wormhole 4/12 (no synergy, sham wins, 8 FAILs kept).
+v2.3.0 serpentine hollow corrector 12/12 (need-gated kept 0.6557
+vs 0.1287 none; quantum = metaphor only). v2.4.0 hexagon cascade
+8/12 (superposition averaging adds nothing here; gated cascade
+starved when help aligned, FAILs kept). v2.5.0 23 serpentine
+springs 11/12 (alignment-estimated gain: aligned kept 0.4856,
+foreign help throttled; H8 FAIL kept). v2.6.0 gate law 10/12
+(g = 3.5*max(0, 2a-1): aligned kept 0.4895, foreign gain 0.0108
+do-no-harm; H4/H9 FAILs kept, derivation
+`GATE_LAW_ANALYSIS_v2.6.md`). v2.7.0 deadband sqrt gate 11/12
+(blend net 0.1730 vs linear 0.1568, foreign gain 0.0000; H6 FAIL
+kept, bar above ceiling). Total v1.9.0-v2.7.0: 87/108, 21 FAILs
+kept. Observer diff 0.0 in all. Tests 216/216. Full tables
+`results_v1.9.0.md` … `results_v2.7.0.md`; audits
+`LAUNCH_AUDIT_v2.3.0.md`, `LAUNCH_AUDIT_v2.6.0.md`. No DOI for
+this repo; Zenodo/replication hold, zero external observations.
 
 ## Licence
 

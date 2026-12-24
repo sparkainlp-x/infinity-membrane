@@ -1,0 +1,149 @@
+{
+  "version": "2.2.0",
+  "prereg": "prereg_v2.2.0.md",
+  "seeds": "19510000+i, 19520000+i, i=0..63 (n=128 paired)",
+  "honest_limits": "Classical toy only; wormhole = crossing-zone portal mask, flash = sequential symmetry-pull repair cycle (no target used); gate uses h as in v1.9/v2.0, disclosed; kept/lost dimensionless proxies; no nature claim.",
+  "means_by_mode": {
+    "synergy_gated": {
+      "kept_loop": 0.7527270216777778,
+      "lost_loop": 2.2899782374133823e-07,
+      "kept_zone": 0.4650931386344143,
+      "lost_zone": 6.106608633102353e-07,
+      "cryst_loop": 0.738983154296875,
+      "cryst_zone": 0.303955078125,
+      "damage_zone": 0.696044921875,
+      "kept_damaged_loop": 0.7447713200629078,
+      "kept_damaged_zone": 0.4477922143245181,
+      "damage_none_zone": 0.673095703125
+    },
+    "synergy_open": {
+      "kept_loop": 0.674733816169915,
+      "lost_loop": 0.03512655697778672,
+      "kept_zone": 0.2571112572801133,
+      "lost_zone": 0.09367081860743126,
+      "cryst_loop": 0.704925537109375,
+      "cryst_zone": 0.213134765625,
+      "damage_zone": 0.786865234375,
+      "kept_damaged_loop": 0.7447713200629078,
+      "kept_damaged_zone": 0.4477922143245181,
+      "damage_none_zone": 0.673095703125
+    },
+    "flash_only": {
+      "kept_loop": 0.7523725846851858,
+      "lost_loop": 2.2899782374133823e-07,
+      "kept_zone": 0.4641479733208351,
+      "lost_zone": 6.106608633102353e-07,
+      "cryst_loop": 0.738616943359375,
+      "cryst_zone": 0.302978515625,
+      "damage_zone": 0.697021484375,
+      "kept_damaged_loop": 0.7447713200629078,
+      "kept_damaged_zone": 0.4477922143245181,
+      "damage_none_zone": 0.673095703125
+    },
+    "wormhole_only": {
+      "kept_loop": 0.7451952924247334,
+      "lost_loop": 2.1643912563519945e-05,
+      "kept_zone": 0.4489228072893864,
+      "lost_zone": 5.7717100169386515e-05,
+      "cryst_loop": 0.747802734375,
+      "cryst_zone": 0.32747395833333337,
+      "damage_zone": 0.6725260416666667,
+      "kept_damaged_loop": 0.7447713200629078,
+      "kept_damaged_zone": 0.4477922143245181,
+      "damage_none_zone": 0.673095703125
+    },
+    "none": {
+      "kept_loop": 0.7447713200629078,
+      "lost_loop": 2.1643912563519945e-05,
+      "kept_zone": 0.4477922143245181,
+      "lost_zone": 5.7717100169386515e-05,
+      "cryst_loop": 0.747589111328125,
+      "cryst_zone": 0.326904296875,
+      "damage_zone": 0.673095703125,
+      "kept_damaged_loop": 0.7447713200629078,
+      "kept_damaged_zone": 0.4477922143245181,
+      "damage_none_zone": 0.673095703125
+    },
+    "sham_synergy": {
+      "kept_loop": 0.8150732145625057,
+      "lost_loop": 0.0,
+      "kept_zone": 0.6313496529936883,
+      "lost_zone": 0.0,
+      "cryst_loop": 0.8150634765625,
+      "cryst_zone": 0.5068359375,
+      "damage_zone": 0.4931640625,
+      "kept_damaged_loop": 0.7447713200629078,
+      "kept_damaged_zone": 0.4477922143245181,
+      "damage_none_zone": 0.673095703125
+    }
+  },
+  "interaction_kept_loop": -6.953536923348658e-05,
+  "observer_diff": 0.0,
+  "checks": [
+    {
+      "id": "H1 synergy kept_loop >= flash_only + 0.02",
+      "pass": false,
+      "value": 0.0003544369925920776
+    },
+    {
+      "id": "H2 synergy kept_loop >= wormhole_only + 0.02",
+      "pass": false,
+      "value": 0.007531729253044461
+    },
+    {
+      "id": "H3 interaction >= +0.01 (super-additive)",
+      "pass": false,
+      "value": -6.953536923348658e-05
+    },
+    {
+      "id": "H4 synergy damage_zone <= open - 0.05",
+      "pass": true,
+      "value": 0.0908203125
+    },
+    {
+      "id": "H5 synergy kept_loop >= open + 0.02",
+      "pass": true,
+      "value": 0.07799320550786282
+    },
+    {
+      "id": "H6 sham kept_loop <= synergy - 0.02",
+      "pass": false,
+      "value": -0.06234619288472787
+    },
+    {
+      "id": "H7 synergy lost_loop <= none - 0.02",
+      "pass": false,
+      "value": 2.1414914739778605e-05
+    },
+    {
+      "id": "H8 synergy damage_zone <= none - 0.05",
+      "pass": false,
+      "value": -0.02294921875
+    },
+    {
+      "id": "H9 flash_only kept_loop >= none + 0.01",
+      "pass": false,
+      "value": 0.007601264622277948
+    },
+    {
+      "id": "H10 wormhole_only kept_zone >= none + 0.02",
+      "pass": false,
+      "value": 0.0011305929648682822
+    },
+    {
+      "id": "H11 observer diff == 0.0",
+      "pass": true,
+      "value": 0.0
+    },
+    {
+      "id": "H12 geometry + none damage_zone >= 0.05",
+      "pass": true,
+      "value": {
+        "loop": 64,
+        "zone": 24,
+        "none_damage_zone": 0.673095703125
+      }
+    }
+  ],
+  "score": "4/12"
+}

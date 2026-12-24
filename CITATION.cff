@@ -8,8 +8,8 @@ authors:
   - family-names: "Brisson"
     given-names: "Jean-Francois"
     affiliation: "Spark AI NLP"
-version: "1.3.0-prep"
-date-released: "2026-12-23"
+version: "2.7.0"
+date-released: "2026-12-24"
 license: AGPL-3.0-only
 repository-code: "https://github.com/sparkainlp-x/infinity-membrane"
 abstract: "Classical toy simulation only. Gated coupling, symmetry calibration, recursive spawning, formal gate/observer/negative-log contract, adversarial fault-injection tests, FAILs kept. No claim about nature, brains, consciousness, or living systems."

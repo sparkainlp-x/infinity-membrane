@@ -1,0 +1,170 @@
+{
+  "version": "2.1.0",
+  "prereg": "prereg_v2.1.0.md",
+  "seeds": "19410000+i, 19420000+i, i=0..63 (n=128 paired)",
+  "honest_limits": "Classical toy only; imprint = 3 noisy distributed copies of target, majority+symmetrized; curve bend = row rolls; kept/lost dimensionless proxies; no nature claim. Disagreement gating + noisy-true imprint disclosed in prereg.",
+  "means_by_mode_alpha3.5": {
+    "sym_imprint": {
+      "damage": 0.19295247395833331,
+      "cryst": 0.8070475260416667,
+      "kept": 0.7442903729961114,
+      "lost": 0.12024117456570797,
+      "sym_error": 0.5322134090993234,
+      "kept_distorted": 0.7809110351804952,
+      "lost_distorted": 0.14480530429368232,
+      "sym_error_distorted": 0.6247221818394495,
+      "cryst_distorted": 0.84375,
+      "acc_3way": 0.838134765625,
+      "acc_1event": 0.7440185546875,
+      "acc_raw": 0.838134765625,
+      "acc_sham": 0.502197265625
+    },
+    "no_correction": {
+      "damage": 0.15625,
+      "cryst": 0.84375,
+      "kept": 0.7809110351804952,
+      "lost": 0.14480530429368232,
+      "sym_error": 0.6247221818394495,
+      "kept_distorted": 0.7809110351804952,
+      "lost_distorted": 0.14480530429368232,
+      "sym_error_distorted": 0.6247221818394495,
+      "cryst_distorted": 0.84375,
+      "acc_3way": 0.838134765625,
+      "acc_1event": 0.7440185546875,
+      "acc_raw": 0.838134765625,
+      "acc_sham": 0.502197265625
+    },
+    "sham": {
+      "damage": 0.5160319010416666,
+      "cryst": 0.4839680989583333,
+      "kept": 0.44975120277435254,
+      "lost": 0.36555764212906017,
+      "sym_error": 0.9483450717974549,
+      "kept_distorted": 0.7809110351804952,
+      "lost_distorted": 0.14480530429368232,
+      "sym_error_distorted": 0.6247221818394495,
+      "cryst_distorted": 0.84375,
+      "acc_3way": 0.838134765625,
+      "acc_1event": 0.7440185546875,
+      "acc_raw": 0.838134765625,
+      "acc_sham": 0.502197265625
+    },
+    "sym_only": {
+      "damage": 0.3125,
+      "cryst": 0.6875,
+      "kept": 0.6360661207887742,
+      "lost": 7.291809879916978e-05,
+      "sym_error": 0.0,
+      "kept_distorted": 0.7809110351804952,
+      "lost_distorted": 0.14480530429368232,
+      "sym_error_distorted": 0.6247221818394495,
+      "cryst_distorted": 0.84375,
+      "acc_3way": 0.838134765625,
+      "acc_1event": 0.7440185546875,
+      "acc_raw": 0.838134765625,
+      "acc_sham": 0.502197265625
+    },
+    "imprint_raw": {
+      "damage": 0.19295247395833331,
+      "cryst": 0.8070475260416667,
+      "kept": 0.7442903729961114,
+      "lost": 0.12024117456570797,
+      "sym_error": 0.5322134090993234,
+      "kept_distorted": 0.7809110351804952,
+      "lost_distorted": 0.14480530429368232,
+      "sym_error_distorted": 0.6247221818394495,
+      "cryst_distorted": 0.84375,
+      "acc_3way": 0.838134765625,
+      "acc_1event": 0.7440185546875,
+      "acc_raw": 0.838134765625,
+      "acc_sham": 0.502197265625
+    },
+    "one_event": {
+      "damage": 0.28401692708333337,
+      "cryst": 0.7159830729166667,
+      "kept": 0.6612373150147006,
+      "lost": 0.1879458536220704,
+      "sym_error": 0.7155125820969679,
+      "kept_distorted": 0.7809110351804952,
+      "lost_distorted": 0.14480530429368232,
+      "sym_error_distorted": 0.6247221818394495,
+      "cryst_distorted": 0.84375,
+      "acc_3way": 0.838134765625,
+      "acc_1event": 0.7440185546875,
+      "acc_raw": 0.838134765625,
+      "acc_sham": 0.502197265625
+    }
+  },
+  "sym_imprint_kept_alpha1.5": 0.6946406083660247,
+  "observer_diff": 0.0,
+  "checks": [
+    {
+      "id": "H1 sym_imprint kept >= no_correction + 0.02",
+      "pass": false,
+      "value": -0.03662066218438376
+    },
+    {
+      "id": "H2 sym_imprint lost <= no_correction - 0.02",
+      "pass": true,
+      "value": 0.02456412972797435
+    },
+    {
+      "id": "H3 sym_imprint damage <= no_correction - 0.02",
+      "pass": false,
+      "value": -0.036702473958333315
+    },
+    {
+      "id": "H4 sym_imprint sym_error <= no_correction - 0.05",
+      "pass": true,
+      "value": 0.09250877274012614
+    },
+    {
+      "id": "H5 sham kept <= sym_imprint - 0.02",
+      "pass": true,
+      "value": 0.2945391702217589
+    },
+    {
+      "id": "H6 sym_only kept <= sym_imprint - 0.02",
+      "pass": true,
+      "value": 0.10822425220733722
+    },
+    {
+      "id": "H7 3-event acc >= 1-event acc + 0.03",
+      "pass": true,
+      "value": 0.0941162109375
+    },
+    {
+      "id": "H8 sym_imprint kept >= imprint_raw kept",
+      "pass": true,
+      "value": 0.0
+    },
+    {
+      "id": "H9 dose kept(alpha=3.5) >= kept(alpha=1.5) + 0.01",
+      "pass": true,
+      "value": 0.049649764630086746
+    },
+    {
+      "id": "H10 observer diff == 0.0",
+      "pass": true,
+      "value": 0.0
+    },
+    {
+      "id": "H11 distortion sanity sym_error>=0.10 damage>=0.05",
+      "pass": true,
+      "value": {
+        "sym_error": 0.6247221818394495,
+        "damage": 0.15625
+      }
+    },
+    {
+      "id": "H12 geometry 0<zone<loop<256, acc in (0.5,1)",
+      "pass": true,
+      "value": {
+        "loop": 64,
+        "zone": 24,
+        "acc_3way": 0.838134765625
+      }
+    }
+  ],
+  "score": "10/12"
+}
