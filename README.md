@@ -53,8 +53,9 @@ and `MANIFEST.sha256`, then runs the full test suite.
   Borderline is named and passed as `0`, never guessed.
 - Passing synthetic tests validates **nothing** physical,
   medical, cultural, or commercial. Zero external observations.
-- No DOI is claimed for this repo. The Zenodo Matrix record
-  (25546972) is a separate proposal, not this code.
+- Zenodo DOI 10.5281/zenodo.25590317 is the v2.7.0 deposit;
+  this v3.8.0 code has no new Zenodo deposit yet. The Zenodo
+  Matrix record (25546972) is a separate proposal, not this code.
 - Negative results are never deleted or rewritten; a
   correction is a new entry that supersedes, old FAIL stays.
 
@@ -395,8 +396,19 @@ python3 run_v240.py       # v2.4.0 hexagon cascade superposition drive
 python3 run_v250.py       # v2.5.0 23 serpentine springs propulsion
 python3 run_v260.py       # v2.6.0 gate law analytic
 python3 run_v270.py       # v2.7.0 deadband sqrt gate
-python3 reproduce.py       # one command: log+manifest+216 tests
-python3 -m pytest -q      # 216 tests
+python3 run_v280.py       # v2.8.0 plasticity/silence schedule (toy)
+python3 run_v290.py       # v2.9.0 silence sweep
+python3 run_v300.py       # v3.0.0 confidence imprint
+python3 run_v310.py       # v3.1.0 need-gated synergy
+python3 run_v320.py       # v3.2.0 alignment cascade/blend
+python3 run_v330.py       # v3.3.0 masked impulse/amp-silence
+python3 run_v340.py       # v3.4.0 3x3 membrane arena
+python3 run_v350.py       # v3.5.0 symmetry traceable corrector, time ellipses
+python3 run_v360.py       # v3.6.0 wormhole + serpentine elasticity
+python3 run_v370.py       # v3.7.0 crystallization serpentine cascade flash
+python3 run_v380.py       # v3.8.0 observer with noise input
+python3 reproduce.py       # one command: log+manifest+259 tests
+python3 -m pytest -q      # 259 tests
 ```
 
 ## Measured results — v0.6.x membrane collision (CERN metaphor only)
@@ -684,10 +696,40 @@ do-no-harm; H4/H9 FAILs kept, derivation
 `GATE_LAW_ANALYSIS_v2.6.md`). v2.7.0 deadband sqrt gate 11/12
 (blend net 0.1730 vs linear 0.1568, foreign gain 0.0000; H6 FAIL
 kept, bar above ceiling). Total v1.9.0-v2.7.0: 87/108, 21 FAILs
-kept. Observer diff 0.0 in all. Tests 216/216. Full tables
+kept. Observer diff 0.0 in all. Tests 216/216 at v2.7.0. Full tables
 `results_v1.9.0.md` … `results_v2.7.0.md`; audits
-`LAUNCH_AUDIT_v2.3.0.md`, `LAUNCH_AUDIT_v2.6.0.md`. No DOI for
-this repo; Zenodo/replication hold, zero external observations.
+`LAUNCH_AUDIT_v2.3.0.md`, `LAUNCH_AUDIT_v2.6.0.md`. Zenodo
+v2.7.0 deposit DOI 10.5281/zenodo.25590317; replication hold,
+zero external observations.
+
+## Measured results — v2.8.0 to v3.8.0, FAILs kept
+
+Classical toy only; brain/quantum/wormhole words are metaphor
+labels, no nature claim. v2.8.0 plasticity/silence schedule 12/12
+(full net 0.5940; silence is a gate, not repair). Fail-fix series:
+v2.9.0 silence sweep 7/12 (plain silence smoothing hurts, FAILs
+kept), v3.0.0 confidence imprint 12/12, v3.1.0 need-gated synergy
+11/12 (true synergy still not super-additive, interaction -0.0065),
+v3.2.0 alignment cascade/blend 10/12, v3.3.0 masked
+impulse/amp-silence 12/12. v3.4.0 3x3 membrane arena 11/12
+(antisymmetric exchange, per-site sum invariant, gated sign
+accuracy 0.9817). v3.5.0 symmetry traceable corrector with time
+ellipses 6/12 (fixed thirds starve future correction, FAILs kept;
+hash-chain trace verifies). v3.6.0 wormhole + serpentine
+elasticity calibration 11/12 (future confidence dosing fixes
+starvation, accuracy 0.9017; sham-purity FAIL kept). v3.7.0
+crystallization of serpentine + cascade flash holographic copy
+12/12 (sham purity fixed, accuracy 0.9082; holographic copy
+slightly hurts on a clean source, caveat kept). v3.8.0 observer
+with noise input 12/12 (noise degrades only the estimate,
+state diff exactly 0.0 at every sigma; leaky-observer negative
+control breaks the invariant detectably). Total v1.9.0-v3.8.0:
+203/240, 37 FAILs kept. Observer/state diff 0.0 in all. Tests
+259/259. Full tables `results_v2.8.0.md` … `results_v3.8.0.md`;
+fail-fix audits `FAIL_FIX_ANALYSIS_v2.9.md`,
+`FAIL_FIX_AUDIT_v3.3.md`, `METHODS_AUDIT_CARD_v2.7.md`. No new
+Zenodo deposit for v3.8.0 yet; v2.7.0 DOI above. Zero external
+observations, replication hold.
 
 ## Licence
 
