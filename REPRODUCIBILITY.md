@@ -236,3 +236,47 @@ fbcab0cca840ca931e1737425b1c1b1cb619637e41a7e2ad41fa8053dea531ef  test_infinity.
 f3faa87e8186bdcf1278d4f62607c4201048fa807e6f1f525890c0ddee4752d2  test_voltage.py
 b53b70db52d451c6211ddad2b5e62411621a5052279ee77a6f19e5596ab60886  voltage.py
 ```
+
+## Addendum 2026-12-24 — v3.9.0 to v4.2.0 (Phase 0)
+
+The snapshot above predates v2.8.0. Current local state:
+v4.2.0, tests 277/277, total v1.9.0-v4.2.0 243/288,
+45 FAILs kept. Public main then was v3.8.0 `effd88b`;
+v3.9.0-v4.3.0 pushed 2026-12-24 (see below).
+Zenodo DOI 10.5281/zenodo.25590317 is v2.7.0 only.
+
+Integrity: `SHA256SUMS` and `MANIFEST.sha256` cover
+every tree file except caches and themselves.
+Verify: `sha256sum -c SHA256SUMS` (exit 0 = clean).
+Regenerate after any edit: `python3 make_manifest.py`
+then rebuild SHA256SUMS the same way (see report).
+
+Non-destructive replay (legacy runners overwrite
+results in the current directory):
+`python3 replay.py run_v410.py --out-dir /tmp/replay-v410`
+copies .py files to the out-dir and runs there; the
+original tree is untouched (verified by hash before/
+after, 2026-12-24). `run_v420.py --out-dir DIR` writes
+only inside DIR.
+
+Known replay drift, disclosed: run_v410.py replay
+scores 11/12 vs stored 10/12. H5 strict inequality
+max_klein < max_torus, both mathematically 8.0,
+eigensolver noise ~1e-15 flips the bit. Dynamics
+identical. Stored FAIL stands. Future spectral
+comparisons must use tolerances.
+
+Environment of record unchanged: CPython 3.11.10,
+numpy 2.4.6, pytest 9.2.0 (requirements-lock.txt).
+v4.2.0 seeds A 20421000+i, B 20422000+i, n=64/arm.
+
+## Addendum 2026-12-24 — v4.3.0
+
+v4.3.0 secret rotating calibration: 11/12, tests
+281/281, total v1.9.0-v4.3.0 254/300, 46 FAILs kept
+(H6 leaked-key trusted 0.6719 < 0.90 bar). Seeds A
+20431000+i, B 20432000+i, n=64/arm. Replay:
+`python3 run_v430.py --out-dir /tmp/v430-out`.
+Public main: v4.3.0, pushed 2026-12-24 (prior head
+v3.8.0 `effd88b`). Zenodo DOI
+10.5281/zenodo.25590317 is v2.7.0 only.

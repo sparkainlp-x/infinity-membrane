@@ -54,7 +54,7 @@ and `MANIFEST.sha256`, then runs the full test suite.
 - Passing synthetic tests validates **nothing** physical,
   medical, cultural, or commercial. Zero external observations.
 - Zenodo DOI 10.5281/zenodo.25590317 is the v2.7.0 deposit;
-  this v3.8.0 code has no new Zenodo deposit yet. The Zenodo
+  this v4.3.0 code has no new Zenodo deposit yet. The Zenodo
   Matrix record (25546972) is a separate proposal, not this code.
 - Negative results are never deleted or rewritten; a
   correction is a new entry that supersedes, old FAIL stays.
@@ -407,8 +407,14 @@ python3 run_v350.py       # v3.5.0 symmetry traceable corrector, time ellipses
 python3 run_v360.py       # v3.6.0 wormhole + serpentine elasticity
 python3 run_v370.py       # v3.7.0 crystallization serpentine cascade flash
 python3 run_v380.py       # v3.8.0 observer with noise input
-python3 reproduce.py       # one command: log+manifest+259 tests
-python3 -m pytest -q      # 259 tests
+python3 run_v390.py       # v3.9.0 double symmetry correction
+python3 run_v400.py       # v4.0.0 calibrator + double symmetry 3-way
+python3 run_v410.py       # v4.1.0 Klein frequency + deposit budget
+python3 run_v420.py --out-dir /tmp/v420-out  # v4.2.0 falsification bench
+python3 run_v430.py --out-dir /tmp/v430-out  # v4.3.0 secret rotating calibration
+python3 replay.py run_v410.py --out-dir /tmp/replay-v410  # non-destructive legacy replay
+python3 reproduce.py       # one command: log+manifest+tests
+python3 -m pytest -q      # 281 tests
 ```
 
 ## Measured results — v0.6.x membrane collision (CERN metaphor only)
@@ -730,6 +736,65 @@ fail-fix audits `FAIL_FIX_ANALYSIS_v2.9.md`,
 `FAIL_FIX_AUDIT_v3.3.md`, `METHODS_AUDIT_CARD_v2.7.md`. No new
 Zenodo deposit for v3.8.0 yet; v2.7.0 DOI above. Zero external
 observations, replication hold.
+
+## Measured results — v3.9.0 to v4.3.0, FAILs kept
+
+Classical toy only. v3.9.0 double symmetry correction 11/12
+(accuracy 0.9387; foreign gate self-confirming FAIL kept).
+v4.0.0 frozen calibrator + double symmetry 3-way 9/12
+(foreign gate 0.0883 frozen vs 0.2031 live; constant small
+leak FAILs kept). v4.1.0 Klein-bottle frequency modes +
+deposit budget 10/12 stored (97 distinct frequencies vs 41
+torus; foreign false-accept 5/64 and max-mode FAILs kept).
+Reproducibility catch 2026-12-24: replaying run_v410.py
+scores 11/12 because H5 compares max Klein < max torus with
+a strict inequality and both maxima are mathematically 8.0;
+eigensolver floating noise (~1e-15) flips that one bit.
+Dynamics replay bit-identical; the stored 10/12 FAIL stands
+(conservative), and strict spectral comparisons need a
+tolerance in any future version. v4.2.0 falsification bench
+10/12: baseline ladder (static allow/deny, EMA-cosine,
+pooled sign, oracle bound), adaptive calibration-mimicry
+sweep, stale calibration, asymmetric targets, frozen-spec
+unseen regimes (5/6 vs deny), log/observer mutation bench.
+Preregistered kill criteria: K1 TRIGGERED — mimicry copying
+50% of calibration signs false-accepts 92.19% of seeds,
+net 0.1548 vs deny 0.4646; calibration-only gating is
+killed as a defence against an attacker who knows the
+calibration zone. K2 TRIGGERED — lift over best non-oracle
+baseline averaged aligned/foreign is -0.0011 (< 0.02 bar);
+complexity is not justified by lift in this toy, its value
+is foreign protection vs allow/EMA/sign only. K3 not
+triggered (stale v41 - EMA = -0.0081, inside -0.02). K4
+scoped — edit/reorder/delete-middle detected 3/3, but
+truncate-tail / append-forged / edit+rehash-all are
+undetectable by a bare hash chain without an externally
+committed head/length/signature. H4 FAIL kept (sign-overlap
+oracle is not an upper bound: foreign net 0.3322 < v41
+0.4628). H12 FAIL kept (seed B foreign do-no-harm missed:
+0.7228 < 0.7397 - 0.01). Total v1.9.0-v4.2.0: 243/288,
+45 FAILs kept. Tests 277/277. Full tables
+`results_v3.9.0.md` ... `results_v4.2.0.md`; external
+review `EXTERNAL_REVIEW_v4.2.md`. v4.3.0 secret rotating
+calibration + challenge-response 11/12: mimicry
+false-accept 92.19% (v4.2) -> 0.00% at p=0.50 and
+p=1.00 without the key; replay/stale/sham fail closed
+to deny net; regional quadrant gate partial-attack net
+0.6550 vs global 0.4713; external head commitment
+detects 6/6 log mutations (leaked external key scoped
+undetected); simplified gate (bands/topology dropped)
+mean net aligned+foreign+mimicry50 0.6025 vs v41
+0.5053, best single baseline EMA 0.4797, lift +0.1228,
+scenario-oracle regret 0.0001. H6 FAIL kept: leaked-key
+mimicry trusted 0.6719 < 0.90 bar (wide content
+deadband still partially protects). Secret is a shared
+key assumption, measured by leaked/stale arms, not an
+emergent property. Total v1.9.0-v4.3.0: 254/300, 46
+FAILs kept. Tests 281/281. External review
+`EXTERNAL_REVIEW_v4.3.md`. Public main: v4.3.0
+(v3.9.0-v4.3.0 pushed 2026-12-24; prior head v3.8.0 `effd88b`).
+Zenodo DOI 10.5281/zenodo.25590317 remains the v2.7.0
+deposit only. Zero external observations.
 
 ## Licence
 
